@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import time
 from dataclasses import dataclass, field
 
@@ -57,13 +58,30 @@ class Ref:
         return scored[:k]
 
 
+FIELD_NAMES = {"name", "type", "city", "description", "title", "email", "notes", "office_code"}
+
+
 def record_text(rec: dict) -> str:
     return " | ".join(str(v) for v in rec.values() if v)
 
 
+def _norm_ws(s: str) -> str:
+    return " ".join((s or "").lower().split())
+
+
 def quote_ok(quote: str, text: str) -> bool:
-    q = " ".join((quote or "").lower().split())
-    return len(q) >= 3 and q in " ".join(text.lower().split())
+    """The evidence must be words from the record.
+
+    Models often quote several fields at once, as "name": "Leidos Inc.", "city": "Reston". In that case
+    every quoted value must appear in the record; field names are ignored.
+    """
+    hay = _norm_ws(text)
+    spans = [m for m in re.findall(r'"([^"]{3,})"', quote or "")]
+    if spans:
+        values = [s for s in spans if s.lower() not in FIELD_NAMES]
+        return bool(values) and all(_norm_ws(v) in hay for v in values)
+    q = _norm_ws(quote)
+    return len(q) >= 3 and q in hay
 
 
 # ---------------------------------------------------------------- rules baseline
@@ -143,7 +161,7 @@ SYSTEM = (
     "You help move a defense company's CRM into a federal opportunity model. You map messy records to "
     "official reference data. Only choose values from the candidate lists you are given. When the record "
     "does not identify exactly one candidate, say so: a person reviews it. A wrong automatic mapping is "
-    "worse than asking. Every answer quotes the exact words from the record that support it."
+    "worse than asking. Every answer quotes the exact words from the record that support it: copy one field value, or part of one, character for character, without field names."
 )
 
 

@@ -18,31 +18,39 @@ def _post(path: str, body: dict, tries: int = 3) -> dict:
         r = requests.post(f"{API}{path}", json=body, headers=HEADERS, timeout=60)
         if r.status_code == 200:
             return r.json()
+        if r.status_code < 500 and r.status_code != 429:
+            break
         time.sleep(2 * (attempt + 1))
-    r.raise_for_status()
+    raise RuntimeError(f"USAspending {path} returned {r.status_code}: {r.text[:300]}")
     return {}
 
 
 def find_recipient(name: str) -> dict:
-    """Best UEI match for a company name, or a reason it needs a person."""
-    res = _post("/autocomplete/recipient/", {"search_text": name, "limit": 10}).get("results", [])
-    scored = sorted(((fuzz.token_set_ratio(norm(name), norm(r.get("recipient_name", ""))), r) for r in res),
-                    key=lambda x: -x[0])
+    """Best parent-level UEI for a company name, or a reason it needs a person.
+
+    The autocomplete endpoint no longer returns UEIs, so this uses the recipient search and keeps
+    only parent records (recipient_level P); child records are individual business units.
+    """
+    res = _post("/recipient/", {"keyword": name, "limit": 50, "award_type": "contracts",
+                                "sort": "amount", "order": "desc"}).get("results", [])
+    parents = [r for r in res if r.get("recipient_level") == "P" and r.get("uei")]
+    scored = sorted(((fuzz.token_set_ratio(norm(name), norm(r.get("name", ""))), r) for r in parents),
+                    key=lambda x: (-x[0], -(x[1].get("amount") or 0)))
     if not scored or scored[0][0] < 90:
-        return {"status": "needs_human", "reason": "no close name match", "candidates": [r.get("recipient_name") for _, r in scored[:3]]}
+        return {"status": "needs_human", "reason": "no close name match",
+                "candidates": [r.get("name") for _, r in scored[:3]]}
     top_score, top = scored[0]
     rivals = [r for s, r in scored[1:] if s == top_score and r.get("uei") != top.get("uei")]
     if rivals:
-        return {"status": "needs_human", "reason": f"{len(rivals) + 1} recipients tie on name",
-                "candidates": [top.get("recipient_name")] + [r.get("recipient_name") for r in rivals[:2]]}
-    return {"status": "resolved", "uei": top.get("uei"), "recipient_name": top.get("recipient_name"),
-            "match_score": top_score}
+        return {"status": "needs_human", "reason": f"{len(rivals) + 1} parent recipients tie on name",
+                "candidates": [top.get("name")] + [r.get("name") for r in rivals[:2]]}
+    return {"status": "resolved", "uei": top["uei"], "recipient_name": top.get("name"), "match_score": top_score}
 
 
-def dod_awards(uei: str, start: str = "2023-10-01", end: str = "2026-09-30") -> dict:
+def dod_awards(recipient: str, start: str = "2023-10-01", end: str = "2026-09-30") -> dict:
     body = {
         "filters": {
-            "recipient_search_text": [uei],
+            "recipient_search_text": [recipient],
             "award_type_codes": ["A", "B", "C", "D"],
             "agencies": [{"type": "awarding", "tier": "toptier", "name": "Department of Defense"}],
             "time_period": [{"start_date": start, "end_date": end}],
@@ -63,5 +71,5 @@ def dod_awards(uei: str, start: str = "2023-10-01", end: str = "2026-09-30") -> 
 def enrich_company(name: str) -> dict:
     found = find_recipient(name)
     if found["status"] == "resolved":
-        found["dod_contracts"] = dod_awards(found["uei"])
+        found["dod_contracts"] = dod_awards(found["recipient_name"])
     return found

@@ -33,3 +33,12 @@ def test_link_needs_candidate_and_quote():
                                 {"pe": "0603135A", "quote": "not in notes"}]}, opp, ["0605052A", "0603135A"])
     assert [link["pe"] for link in out["links"]] == ["0605052A"]
     assert len(out["guard_flags"]) == 2
+
+
+def test_multi_field_quotes_are_checked_value_by_value():
+    a = {"name": "Leidos", "city": "Reston"}
+    b = {"name": "Leidos Inc.", "city": "Reston", "description": "duplicate?"}
+    ok = guard_same({"decision": "same", "evidence": '"name": "Leidos Inc.", "city": "Reston"', "reason": ""}, a, b)
+    assert ok["decision"] == "same"
+    bad = guard_same({"decision": "same", "evidence": '"name": "Leidos Holdings"', "reason": ""}, a, b)
+    assert bad["decision"] == "needs_human"
