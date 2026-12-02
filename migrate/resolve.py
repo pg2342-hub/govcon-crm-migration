@@ -97,7 +97,7 @@ class RulesResolver:
         sub = next((v for k, v in ALIASES.items() if k in text), None)
         best, score = None, 0
         for o in self.ref.offices:
-            s = fuzz.token_set_ratio(norm(rec.get("name", "")), norm(o["name"]))
+            s = max(fuzz.token_set_ratio(norm(rec.get("name", "")), norm(n)) for n in [o["name"], *o.get("aliases", [])])
             if s > score:
                 best, score = o, s
         if best and score >= 70:
@@ -199,14 +199,15 @@ class ClaudeResolver:
 
     # each public method returns (guarded answer, raw answer)
     def agency(self, rec: dict) -> dict:
-        offices = [{"code": o["code"], "name": o["name"], "sub_agency": o["sub_agency"]} for o in self.ref.offices]
+        offices = [{"code": o["code"], "name": o["name"], "sub_agency": o["sub_agency"],
+                    **({"also_known_as": o["aliases"]} if o.get("aliases") else {})} for o in self.ref.offices]
         subs = [s["name"] for s in self.ref.sub_agencies]
         prompt = (
             "Map this CRM account to the federal hierarchy.\n\n"
             f"Record: {json.dumps(rec)}\n\n"
             f"Sub-agencies (choose one or null): {json.dumps(subs)}\n\n"
             f"Contracting offices (choose a code only if the record identifies exactly one): {json.dumps(offices)}\n\n"
-            "Rules: office names are the official USAspending names and several codes can share one name. "
+            "Rules: office names are the official USAspending names and several codes can share one name; also_known_as lists names the customer team uses for an office. "
             "If the record points at an organization that is not on the lists, return null for that level. "
             "status is resolved only when every non-null value is certain. evidence is an exact quote from the record."
         )
