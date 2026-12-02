@@ -259,6 +259,7 @@ def cases_table(evs: dict) -> str:
 CSS = (ROOT / "scripts" / "demo_base.css").read_text() + """
 .stateseg{margin:44px 0 0}
 .statepanel[hidden]{display:none}
+.vnote{margin:0;padding:14px 24px;border-top:1px solid var(--rule);font-size:15px;color:var(--ink-2)}
 .verdict .strip{grid-template-columns:repeat(20,minmax(0,1fr))}
 .sum{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:20px 24px}
 .sumbar{display:flex;gap:3px;height:16px;border-radius:6px;overflow:hidden}
@@ -300,6 +301,17 @@ def page() -> str:
     gate = "".join(gate_row(k, label, sub, evs[k]) for (k, label), sub in
                    zip(STATES, ["Alias tables and string similarity", "Guarded answers, low effort"], strict=True) if evs.get(k))
     ncases = len((evs.get("claude") or evs["rules"])["cases"])
+    note = ""
+    ce = evs.get("claude")
+    if ce:
+        fails = [(c["id"], r["output"]) for c in ce["cases"] for r in c["runs"] if not r["passed"]]
+        safe = all((o.get("office_code") is None) if cid.startswith("ag") else (o.get("decision") != "same")
+                   if cid.startswith("dd") else not o.get("links") for cid, o in fails)
+        answers = sum(len(c["runs"]) for c in ce["cases"])
+        if fails and safe and not any(r["critical"] for r in ce["summary"]["by_run"]):
+            note = (f'<p class="vnote">Claude wrote no wrong office, merge or budget line in {answers} graded answers. '
+                    f'Each of its {len(fails)} misses left the record with a person or kept two records apart, '
+                    'so the gate holds the run for review instead of letting it through.</p>')
 
     seg = ('<div class="seg stateseg" role="radiogroup" aria-label="Which migration run">'
            + "".join(f'<button type="button" role="radio" aria-checked="{"true" if k == default else "false"}" data-state="{k}">{e(label)}</button>'
@@ -349,6 +361,7 @@ python -m migrate.pipeline --resolver rules</pre></div>
 <section class="verdict" aria-labelledby="verdict-h">
   <div class="vhead"><h2 id="verdict-h">Same {ncases} labeled decisions, same gate</h2><p>Gate: <b>no wrong office, merge or budget line; 38 of 40 right</b></p></div>
   {gate}
+  {note}
   <div class="legend"><span><i class="pass"></i>Passed</span><span><i class="fail"></i>Failed</span><span><i class="crit"></i>Critical error</span><span>Each square is one decision. Select one to read it.</span></div>
 </section>
 {seg}

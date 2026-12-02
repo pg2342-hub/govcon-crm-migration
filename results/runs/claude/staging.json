@@ -25,10 +25,19 @@
    "sub_agency": "Department of the Navy",
    "office_code": "N00014",
    "evidence": "ONR",
-   "guard_flags": [],
-   "merged_from": [
-    "A004"
-   ]
+   "guard_flags": []
+  },
+  {
+   "id": "A004",
+   "crm_name": "Office of Naval Research - Arlington",
+   "kind": "gov_office",
+   "relationship": "Customer",
+   "status": "review",
+   "decided_by": "claude",
+   "sub_agency": "Department of the Navy",
+   "office_code": "N00014",
+   "evidence": "Office of Naval Research",
+   "guard_flags": []
   },
   {
    "id": "A005",
@@ -276,6 +285,9 @@
    "relationship": "Partner",
    "status": "ready",
    "decided_by": "rule",
+   "merged_from": [
+    "A104"
+   ],
    "usaspending": {
     "status": "resolved",
     "uei": "SJULQDJ8NZU7",
@@ -311,19 +323,6 @@
     }
    },
    "uei": "SJULQDJ8NZU7"
-  },
-  {
-   "id": "A104",
-   "crm_name": "L3 Harris Technologies Inc.",
-   "kind": "company",
-   "relationship": "Partner",
-   "status": "exception",
-   "decided_by": "rule",
-   "usaspending": {
-    "status": "needs_human",
-    "reason": "no recipient with this name",
-    "candidates": []
-   }
   },
   {
    "id": "A105",
@@ -813,7 +812,7 @@
     {
      "pe": "0603851M",
      "title": "Joint Non-Lethal Weapons Testing",
-     "quote": "Joint non-lethal weapons testing, Marine Corps line",
+     "quote": "Joint non-lethal weapons testing, Marine Corps line.",
      "fy2025_actuals": 29360,
      "fy2026_total": 9832,
      "fy2027_total": 14152,
@@ -858,7 +857,7 @@
   {
    "id": "O012",
    "title": "Swarm defeat demo 12",
-   "org_id": "A003",
+   "org_id": "A004",
    "status": "ready",
    "stage": "Awarded",
    "value_usd": 200000.0,
@@ -1078,7 +1077,7 @@
   {
    "id": "O032",
    "title": "Base defense pilot 32",
-   "org_id": "A003",
+   "org_id": "A004",
    "status": "ready",
    "stage": "Qualify",
    "value_usd": 1800000.0,
@@ -1925,7 +1924,7 @@
   {
    "id": "O109",
    "title": "Range time 109",
-   "org_id": "A003",
+   "org_id": "A004",
    "status": "ready",
    "stage": "Submitted",
    "value_usd": 150000.0,
@@ -2024,7 +2023,7 @@
   {
    "id": "O118",
    "title": "Hpm effects testing 118",
-   "org_id": "A003",
+   "org_id": "A004",
    "status": "ready",
    "stage": "Identify",
    "value_usd": 250000.0,
@@ -2280,7 +2279,7 @@
    "id": "C001",
    "name": "Quinn Hughes",
    "title": "Capture Manager",
-   "org_id": "A003",
+   "org_id": "A004",
    "email": "quinn.hughes@example.mil",
    "status": "ready"
   },
@@ -2384,7 +2383,7 @@
    "id": "C014",
    "name": "Reese Dawson",
    "title": "Lt Col, PM",
-   "org_id": "A104",
+   "org_id": "A103",
    "email": "reese.dawson@example.com",
    "status": "ready"
   },
@@ -2432,7 +2431,7 @@
    "id": "C021",
    "name": "Taylor Ellis",
    "title": "Branch Chief",
-   "org_id": "A104",
+   "org_id": "A103",
    "email": "taylor.ellis@example.com",
    "status": "ready"
   },
@@ -2488,7 +2487,7 @@
    "id": "C028",
    "name": "Morgan Ito",
    "title": "Chief Engineer",
-   "org_id": "A104",
+   "org_id": "A103",
    "email": "morgan.ito@example.com",
    "status": "ready"
   },
@@ -2528,7 +2527,7 @@
    "id": "C033",
    "name": "Parker Foster",
    "title": "Chief Engineer",
-   "org_id": "A003",
+   "org_id": "A004",
    "email": "parker.foster@example.mil",
    "status": "ready"
   },
@@ -2568,7 +2567,7 @@
    "id": "C038",
    "name": "Taylor Ito",
    "title": "Branch Chief",
-   "org_id": "A003",
+   "org_id": "A004",
    "email": "taylor.ito at example.mil",
    "status": "exception"
   },
@@ -2672,7 +2671,7 @@
    "id": "C053",
    "name": "Logan Ortiz",
    "title": "Contract Specialist",
-   "org_id": "A003",
+   "org_id": "A004",
    "email": "logan.ortiz@example.mil",
    "status": "ready"
   },
@@ -2832,7 +2831,7 @@
    "id": "C076",
    "name": "Jamie Kim",
    "title": "Deputy PM",
-   "org_id": "A104",
+   "org_id": "A103",
    "email": "jamie.kim at example.com",
    "status": "exception"
   },
@@ -2901,14 +2900,6 @@
    "status": "ready"
   },
   {
-   "id": "C092",
-   "name": "Taylor Alvarez",
-   "title": "Contract Specialist",
-   "org_id": "A008",
-   "email": "taylor.alvarez@example.mil",
-   "status": "ready"
-  },
-  {
    "id": "C094",
    "name": "Hayden Ellis",
    "title": "Capture Manager",
@@ -2966,6 +2957,10 @@
   }
  ],
  "parent_links": [
+  [
+   "A003",
+   "A004"
+  ],
   [
    "A101",
    "A102"

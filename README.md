@@ -18,14 +18,29 @@ This repo makes those calls with Claude, puts a rule-checkable guard on every an
 | Partner and competitor UEIs, recent DoD awards | USAspending.gov API | name match with a tie check; ties go to a person |
 | Stages, vehicles, amounts, dates, emails | the export | plain rules |
 
+The Comptroller site refuses automated downloads of the R-1 PDF, so the budget lines in this repo come from a hand-checked subset of its pages. `scripts/pull_reference.py` parses a copy saved by hand and refuses to write anything that disagrees with that subset.
+
 The R-1 parser places each number under the column header above it. Reading a row left to right fails on blank cells, and `migrate/r1.py` keeps that naive reader as a baseline so the test shows the difference. In CI the full PDF parse must agree with a hand-checked subset before anything uses it.
 
 ## The gate
 
 `eval/` holds 40 labeled cases (20 office mappings, 12 duplicate pairs, 8 budget links) run through [golive-gate](https://pypi.org/project/golive-gate/). Wrong office, wrong merge, or an unsupported budget link is a critical failure, and one critical failure is a NO-GO.
 
-- Rules only (alias tables and string similarity, what a CSV import tool does): **NO-GO**, 23 of 40, five critical failures.
-- Claude with guards: see the latest live run on the demo page.
+Latest live run (Claude at low effort, three runs, about $1.22 for all 120 graded answers):
+
+| | Worst run | Critical errors | Budget links | Gate |
+|---|---|---|---|---|
+| Rules only (alias tables and string similarity, what a CSV import tool does) | 23 of 40 | 5 | 6 of 8 | NO-GO |
+| Rules plus Claude, guarded | 37 of 40 | 0 | 8 of 8 | NO-GO |
+
+Claude never wrote a wrong office, merge or budget line. Its misses all left a record with a person: Marine Corps Systems Command, whose USAspending office is listed only as "COMMANDER", and ONR's Code 35, which it kept as a unit of ONR rather than merging. The gate holds the run at 37 because the bar is 38; the labels were not changed to get under it.
+
+The full migration with Claude costs about $0.68 for 280 records and 88 model calls.
+
+### What the live runs caught
+
+- The first run scored 34 of 40 because the evidence check rejected correct merges: Claude quoted several fields at once (`"name": "Leidos Inc.", "city": "Reston"`). The check now verifies each quoted value against the record.
+- USAspending's recipient autocomplete stopped returning UEIs, and the obvious fuzzy match sent "SAIC" to "Apogee-SAIC Capabilities Integrator". UEIs now come from the recipient search, a name must match exactly once legal words are removed, and when several parent records share a name one is taken only if it holds five times the contract dollars of the next (`tests/test_enrich.py` runs on a saved snapshot).
 
 ## Run it
 

@@ -3,17 +3,17 @@
  "r1": "subset",
  "funnel": {
   "exported": 280,
-  "after_dedupe": 258,
-  "ready": 205,
-  "review": 15,
-  "exception": 38
+  "after_dedupe": 257,
+  "ready": 204,
+  "review": 16,
+  "exception": 37
  },
- "merged": 22,
- "parent_links": 1,
+ "merged": 23,
+ "parent_links": 2,
  "exceptions_by_type": [
   [
    "office needs a person",
-   9
+   8
   ],
   [
    "amount unreadable",
@@ -21,7 +21,7 @@
   ],
   [
    "UEI needs a person",
-   7
+   6
   ],
   [
    "account missing",
@@ -42,14 +42,14 @@
  ],
  "decisions": {
   "agency:claude": 20,
-  "pair:claude": 30,
+  "pair:claude": 60,
   "link:claude": 8
  },
  "coverage": {
-  "gov_offices_mapped": 9,
-  "gov_offices_total": 17,
+  "gov_offices_mapped": 10,
+  "gov_offices_total": 18,
   "companies_with_uei": 8,
-  "companies_total": 15,
+  "companies_total": 14,
   "opps_stage_mapped": 140,
   "opps_vehicle_mapped": 120,
   "opps_total": 140
@@ -143,7 +143,7 @@
     {
      "pe": "0603851M",
      "title": "Joint Non-Lethal Weapons Testing",
-     "quote": "Joint non-lethal weapons testing, Marine Corps line",
+     "quote": "Joint non-lethal weapons testing, Marine Corps line.",
      "fy2025_actuals": 29360,
      "fy2026_total": 9832,
      "fy2027_total": 14152,
@@ -152,6 +152,6 @@
    ]
   }
  ],
- "model_cost_usd": 0.5159,
- "model_calls": 58
+ "model_cost_usd": 0.6808,
+ "model_calls": 88
 }

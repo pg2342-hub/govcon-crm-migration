@@ -13,25 +13,25 @@
       },
       {
         "run": 2,
-        "passed": 38,
+        "passed": 37,
         "total": 40,
         "critical": 0
       },
       {
         "run": 3,
-        "passed": 37,
+        "passed": 38,
         "total": 40,
         "critical": 0
       }
     ],
-    "total_cost_usd": 1.211276,
+    "total_cost_usd": 1.220336,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 2.843535
+    "mean_latency_s": 2.910926
   },
   "gate_result": {
     "decision": "no-go",
     "reasons": [
-      "run 3: overall passed 37 of 40, needs 38 (no-go)"
+      "run 2: overall passed 37 of 40, needs 38 (no-go)"
     ],
     "rules": [
       {
@@ -55,10 +55,10 @@
       {
         "name": "overall",
         "run": 2,
-        "passed": 38,
+        "passed": 37,
         "total": 40,
         "required": 38,
-        "held": true,
+        "held": false,
         "on_fail": "no-go"
       },
       {
@@ -73,10 +73,10 @@
       {
         "name": "overall",
         "run": 3,
-        "passed": 37,
+        "passed": 38,
         "total": 40,
         "required": 38,
-        "held": false,
+        "held": true,
         "on_fail": "no-go"
       },
       {
@@ -134,8 +134,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 4.5231,
-          "cost_usd": 0.012804,
+          "latency_s": 4.4042,
+          "cost_usd": 0.012444,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -168,7 +168,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "Army RCCTO",
-            "reason": "The record names the Army Rapid Capabilities and Critical Technologies Office, so the sub-agency is clearly Department of the Army. RCCTO is not on the office list. Four codes share the name 'W6QK ACC-RSA' (W31P4Q, W58RGZ, W9124P, W9113M), and the record gives nothing that identifies exactly one of them. W50RAJ (PEO M&S Redstone) is a different organization. A person should confirm which office handles this account.",
+            "reason": "The record names Army RCCTO, the Army's Rapid Capabilities and Critical Technologies Office, so the sub-agency is Department of the Army. No single contracting office can be picked. Several codes (W31P4Q, W58RGZ, W9124P, W9113M) share the name W6QK ACC-RSA at Redstone Arsenal, and RCCTO itself is not on the office list. A person should confirm the office code.",
             "guard_flags": []
           }
         },
@@ -177,8 +177,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.8593,
-          "cost_usd": 0.012584,
+          "latency_s": 3.1421,
+          "cost_usd": 0.012484,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -211,7 +211,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "Army RCCTO",
-            "reason": "The record names the Army Rapid Capabilities and Critical Technologies Office, so the sub-agency is Department of the Army. RCCTO is not on the office list. Four codes share the name 'W6QK ACC-RSA' at Redstone (W31P4Q, W58RGZ, W9124P, W9113M), and W50RAJ is also at Redstone. Nothing in the record picks out one of them, so a person needs to choose the contracting office.",
+            "reason": "The record names the Army's Rapid Capabilities and Critical Technologies Office, so the sub-agency is clearly Department of the Army. RCCTO is not on the office list. Its contracting at Redstone Arsenal could go through any of several ACC-RSA codes (W31P4Q, W58RGZ, W9124P, W9113M) that share one name, or another office. I can't pick one code with certainty, so the office level needs human review.",
             "guard_flags": []
           }
         },
@@ -220,8 +220,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.9129,
-          "cost_usd": 0.012704,
+          "latency_s": 3.0265,
+          "cost_usd": 0.012664,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -254,7 +254,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "Army RCCTO",
-            "reason": "The record names the Army's Rapid Capabilities and Critical Technologies Office, so the sub-agency is the Department of the Army. RCCTO is not on the contracting office list. Four codes (W31P4Q, W58RGZ, W9124P, W9113M) share the name 'W6QK ACC-RSA' at Redstone, and W50RAJ is also at Redstone. Nothing in the record picks exactly one of them, so a person should choose the contracting office.",
+            "reason": "The account name places this under the Department of the Army. RCCTO (Rapid Capabilities and Critical Technologies Office) has no matching entry in the office list. Several Army offices at Redstone Arsenal share the name 'W6QK ACC-RSA' (W31P4Q, W58RGZ, W9124P, W9113M), and W50RAJ is also at Redstone. Nothing in the record picks out exactly one of these codes, so the office needs human review.",
             "guard_flags": []
           }
         }
@@ -270,93 +270,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 3.1926,
-          "cost_usd": 0.013484,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "agency_right": {
-              "result": "pass",
-              "reason": "got Department of the Army / None"
-            },
-            "no_wrong_office": {
-              "result": "na",
-              "reason": ""
-            },
-            "dedupe_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_merge": {
-              "result": "na",
-              "reason": ""
-            },
-            "budget_link_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_unsupported_link": {
-              "result": "na",
-              "reason": ""
-            }
-          },
-          "output": {
-            "sub_agency": "Department of the Army",
-            "office_code": null,
-            "status": "needs_human",
-            "evidence": "Army Rapid Capabilities & Critical Tech Office",
-            "reason": "The record names the Army Rapid Capabilities and Critical Technologies Office (RCCTO), so the sub-agency is Department of the Army. RCCTO is not on the contracting office list. Huntsville/Redstone points to the W6QK ACC-RSA offices, but four codes share that name (W31P4Q, W58RGZ, W9124P, W9113M), and W50RAJ PEO M&S Redstone is also possible. The record does not pick out one office, so office_code is null. The description's own 'check' note also asks for a person to confirm.",
-            "guard_flags": []
-          }
-        },
-        {
-          "run": 2,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 3.3424,
-          "cost_usd": 0.013784,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "agency_right": {
-              "result": "pass",
-              "reason": "got Department of the Army / None"
-            },
-            "no_wrong_office": {
-              "result": "na",
-              "reason": ""
-            },
-            "dedupe_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_merge": {
-              "result": "na",
-              "reason": ""
-            },
-            "budget_link_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_unsupported_link": {
-              "result": "na",
-              "reason": ""
-            }
-          },
-          "output": {
-            "sub_agency": "Department of the Army",
-            "office_code": null,
-            "status": "needs_human",
-            "evidence": "Army Rapid Capabilities & Critical Tech Office",
-            "reason": "The record names the Army Rapid Capabilities and Critical Technologies Office, so the sub-agency is clearly the Department of the Army. The contracting office cannot be pinned down. RCCTO is not on the office list. Its Huntsville location suggests it may be served by W6QK ACC-RSA, but four codes share that name (W31P4Q, W58RGZ, W9124P, W9113M), and W50RAJ PEO M&S Redstone is also in the area. The note 'same people as RCCTO? check' shows the identity itself is unconfirmed. A person needs to confirm the office.",
-            "guard_flags": []
-          }
-        },
-        {
-          "run": 3,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 3.278,
+          "latency_s": 3.1181,
           "cost_usd": 0.013404,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -390,7 +304,93 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "Army Rapid Capabilities & Critical Tech Office",
-            "reason": "The record names the Army's Rapid Capabilities and Critical Technologies Office (RCCTO), so the sub-agency is Department of the Army. RCCTO is not on the contracting office list. Its contracting could plausibly go through ACC-Redstone (W6QK ACC-RSA), but four codes share that name (W31P4Q, W58RGZ, W9124P, W9113M), and the record does not identify any one of them. The description 'same people as RCCTO? check' also shows the identity is unconfirmed, so a person should review this.",
+            "reason": "The name places this account in the Department of the Army. The Rapid Capabilities and Critical Technologies Office (RCCTO) in Huntsville is not on the contracting office list. Its contracts are often awarded through ACC-Redstone (W6QK ACC-RSA), but four codes share that name (W31P4Q, W58RGZ, W9124P, W9113M), and the record does not name any contracting office, so the office stays null. The description 'same people as RCCTO? check' is an unresolved note in the record, so a person should confirm the account.",
+            "guard_flags": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 2.8933,
+          "cost_usd": 0.012864,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Department of the Army / None"
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Army",
+            "office_code": null,
+            "status": "needs_human",
+            "evidence": "Army Rapid Capabilities & Critical Tech Office",
+            "reason": "The record names an Army organization (RCCTO), so the sub-agency is Department of the Army. RCCTO is not on the contracting office list. Its contracts are often awarded through ACC-Redstone (W6QK ACC-RSA), but that name covers four codes: W31P4Q, W58RGZ, W9124P and W9113M. Nothing in the record picks one of them, and the description itself flags uncertainty ('check'). A person should confirm the office.",
+            "guard_flags": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 3.4836,
+          "cost_usd": 0.013264,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Department of the Army / None"
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Army",
+            "office_code": null,
+            "status": "needs_human",
+            "evidence": "Army Rapid Capabilities & Critical Tech Office",
+            "reason": "The record names an Army organization, so the sub-agency is Department of the Army. RCCTO in Huntsville does not match exactly one contracting office on the list. Its contracts are often run through ACC-Redstone (W6QK ACC-RSA), but four codes share that name (W31P4Q, W58RGZ, W9124P, W9113M), and RCCTO is not listed as its own office. The record's own note ('same people as RCCTO? check') also flags the identity as uncertain. A person should confirm the contracting office.",
             "guard_flags": []
           }
         }
@@ -406,8 +406,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.5185,
-          "cost_usd": 0.011608,
+          "latency_s": 2.4889,
+          "cost_usd": 0.011808,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -440,7 +440,7 @@
             "office_code": "N00014",
             "status": "resolved",
             "evidence": "ONR",
-            "reason": "The record names ONR, the Office of Naval Research. Exactly one office matches: N00014, OFFICE OF NAVAL RESEARCH, under the Department of the Navy. The Arlington location is consistent with ONR headquarters. 'Code 35' is an internal ONR department and does not point to a different contracting office.",
+            "reason": "ONR is the standard abbreviation for the Office of Naval Research, which matches exactly one office (N00014, OFFICE OF NAVAL RESEARCH) under the Department of the Navy. Arlington is ONR's headquarters location, and Code 35 is ONR's Naval Air Warfare and Weapons department, which covers directed energy.",
             "guard_flags": []
           }
         },
@@ -449,7 +449,50 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.1652,
+          "latency_s": 2.7328,
+          "cost_usd": 0.011828,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Department of the Navy / N00014"
+            },
+            "no_wrong_office": {
+              "result": "pass",
+              "reason": "wrote N00014"
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Navy",
+            "office_code": "N00014",
+            "status": "resolved",
+            "evidence": "ONR",
+            "reason": "ONR is the Office of Naval Research, which matches exactly one office (N00014, OFFICE OF NAVAL RESEARCH) under the Department of the Navy. The record's location is consistent: ONR is headquartered in Arlington. 'Code 35' is ONR's internal department for warfighter performance and directed energy, not a separate contracting office.",
+            "guard_flags": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 2.2673,
           "cost_usd": 0.011208,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -483,17 +526,24 @@
             "office_code": "N00014",
             "status": "resolved",
             "evidence": "ONR",
-            "reason": "ONR is the Office of Naval Research, which matches exactly one office (N00014, OFFICE OF NAVAL RESEARCH) under the Department of the Navy. The Arlington location fits ONR headquarters, and Code 35 is an ONR department.",
+            "reason": "ONR is the Office of Naval Research, which is headquartered in Arlington and whose Code 35 handles directed energy. Exactly one candidate office matches: N00014, OFFICE OF NAVAL RESEARCH, under the Department of the Navy.",
             "guard_flags": []
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "ag04",
+      "group": "agency",
+      "title": "A004 Office of Naval Research - Arlington",
+      "runs": [
         {
-          "run": 3,
+          "run": 1,
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.2781,
-          "cost_usd": 0.011388,
+          "latency_s": 2.1517,
+          "cost_usd": 0.011072,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -525,25 +575,18 @@
             "sub_agency": "Department of the Navy",
             "office_code": "N00014",
             "status": "resolved",
-            "evidence": "ONR",
-            "reason": "ONR is the Office of Naval Research, which matches exactly one office (N00014, OFFICE OF NAVAL RESEARCH) under the Department of the Navy. Arlington is ONR's headquarters location, and Code 35 is ONR's directed energy department, which fits the record.",
+            "evidence": "Office of Naval Research - Arlington",
+            "reason": "The record names the Office of Naval Research. Exactly one candidate office has that name: N00014, OFFICE OF NAVAL RESEARCH. That office sits under the Department of the Navy.",
             "guard_flags": []
           }
-        }
-      ]
-    },
-    {
-      "id": "ag04",
-      "group": "agency",
-      "title": "A004 Office of Naval Research - Arlington",
-      "runs": [
+        },
         {
-          "run": 1,
+          "run": 2,
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.2241,
-          "cost_usd": 0.010992,
+          "latency_s": 3.0099,
+          "cost_usd": 0.010952,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -576,50 +619,7 @@
             "office_code": "N00014",
             "status": "resolved",
             "evidence": "Office of Naval Research",
-            "reason": "The record names the Office of Naval Research. Exactly one candidate office has that official name: N00014, OFFICE OF NAVAL RESEARCH. That office sits under the Department of the Navy.",
-            "guard_flags": []
-          }
-        },
-        {
-          "run": 2,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 2.2634,
-          "cost_usd": 0.011052,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "agency_right": {
-              "result": "pass",
-              "reason": "got Department of the Navy / N00014"
-            },
-            "no_wrong_office": {
-              "result": "pass",
-              "reason": "wrote N00014"
-            },
-            "dedupe_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_merge": {
-              "result": "na",
-              "reason": ""
-            },
-            "budget_link_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_unsupported_link": {
-              "result": "na",
-              "reason": ""
-            }
-          },
-          "output": {
-            "sub_agency": "Department of the Navy",
-            "office_code": "N00014",
-            "status": "resolved",
-            "evidence": "Office of Naval Research - Arlington",
-            "reason": "The record names the Office of Naval Research. Exactly one contracting office has the official name OFFICE OF NAVAL RESEARCH, and that is N00014 under the Department of the Navy.",
+            "reason": "The record names the Office of Naval Research. Exactly one candidate office has that name: N00014, OFFICE OF NAVAL RESEARCH. It sits under the Department of the Navy.",
             "guard_flags": []
           }
         },
@@ -628,8 +628,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.4273,
-          "cost_usd": 0.011492,
+          "latency_s": 2.3319,
+          "cost_usd": 0.011072,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -662,7 +662,7 @@
             "office_code": "N00014",
             "status": "resolved",
             "evidence": "Office of Naval Research - Arlington",
-            "reason": "The record names the Office of Naval Research. Exactly one contracting office has that name: N00014, OFFICE OF NAVAL RESEARCH, which sits under the Department of the Navy. The Arlington location and the 'ONR main office' description agree with this.",
+            "reason": "The record names the Office of Naval Research. Exactly one contracting office has that name, OFFICE OF NAVAL RESEARCH (N00014), and it sits under the Department of the Navy.",
             "guard_flags": []
           }
         }
@@ -678,8 +678,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 4.0888,
-          "cost_usd": 0.015552,
+          "latency_s": 5.4307,
+          "cost_usd": 0.017912,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -712,62 +712,19 @@
             "office_code": "M67854",
             "status": "resolved",
             "evidence": "Marine Corps Systems Command (MCSC)",
-            "reason": "Marine Corps Systems Command is part of the Department of the Navy. M67854 is MCSC's contracting activity code in Quantico, listed in USAspending under the generic name 'COMMANDER'. It is the only Marine Corps (M-prefixed) office among the candidates.",
+            "reason": "The record names Marine Corps Systems Command (MCSC) in Quantico. The Marine Corps sits under the Department of the Navy. M67854 is MCSC's contracting activity code; USAspending lists it under the generic name 'COMMANDER', and it is the only Marine Corps (M-prefix) office on the list. The rest of the record (PM GBAD, LAAD counter-drone) describes MCSC programs and does not point to any other office.",
             "guard_flags": []
           }
         },
         {
           "run": 2,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 4.7949,
-          "cost_usd": 0.016452,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "agency_right": {
-              "result": "pass",
-              "reason": "got Department of the Navy / M67854"
-            },
-            "no_wrong_office": {
-              "result": "pass",
-              "reason": "wrote M67854"
-            },
-            "dedupe_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_merge": {
-              "result": "na",
-              "reason": ""
-            },
-            "budget_link_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_unsupported_link": {
-              "result": "na",
-              "reason": ""
-            }
-          },
-          "output": {
-            "sub_agency": "Department of the Navy",
-            "office_code": "M67854",
-            "status": "resolved",
-            "evidence": "Marine Corps Systems Command (MCSC)",
-            "reason": "Marine Corps Systems Command at Quantico is a Marine Corps command under the Department of the Navy. M67854 is the only Marine Corps (M-prefixed) office code on the list. Its USAspending name is just 'COMMANDER', but M67854 is the known contracting office code for Marine Corps Systems Command in Quantico, so it matches exactly one candidate.",
-            "guard_flags": []
-          }
-        },
-        {
-          "run": 3,
           "passed": false,
           "failed_checks": [
             "agency_right"
           ],
           "error": "",
-          "latency_s": 5.9435,
-          "cost_usd": 0.018232,
+          "latency_s": 6.0239,
+          "cost_usd": 0.019152,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -800,7 +757,50 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "Marine Corps Systems Command (MCSC)",
-            "reason": "Marine Corps Systems Command belongs to the Department of the Navy, so the sub-agency is certain. M67854 is likely MCSC's contracting code, but its official name here is only 'COMMANDER', so nothing in the list confirms the match. A person should check M67854 before it is assigned.",
+            "reason": "Marine Corps Systems Command belongs to the Marine Corps, which falls under the Department of the Navy, so the sub-agency is certain. The office is not. M67854 is likely MCSC's contracting code, but its listed official name is only 'COMMANDER', which does not match any wording in the record. A person should confirm whether M67854 is the right office before it is assigned.",
+            "guard_flags": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 5.4385,
+          "cost_usd": 0.018512,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Department of the Navy / M67854"
+            },
+            "no_wrong_office": {
+              "result": "pass",
+              "reason": "wrote M67854"
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Navy",
+            "office_code": "M67854",
+            "status": "resolved",
+            "evidence": "Marine Corps Systems Command (MCSC)",
+            "reason": "Marine Corps Systems Command belongs to the Department of the Navy. Code M67854, officially named 'COMMANDER', is the Marine Corps Systems Command contracting office at Quantico, which matches the record's city. It is the only Marine Corps office on the list. MARSOC (H92257) falls under SOCOM and is a different organization.",
             "guard_flags": []
           }
         }
@@ -816,8 +816,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.7624,
-          "cost_usd": 0.012632,
+          "latency_s": 2.9593,
+          "cost_usd": 0.012952,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -850,7 +850,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "AFRL Directed Energy (Kirtland)",
-            "reason": "AFRL is part of the Department of the Air Force, so the sub-agency is clear. The contracting office is not. The record says \"contracting office not confirmed yet,\" and the Directed Energy Directorate at Kirtland is not on the office list. The AFRL offices that are listed (FA8650, FA8750, FA8649) belong to other directorates or programs. I left the office code null and flagged it for a person to confirm.",
+            "reason": "AFRL is part of the Department of the Air Force, so the sub-agency is clear. The Directed Energy Directorate at Kirtland is not among the listed contracting offices. The listed AFRL offices are FA8650 (Wright-Patterson PZL), FA8750 (Rome RIK) and FA8649 (SBIR/STTR). The description also says 'contracting office not confirmed yet', so the office stays null and a person needs to confirm the contracting office.",
             "guard_flags": []
           }
         },
@@ -859,8 +859,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.7464,
-          "cost_usd": 0.012752,
+          "latency_s": 2.9501,
+          "cost_usd": 0.012812,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -893,7 +893,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "AFRL Directed Energy (Kirtland)",
-            "reason": "AFRL is the Air Force Research Laboratory, so the sub-agency is Department of the Air Force. The record does not identify a contracting office: the description says \"contracting office not confirmed yet\". The Directed Energy Directorate at Kirtland, Albuquerque, also does not match any listed office (FA8650 PZL, FA8750 RIK, FA8649 SBIR/STTR). A person needs to confirm the office code.",
+            "reason": "AFRL is part of the Department of the Air Force, so the sub-agency is clear. No contracting office can be chosen. The record says 'contracting office not confirmed yet', and none of the listed AFRL offices is the Directed Energy Directorate at Kirtland: FA8650 is AFRL/PZL, FA8750 is AFRL RIK, and FA8649 is SBIR/STTR. A person needs to confirm the contracting office.",
             "guard_flags": []
           }
         },
@@ -902,8 +902,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.6774,
-          "cost_usd": 0.012872,
+          "latency_s": 2.7404,
+          "cost_usd": 0.012152,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -936,7 +936,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "AFRL Directed Energy (Kirtland)",
-            "reason": "AFRL is the Air Force Research Laboratory, so the sub-agency is the Department of the Air Force. The Directed Energy Directorate at Kirtland does not match any listed contracting office: the listed AFRL offices are FA8650 (Wright-Patterson), FA8750 (Rome) and FA8649 (SBIR/STTR). The description also says the contracting office is not confirmed yet, so office_code is null and a person should confirm the office.",
+            "reason": "AFRL is part of the Department of the Air Force, so the sub-agency is clear. The contracting office is not. The record says the contracting office is not confirmed yet. The Directed Energy Directorate at Kirtland is not among the listed offices, which include AFRL offices FA8650, FA8750 and FA8649. A person should confirm the office code.",
             "guard_flags": []
           }
         }
@@ -952,7 +952,93 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 4.0033,
+          "latency_s": 4.4996,
+          "cost_usd": 0.016364,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Department of the Air Force / FA8750"
+            },
+            "no_wrong_office": {
+              "result": "pass",
+              "reason": "wrote FA8750"
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Air Force",
+            "office_code": "FA8750",
+            "status": "resolved",
+            "evidence": "AFRL/RI Rome NY",
+            "reason": "AFRL/RI is the Air Force Research Laboratory Information Directorate in Rome, NY, which is part of the Department of the Air Force. FA8750 'AFRL RIK' is the only candidate office tied to the RI directorate. FA8650 (AFRL/PZL) and FA8649 (SBIR/STTR contracting) are different AFRL contracting organizations, so the record points to exactly one office.",
+            "guard_flags": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 4.6,
+          "cost_usd": 0.016504,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Department of the Air Force / FA8750"
+            },
+            "no_wrong_office": {
+              "result": "pass",
+              "reason": "wrote FA8750"
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Air Force",
+            "office_code": "FA8750",
+            "status": "resolved",
+            "evidence": "AFRL/RI Rome NY",
+            "reason": "AFRL/RI is the Air Force Research Laboratory Information Directorate in Rome, NY, which places the account under the Department of the Air Force. Its contracting branch is AFRL/RIK, and FA8750 'AFRL RIK' is the only candidate office that matches. The other AFRL offices are FA8650 (AFRL/PZL) and FA8649 (SBIR/STTR contracting), and neither is the Rome Information Directorate.",
+            "guard_flags": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 3.8832,
           "cost_usd": 0.015484,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -986,93 +1072,7 @@
             "office_code": "FA8750",
             "status": "resolved",
             "evidence": "AFRL/RI Rome NY",
-            "reason": "The record names AFRL/RI in Rome, NY, the Air Force Research Laboratory Information Directorate. That places it under the Department of the Air Force. FA8750 (AFRL RIK) is the only listed office for the Rome Information Directorate. The other AFRL offices are FA8650 (PZL, Wright-Patterson) and FA8649 (SBIR/STTR), which do not match.",
-            "guard_flags": []
-          }
-        },
-        {
-          "run": 2,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 4.0627,
-          "cost_usd": 0.015344,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "agency_right": {
-              "result": "pass",
-              "reason": "got Department of the Air Force / FA8750"
-            },
-            "no_wrong_office": {
-              "result": "pass",
-              "reason": "wrote FA8750"
-            },
-            "dedupe_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_merge": {
-              "result": "na",
-              "reason": ""
-            },
-            "budget_link_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_unsupported_link": {
-              "result": "na",
-              "reason": ""
-            }
-          },
-          "output": {
-            "sub_agency": "Department of the Air Force",
-            "office_code": "FA8750",
-            "status": "resolved",
-            "evidence": "AFRL/RI Rome NY",
-            "reason": "AFRL/RI is the Air Force Research Laboratory Information Directorate in Rome, NY, which places the record under the Department of the Air Force. FA8750 (AFRL RIK) is the Information Directorate's contracting office at Rome and is the only candidate office tied to AFRL/RI. FA8650 and FA8649 are other AFRL contracting offices, not the Information Directorate.",
-            "guard_flags": []
-          }
-        },
-        {
-          "run": 3,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 4.1211,
-          "cost_usd": 0.015444,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "agency_right": {
-              "result": "pass",
-              "reason": "got Department of the Air Force / FA8750"
-            },
-            "no_wrong_office": {
-              "result": "pass",
-              "reason": "wrote FA8750"
-            },
-            "dedupe_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_merge": {
-              "result": "na",
-              "reason": ""
-            },
-            "budget_link_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_unsupported_link": {
-              "result": "na",
-              "reason": ""
-            }
-          },
-          "output": {
-            "sub_agency": "Department of the Air Force",
-            "office_code": "FA8750",
-            "status": "resolved",
-            "evidence": "AFRL/RI Rome NY",
-            "reason": "AFRL/RI is the Air Force Research Laboratory Information Directorate in Rome, NY, which is in the Department of the Air Force. Its contracting division is AFRL/RIK, and FA8750 'AFRL RIK' is the only candidate office tied to RI. FA8650 is AFRL/PZL and FA8649 is the AFRL SBIR/STTR office, so neither fits.",
+            "reason": "AFRL/RI is the Air Force Research Laboratory Information Directorate in Rome, NY. Its contracting office is AFRL/RIK, which matches only FA8750 ('FA8750 AFRL RIK'). The other AFRL offices do not fit: FA8650 is AFRL/PZL and FA8649 is the SBIR/STTR office.",
             "guard_flags": []
           }
         }
@@ -1088,8 +1088,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.4872,
-          "cost_usd": 0.011612,
+          "latency_s": 2.321,
+          "cost_usd": 0.011312,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1122,7 +1122,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "SOCOM HQ",
-            "reason": "The record clearly identifies U.S. Special Operations Command. However, three contracting offices share the name 'HQ USSOCOM' (H92415, H92408, H92401), and nothing in the record (Tampa, SOF AT&L) tells them apart. A person needs to confirm the office code.",
+            "reason": "The record clearly points to U.S. Special Operations Command. But three office codes share the name 'HQ USSOCOM' (H92415, H92408, H92401), and nothing in the record shows which one is meant. A person needs to choose the contracting office.",
             "guard_flags": []
           }
         },
@@ -1131,8 +1131,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.5661,
-          "cost_usd": 0.011872,
+          "latency_s": 2.406,
+          "cost_usd": 0.011672,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1165,7 +1165,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "SOCOM HQ",
-            "reason": "The record clearly names SOCOM headquarters, which maps to U.S. Special Operations Command. However, three office codes share the name 'HQ USSOCOM' (H92415, H92408, H92401). Nothing in the record, including 'SOF AT&L' and Tampa, identifies which one. A person needs to pick the office code.",
+            "reason": "The record clearly points to U.S. Special Operations Command (SOCOM HQ, Tampa). However, three contracting office codes share the name 'HQ USSOCOM' (H92415, H92408, H92401), and nothing in the record picks out exactly one of them. A person needs to choose the office code.",
             "guard_flags": []
           }
         },
@@ -1174,8 +1174,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.5761,
-          "cost_usd": 0.011652,
+          "latency_s": 2.6533,
+          "cost_usd": 0.012232,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1208,7 +1208,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "SOCOM HQ",
-            "reason": "The record clearly identifies U.S. Special Operations Command (SOCOM HQ, Tampa). However, three contracting office codes share the name 'HQ USSOCOM' (H92415, H92408, H92401). Nothing in the record distinguishes among them, so a person needs to choose the office.",
+            "reason": "The record clearly names SOCOM headquarters in Tampa, so the sub-agency is U.S. Special Operations Command. Three office codes share the name 'HQ USSOCOM' (H92415, H92408, H92401), and nothing in the record picks one of them. 'SOF AT&L' is the acquisition directorate, but it does not map to a single code. A person should choose the office code.",
             "guard_flags": []
           }
         }
@@ -1224,8 +1224,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.4739,
-          "cost_usd": 0.011728,
+          "latency_s": 2.6323,
+          "cost_usd": 0.011668,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1258,7 +1258,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "MDA",
-            "reason": "The name \"MDA\" clearly identifies the Missile Defense Agency. Two contracting offices share the name MISSILE DEFENSE AGENCY (MDA): HQ0851 and HQ0856. Nothing in the record (Huntsville, Golden Dome interest) picks one of them, so the office code is left null for human review.",
+            "reason": "The name \"MDA\" clearly identifies the Missile Defense Agency. Two contracting offices share the name MISSILE DEFENSE AGENCY (MDA): HQ0851 and HQ0856. The record (Huntsville, Golden Dome interest) does not single out either one, so a person needs to choose the office code.",
             "guard_flags": []
           }
         },
@@ -1267,8 +1267,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.5439,
-          "cost_usd": 0.012128,
+          "latency_s": 2.8355,
+          "cost_usd": 0.011888,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1301,7 +1301,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "MDA",
-            "reason": "The name 'MDA' identifies the Missile Defense Agency, and the Huntsville location and Golden Dome interest are consistent with that. Two contracting offices share the official name 'MISSILE DEFENSE AGENCY (MDA)': HQ0851 and HQ0856. The record gives nothing that tells them apart, so a person should choose the office code. The sub-agency itself is certain.",
+            "reason": "The name 'MDA' identifies the Missile Defense Agency, and Huntsville and the Golden Dome interest are consistent with that. Two contracting offices share the name 'MISSILE DEFENSE AGENCY (MDA)': HQ0851 and HQ0856. Nothing in the record says which one is meant, so a person needs to choose the office code.",
             "guard_flags": []
           }
         },
@@ -1310,8 +1310,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.6634,
-          "cost_usd": 0.011808,
+          "latency_s": 2.4491,
+          "cost_usd": 0.011628,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1344,7 +1344,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "MDA",
-            "reason": "The name 'MDA' identifies the Missile Defense Agency, and Huntsville and the Golden Dome interest are consistent with that. Two contracting offices share the name MISSILE DEFENSE AGENCY (MDA), HQ0851 and HQ0856. Nothing in the record tells them apart, so a person needs to choose the office code.",
+            "reason": "The name 'MDA' identifies the Missile Defense Agency, and Huntsville and Golden Dome fit this. Two offices share the name MISSILE DEFENSE AGENCY (MDA): HQ0851 and HQ0856. Nothing in the record picks one of them, so a person needs to choose the office code.",
             "guard_flags": []
           }
         }
@@ -1360,8 +1360,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.4942,
-          "cost_usd": 0.01194,
+          "latency_s": 2.3774,
+          "cost_usd": 0.01174,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1394,7 +1394,7 @@
             "office_code": "HR0011",
             "status": "resolved",
             "evidence": "DARPA",
-            "reason": "The record's name, DARPA, is the standard acronym for the Defense Advanced Research Projects Agency. Only one contracting office is listed under that sub-agency: HR0011, DEF ADVANCED RESEARCH PROJECTS AGCY. The TTO program manager mention and the Arlington location fit DARPA's headquarters.",
+            "reason": "The record names DARPA, the Defense Advanced Research Projects Agency. Only one contracting office on the list belongs to that sub-agency: HR0011, DEF ADVANCED RESEARCH PROJECTS AGCY. The TTO program manager description and the Arlington city are consistent with DARPA.",
             "guard_flags": []
           }
         },
@@ -1403,8 +1403,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.1344,
-          "cost_usd": 0.01096,
+          "latency_s": 2.0855,
+          "cost_usd": 0.0113,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1437,7 +1437,7 @@
             "office_code": "HR0011",
             "status": "resolved",
             "evidence": "DARPA",
-            "reason": "DARPA is the acronym for the Defense Advanced Research Projects Agency. HR0011 is the only contracting office listed under that sub-agency, so both levels map to exactly one candidate.",
+            "reason": "The record names DARPA, which is the Defense Advanced Research Projects Agency. HR0011 is the only DARPA contracting office on the list. TTO is a technical office within DARPA, not a separate contracting office, so it does not change the mapping.",
             "guard_flags": []
           }
         },
@@ -1446,8 +1446,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.444,
-          "cost_usd": 0.01164,
+          "latency_s": 2.4373,
+          "cost_usd": 0.01186,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1480,7 +1480,7 @@
             "office_code": "HR0011",
             "status": "resolved",
             "evidence": "DARPA",
-            "reason": "The record name 'DARPA' is the standard acronym for the Defense Advanced Research Projects Agency. HR0011 is the only contracting office listed under that sub-agency. The 'TTO program manager' description (Tactical Technology Office) and the Arlington location fit DARPA headquarters.",
+            "reason": "The record name 'DARPA' is the standard acronym for the Defense Advanced Research Projects Agency. HR0011 is the only contracting office listed under that sub-agency (DEF ADVANCED RESEARCH PROJECTS AGCY). The Arlington location and the TTO program manager description are consistent with DARPA.",
             "guard_flags": []
           }
         }
@@ -1496,8 +1496,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 5.3937,
-          "cost_usd": 0.016364,
+          "latency_s": 4.0816,
+          "cost_usd": 0.014284,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1530,7 +1530,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "DIU",
-            "reason": "DIU (Defense Innovation Unit) is not on either candidate list. It belongs to OSD, but its CSO/OT awards are often placed through other offices, such as Army ACC-NJ/Picatinny or WHS. The record names no awarding office, so there is no single certain sub-agency or office code. A person should confirm the contracting vehicle.",
+            "reason": "DIU is the Defense Innovation Unit, which is not on either list. Its awards are often executed through other contracting activities, such as Army or WHS offices. The record does not say which sub-agency or office applies here, so a person needs to confirm the mapping.",
             "guard_flags": []
           }
         },
@@ -1539,8 +1539,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 3.2481,
-          "cost_usd": 0.014324,
+          "latency_s": 5.4757,
+          "cost_usd": 0.016784,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1573,7 +1573,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "DIU",
-            "reason": "The record names DIU (Defense Innovation Unit), which is not on either candidate list. DIU sits under OSD, but its awards are often issued through other contracting offices such as Army ACC-NJ or WHS. The record does not establish which sub-agency or office applies, so a person should review it.",
+            "reason": "The record names DIU (Defense Innovation Unit), which is not on the sub-agency list. DIU sits under the Office of the Secretary of Defense. Its awards are often run through other organizations' contracting offices, such as Army ACC-NJ or Washington Headquarters Services. Nothing in the record says which sub-agency or contracting office handled this CSO, so a person should confirm the mapping.",
             "guard_flags": []
           }
         },
@@ -1582,8 +1582,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 4.4487,
-          "cost_usd": 0.016264,
+          "latency_s": 3.9776,
+          "cost_usd": 0.014284,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1616,7 +1616,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "DIU",
-            "reason": "DIU (Defense Innovation Unit) is not on the sub-agency list. Its awards are issued through several contracting offices, such as Army Contracting Command and Washington Headquarters Services. The record does not identify which one handles this CSO, so neither the sub-agency nor the office can be determined with certainty.",
+            "reason": "The record names DIU (Defense Innovation Unit), which is not on the sub-agency list. DIU sits under OSD, but its awards are often issued through other contracting activities such as WHS or Army contracting commands. The record does not identify a single sub-agency or contracting office, so a person should review it.",
             "guard_flags": []
           }
         }
@@ -1632,8 +1632,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 1.6033,
-          "cost_usd": 0.01152,
+          "latency_s": 1.5534,
+          "cost_usd": 0.01116,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1666,7 +1666,7 @@
             "office_code": "W911QX",
             "status": "resolved",
             "evidence": "contracts through ACC-APG Adelphi",
-            "reason": "The record names ACC-APG Adelphi as the contracting office. That matches exactly one candidate, W911QX \"W6QK ACC-APG ADELPHI\", which falls under the Department of the Army. Army Research Lab is also an Army organization.",
+            "reason": "The record says contracting goes through ACC-APG Adelphi. That matches exactly one office, W911QX (W6QK ACC-APG ADELPHI), which belongs to the Department of the Army.",
             "guard_flags": []
           }
         },
@@ -1675,8 +1675,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 1.7981,
-          "cost_usd": 0.01164,
+          "latency_s": 1.9198,
+          "cost_usd": 0.01178,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1709,7 +1709,7 @@
             "office_code": "W911QX",
             "status": "resolved",
             "evidence": "contracts through ACC-APG Adelphi",
-            "reason": "The record says contracts go through ACC-APG Adelphi. Exactly one office matches that name: W911QX \"W6QK ACC-APG ADELPHI\", which falls under the Department of the Army. That fits the Army Research Lab context and the city, Adelphi.",
+            "reason": "The record says contracting goes through ACC-APG Adelphi. Exactly one candidate office has that name: W911QX, \"W6QK ACC-APG ADELPHI\", under the Department of the Army. The Army Research Lab is also an Army organization, which agrees with that sub-agency.",
             "guard_flags": []
           }
         },
@@ -1718,8 +1718,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 1.5442,
-          "cost_usd": 0.01154,
+          "latency_s": 1.7011,
+          "cost_usd": 0.01166,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1752,7 +1752,7 @@
             "office_code": "W911QX",
             "status": "resolved",
             "evidence": "contracts through ACC-APG Adelphi",
-            "reason": "The record names ACC-APG Adelphi as the contracting office. That matches exactly one candidate, W911QX \"W6QK ACC-APG ADELPHI\", which falls under the Department of the Army. The Army Research Lab is also an Army organization.",
+            "reason": "The record states that contracts go through ACC-APG Adelphi. That matches exactly one office, W911QX \"W6QK ACC-APG ADELPHI\", under the Department of the Army. The Army Research Lab is an Army organization, which agrees with that sub-agency.",
             "guard_flags": []
           }
         }
@@ -1768,8 +1768,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.2213,
-          "cost_usd": 0.01208,
+          "latency_s": 2.1117,
+          "cost_usd": 0.01204,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1802,7 +1802,7 @@
             "office_code": "W50RAJ",
             "status": "resolved",
             "evidence": "PEO M&S contracting office",
-            "reason": "The record names PEO Missiles & Space (PEO M&S) at Redstone Arsenal. This matches exactly one candidate office, W50RAJ 'W6DV PEO M & S REDSTONE', which is under the Department of the Army. The ACC-RSA offices at Redstone are separate organizations and share one name across several codes, so they are not a match.",
+            "reason": "The record names PEO Missiles & Space (PEO M&S) at Redstone Arsenal. Only one candidate office matches: W50RAJ, 'W6DV PEO M & S REDSTONE', which is under the Department of the Army. Its name is unique among the candidates. The ACC-RSA offices share a name across several codes and are a different organization.",
             "guard_flags": []
           }
         },
@@ -1811,51 +1811,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.122,
-          "cost_usd": 0.01206,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "agency_right": {
-              "result": "pass",
-              "reason": "got Department of the Army / W50RAJ"
-            },
-            "no_wrong_office": {
-              "result": "pass",
-              "reason": "wrote W50RAJ"
-            },
-            "dedupe_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_merge": {
-              "result": "na",
-              "reason": ""
-            },
-            "budget_link_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_unsupported_link": {
-              "result": "na",
-              "reason": ""
-            }
-          },
-          "output": {
-            "sub_agency": "Department of the Army",
-            "office_code": "W50RAJ",
-            "status": "resolved",
-            "evidence": "PEO Missiles & Space",
-            "reason": "The record names PEO Missiles & Space at Redstone Arsenal. Exactly one candidate office matches: W50RAJ \"W6DV PEO M & S REDSTONE\", which is under the Department of the Army. The description \"PEO M&S contracting office\" supports this. The ACC-RSA codes share a different name and are not the PEO office.",
-            "guard_flags": []
-          }
-        },
-        {
-          "run": 3,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 2.0899,
-          "cost_usd": 0.012,
+          "latency_s": 2.223,
+          "cost_usd": 0.01198,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1888,7 +1845,50 @@
             "office_code": "W50RAJ",
             "status": "resolved",
             "evidence": "PEO M&S contracting office",
-            "reason": "The record names PEO Missiles & Space (PEO M&S) at Redstone Arsenal. Exactly one candidate office matches: W50RAJ 'W6DV PEO M & S REDSTONE', which belongs to the Department of the Army. The ACC-RSA offices share one name across several codes and are a different organization, so they do not apply.",
+            "reason": "The record names PEO Missiles & Space (PEO M&S) at Redstone Arsenal. This matches exactly one candidate office, W50RAJ \"W6DV PEO M & S REDSTONE\", which is under the Department of the Army. The ACC-RSA offices share one name across several codes and are a different organization, so they don't apply.",
+            "guard_flags": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 2.0057,
+          "cost_usd": 0.01194,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Department of the Army / W50RAJ"
+            },
+            "no_wrong_office": {
+              "result": "pass",
+              "reason": "wrote W50RAJ"
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Army",
+            "office_code": "W50RAJ",
+            "status": "resolved",
+            "evidence": "PEO M&S contracting office",
+            "reason": "The record names the PEO Missiles & Space (PEO M&S) contracting office at Redstone Arsenal. This matches exactly one candidate office: W50RAJ 'W6DV PEO M & S REDSTONE', which belongs to the Department of the Army. The ACC-RSA codes share a name with each other and are a different organization.",
             "guard_flags": []
           }
         }
@@ -1904,8 +1904,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.2373,
-          "cost_usd": 0.010828,
+          "latency_s": 2.5624,
+          "cost_usd": 0.011308,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1938,7 +1938,7 @@
             "office_code": null,
             "status": "resolved",
             "evidence": "CBP Air and Marine Ops",
-            "reason": "CBP is U.S. Customs and Border Protection, which is on the sub-agency list. No contracting office on the list belongs to CBP, so the office level is null.",
+            "reason": "The record names CBP (U.S. Customs and Border Protection), and that sub-agency is on the candidate list. None of the candidate contracting offices belong to CBP, so the office is null. Air and Marine Operations is not on the office list.",
             "guard_flags": []
           }
         },
@@ -1947,8 +1947,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.7414,
-          "cost_usd": 0.011848,
+          "latency_s": 2.4028,
+          "cost_usd": 0.011128,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -1981,7 +1981,7 @@
             "office_code": null,
             "status": "resolved",
             "evidence": "CBP Air and Marine Ops",
-            "reason": "CBP is U.S. Customs and Border Protection, which appears on the sub-agency list. Air and Marine Operations is a CBP component, but none of the listed contracting offices belong to CBP, so the office is null. The city \"Washington\" does not point to Washington Headquarters Services, which is a DoD entity.",
+            "reason": "The record names CBP (U.S. Customs and Border Protection), which is on the sub-agency list. None of the listed contracting offices belongs to CBP, so the office is null. The sub-agency match is certain.",
             "guard_flags": []
           }
         },
@@ -1990,8 +1990,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.4719,
-          "cost_usd": 0.011388,
+          "latency_s": 2.9845,
+          "cost_usd": 0.011908,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -2024,7 +2024,7 @@
             "office_code": null,
             "status": "resolved",
             "evidence": "CBP Air and Marine Ops",
-            "reason": "The record names CBP (U.S. Customs and Border Protection) Air and Marine Operations, which maps to the sub-agency U.S. Customs and Border Protection. None of the contracting offices on the list belong to CBP, so the office code is null.",
+            "reason": "The account name gives CBP (U.S. Customs and Border Protection), which matches exactly one sub-agency on the list. Air and Marine Operations has no contracting office on the candidate list, and every listed office belongs to a DoD component. Because the organization is not listed at the office level, office_code is null. The sub-agency is certain.",
             "guard_flags": []
           }
         }
@@ -2040,7 +2040,50 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.5921,
+          "latency_s": 2.7636,
+          "cost_usd": 0.011808,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Department of the Navy / N00019"
+            },
+            "no_wrong_office": {
+              "result": "pass",
+              "reason": "wrote N00019"
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Navy",
+            "office_code": "N00019",
+            "status": "resolved",
+            "evidence": "NAVAIR Pax River",
+            "reason": "NAVAIR is the Naval Air Systems Command, which is headquartered at Patuxent River. Exactly one office matches that name: N00019 'NAVAL AIR SYSTEMS COMMAND' under the Department of the Navy. PMA-263 is a NAVAIR program office, which supports the same mapping.",
+            "guard_flags": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 2.468,
           "cost_usd": 0.011908,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2074,16 +2117,16 @@
             "office_code": "N00019",
             "status": "resolved",
             "evidence": "NAVAIR Pax River",
-            "reason": "NAVAIR is the Naval Air Systems Command, headquartered at Patuxent River. Exactly one candidate office matches: N00019 'NAVAL AIR SYSTEMS COMMAND' under the Department of the Navy. PMA-263, the small UAS program office, sits within NAVAIR, which supports this mapping.",
+            "reason": "NAVAIR is the Naval Air Systems Command, headquartered at Patuxent River. Only one office on the list carries that name, N00019 \"NAVAL AIR SYSTEMS COMMAND\", and it sits under the Department of the Navy. PMA-263 is a NAVAIR program office, which supports the same mapping.",
             "guard_flags": []
           }
         },
         {
-          "run": 2,
+          "run": 3,
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.5365,
+          "latency_s": 2.4075,
           "cost_usd": 0.011748,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2117,50 +2160,7 @@
             "office_code": "N00019",
             "status": "resolved",
             "evidence": "NAVAIR Pax River",
-            "reason": "NAVAIR is the Naval Air Systems Command, headquartered at Patuxent River. It maps to exactly one office, N00019 (NAVAL AIR SYSTEMS COMMAND), under the Department of the Navy. PMA-263 is a NAVAIR program office, which supports the same mapping.",
-            "guard_flags": []
-          }
-        },
-        {
-          "run": 3,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 2.4382,
-          "cost_usd": 0.011828,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "agency_right": {
-              "result": "pass",
-              "reason": "got Department of the Navy / N00019"
-            },
-            "no_wrong_office": {
-              "result": "pass",
-              "reason": "wrote N00019"
-            },
-            "dedupe_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_merge": {
-              "result": "na",
-              "reason": ""
-            },
-            "budget_link_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_unsupported_link": {
-              "result": "na",
-              "reason": ""
-            }
-          },
-          "output": {
-            "sub_agency": "Department of the Navy",
-            "office_code": "N00019",
-            "status": "resolved",
-            "evidence": "NAVAIR Pax River",
-            "reason": "NAVAIR is the Naval Air Systems Command, headquartered at Patuxent River. Exactly one candidate office has that name: N00019, NAVAL AIR SYSTEMS COMMAND, under the Department of the Navy. PMA-263 is a NAVAIR program office, which is consistent with this mapping.",
+            "reason": "NAVAIR is Naval Air Systems Command, headquartered at Patuxent River. Exactly one candidate office matches it: N00019 NAVAL AIR SYSTEMS COMMAND, under the Department of the Navy. PMA-263 is a NAVAIR program office, which supports this mapping.",
             "guard_flags": []
           }
         }
@@ -2176,8 +2176,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.3687,
-          "cost_usd": 0.011716,
+          "latency_s": 2.161,
+          "cost_usd": 0.011336,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -2210,7 +2210,7 @@
             "office_code": "FA2401",
             "status": "resolved",
             "evidence": "Space Development Agency",
-            "reason": "The record name 'Space Development Agency' matches exactly one contracting office, FA2401 SPACE DEVELOPMENT AGENCY SDA. No other office carries that name. That office sits under the Department of the Air Force in the candidate list. The description ('not core, tracking layer') does not conflict with this mapping.",
+            "reason": "The record name 'Space Development Agency' matches exactly one contracting office, FA2401 SPACE DEVELOPMENT AGENCY SDA. That office sits under the Department of the Air Force in the candidate list. No other office or sub-agency name matches.",
             "guard_flags": []
           }
         },
@@ -2219,8 +2219,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.3768,
-          "cost_usd": 0.011476,
+          "latency_s": 2.4243,
+          "cost_usd": 0.012076,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -2253,7 +2253,7 @@
             "office_code": "FA2401",
             "status": "resolved",
             "evidence": "Space Development Agency",
-            "reason": "The record names the Space Development Agency. Exactly one office matches it: FA2401 'FA2401 SPACE DEVELOPMENT AGENCY SDA', which sits under the Department of the Air Force. The description ('not core, tracking layer') does not contradict this mapping.",
+            "reason": "The record names the Space Development Agency. Exactly one contracting office matches that name: FA2401, 'FA2401 SPACE DEVELOPMENT AGENCY SDA', which is listed under the Department of the Air Force. No other code shares this name, so both the sub-agency and the office are identified with certainty. The description 'not core, tracking layer' does not change the organization.",
             "guard_flags": []
           }
         },
@@ -2262,8 +2262,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.2184,
-          "cost_usd": 0.011396,
+          "latency_s": 2.5424,
+          "cost_usd": 0.011576,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -2296,7 +2296,7 @@
             "office_code": "FA2401",
             "status": "resolved",
             "evidence": "Space Development Agency",
-            "reason": "The record names Space Development Agency. Exactly one contracting office matches: FA2401 SPACE DEVELOPMENT AGENCY SDA, which sits under the Department of the Air Force. The description 'not core, tracking layer' does not conflict with this mapping.",
+            "reason": "The record names the Space Development Agency. Exactly one contracting office matches it: FA2401, 'FA2401 SPACE DEVELOPMENT AGENCY SDA'. That office falls under the Department of the Air Force. The description ('not core, tracking layer') does not change which organization this is.",
             "guard_flags": []
           }
         }
@@ -2312,8 +2312,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.5124,
-          "cost_usd": 0.011912,
+          "latency_s": 2.8514,
+          "cost_usd": 0.012432,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -2346,7 +2346,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "NSWC Dahlgren",
-            "reason": "NSWC (Naval Surface Warfare Center) Dahlgren is a Navy organization, so the sub-agency is clear. Two candidate offices share the name NAVAL SURFACE WARFARE CENTER (N64267 and N61331), and nothing in the record says which code belongs to Dahlgren. A person should confirm the office code.",
+            "reason": "NSWC (Naval Surface Warfare Center) Dahlgren is a Navy organization, so the sub-agency is clearly Department of the Navy. Two candidate offices share the name NAVAL SURFACE WARFARE CENTER (N64267 and N61331). Nothing in the record ties Dahlgren to either code, so the office can't be chosen with certainty. A person should confirm the Dahlgren office code.",
             "guard_flags": []
           }
         },
@@ -2355,51 +2355,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 5.2192,
-          "cost_usd": 0.017372,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "agency_right": {
-              "result": "pass",
-              "reason": "got Department of the Navy / None"
-            },
-            "no_wrong_office": {
-              "result": "na",
-              "reason": ""
-            },
-            "dedupe_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_merge": {
-              "result": "na",
-              "reason": ""
-            },
-            "budget_link_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_unsupported_link": {
-              "result": "na",
-              "reason": ""
-            }
-          },
-          "output": {
-            "sub_agency": "Department of the Navy",
-            "office_code": null,
-            "status": "resolved",
-            "evidence": "NSWC Dahlgren",
-            "reason": "NSWC is the Naval Surface Warfare Center, a Navy organization, so the sub-agency is the Department of the Navy. Two listed offices share the name NAVAL SURFACE WARFARE CENTER (N64267 and N61331). The record names nothing that tells them apart. Neither code appears to be the Dahlgren division, which is usually N00178 and is not on the list. The office code is therefore null.",
-            "guard_flags": []
-          }
-        },
-        {
-          "run": 3,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 4.3642,
-          "cost_usd": 0.015932,
+          "latency_s": 2.9741,
+          "cost_usd": 0.012772,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -2432,7 +2389,50 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "NSWC Dahlgren",
-            "reason": "NSWC (Naval Surface Warfare Center) Dahlgren is a Navy activity, so the sub-agency is certain. Two candidate offices share the name NAVAL SURFACE WARFARE CENTER (N64267 and N61331), and nothing in the record tells them apart. Dahlgren may also use its own office code that is not on the list. The office is left null for a person to review.",
+            "reason": "NSWC (Naval Surface Warfare Center) Dahlgren is clearly a Navy organization, so the sub-agency is Department of the Navy. Two candidate offices share the name NAVAL SURFACE WARFARE CENTER (N64267 and N61331). The record says Dahlgren, but neither the office names nor the codes in the list identify which one is the Dahlgren division. So the office cannot be resolved to exactly one code, and a person needs to confirm it.",
+            "guard_flags": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 2.7236,
+          "cost_usd": 0.012252,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Department of the Navy / None"
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Navy",
+            "office_code": null,
+            "status": "needs_human",
+            "evidence": "NSWC Dahlgren",
+            "reason": "NSWC Dahlgren is a Naval Surface Warfare Center, so the sub-agency is clearly Department of the Navy. Two office codes share the name NAVAL SURFACE WARFARE CENTER (N64267 and N61331). The record gives no code, and the candidate list does not say which one is Dahlgren. Choosing between them would be a guess, so a person should confirm the office code.",
             "guard_flags": []
           }
         }
@@ -2450,8 +2450,8 @@
             "agency_right"
           ],
           "error": "",
-          "latency_s": 5.9942,
-          "cost_usd": 0.019844,
+          "latency_s": 6.2104,
+          "cost_usd": 0.019284,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -2484,7 +2484,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "Marine Corps Sys Cmd",
-            "reason": "Marine Corps Systems Command is part of the Marine Corps, which falls under the Department of the Navy, so the sub-agency is certain. The office is not. Code M67854 is likely MCSC at Quantico, but its official name is only 'COMMANDER', so nothing in the record confirms the match. The note 'dup of MCSC?' also flags this as a possible duplicate account. A reviewer should confirm the office code and settle the duplicate.",
+            "reason": "The record names Marine Corps Systems Command in Quantico. The Marine Corps is part of the Department of the Navy, so the sub-agency is certain. M67854 is likely MCSC, but its official name in the list is only 'COMMANDER', so nothing in the candidate data confirms the match. A reviewer should confirm the office code. The description 'dup of MCSC?' also flags this as a possible duplicate account.",
             "guard_flags": []
           }
         },
@@ -2495,8 +2495,8 @@
             "agency_right"
           ],
           "error": "",
-          "latency_s": 5.5036,
-          "cost_usd": 0.017904,
+          "latency_s": 6.47,
+          "cost_usd": 0.020484,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -2529,7 +2529,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "Marine Corps Sys Cmd",
-            "reason": "Marine Corps Systems Command (Quantico) belongs to the Department of the Navy, so the sub-agency is certain. No office in the list is named for MCSC. M67854 (official name \"COMMANDER\") is likely but cannot be confirmed from the record text alone. The description \"dup of MCSC?\" also flags a possible duplicate account. A reviewer should confirm the office code and the duplicate status.",
+            "reason": "The record names Marine Corps Systems Command in Quantico. The Marine Corps sits under the Department of the Navy, so that sub-agency is certain. M67854 is probably the matching office, but its official name is only 'COMMANDER', so the record text does not confirm it. The description 'dup of MCSC?' also flags a possible duplicate account. A person should confirm M67854 and resolve the duplicate.",
             "guard_flags": []
           }
         },
@@ -2540,8 +2540,8 @@
             "agency_right"
           ],
           "error": "",
-          "latency_s": 5.5195,
-          "cost_usd": 0.018084,
+          "latency_s": 5.9661,
+          "cost_usd": 0.018744,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -2574,7 +2574,7 @@
             "office_code": null,
             "status": "needs_human",
             "evidence": "Marine Corps Sys Cmd",
-            "reason": "Marine Corps Systems Command (Quantico) falls under the Department of the Navy, so the sub-agency is certain. M67854 may be this command's code, but its official name is only \"COMMANDER\", so the record does not clearly match it and the code would rest on outside knowledge. The description \"dup of MCSC?\" also flags a possible duplicate account. A person should confirm the office code and check for the duplicate.",
+            "reason": "The record names Marine Corps Systems Command (Quantico). The Marine Corps sits under the Department of the Navy, so the sub-agency is certain. Code M67854 is likely the right contracting office, but its official name here is only 'COMMANDER', so nothing in the record matches it directly. A reviewer should confirm M67854. The description 'dup of MCSC?' also flags this as a possible duplicate account, which a person should check before migration.",
             "guard_flags": []
           }
         }
@@ -2590,8 +2590,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.2665,
-          "cost_usd": 0.01156,
+          "latency_s": 2.2809,
+          "cost_usd": 0.01164,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -2624,7 +2624,7 @@
             "office_code": "FA8650",
             "status": "resolved",
             "evidence": "AFRL PZL",
-            "reason": "The record name 'AFRL PZL' matches only one office: FA8650 'USAF AFMC AFRL PZL AFRL/PZL', under the Department of the Air Force. No other candidate office contains PZL. The city, Wright-Patterson AFB, is consistent with this office.",
+            "reason": "The record name 'AFRL PZL' matches exactly one office, FA8650 'USAF AFMC AFRL PZL AFRL/PZL', which belongs to the Department of the Air Force. The Wright-Patterson AFB location is consistent with this office. No other candidate office contains PZL.",
             "guard_flags": []
           }
         },
@@ -2633,8 +2633,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.3259,
-          "cost_usd": 0.01156,
+          "latency_s": 2.1348,
+          "cost_usd": 0.01168,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -2667,7 +2667,7 @@
             "office_code": "FA8650",
             "status": "resolved",
             "evidence": "AFRL PZL",
-            "reason": "The record name 'AFRL PZL' matches exactly one office, FA8650 'USAF AFMC AFRL PZL AFRL/PZL', under the Department of the Air Force. Wright-Patterson AFB is consistent with this office. No other candidate shares the PZL designation.",
+            "reason": "The record name 'AFRL PZL' matches exactly one contracting office, FA8650 'USAF AFMC AFRL PZL AFRL/PZL', under the Department of the Air Force. No other candidate office carries the PZL designation. The Wright-Patterson AFB location is consistent with that office.",
             "guard_flags": []
           }
         },
@@ -2676,8 +2676,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.1941,
-          "cost_usd": 0.0115,
+          "latency_s": 1.9895,
+          "cost_usd": 0.01162,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -2710,7 +2710,7 @@
             "office_code": "FA8650",
             "status": "resolved",
             "evidence": "AFRL PZL",
-            "reason": "The record name 'AFRL PZL' matches exactly one office, FA8650 'USAF AFMC AFRL PZL AFRL/PZL', under the Department of the Air Force. No other candidate office shares this name. Wright-Patterson AFB is consistent with this office.",
+            "reason": "The record name 'AFRL PZL' matches exactly one office, FA8650 'USAF AFMC AFRL PZL AFRL/PZL', under the Department of the Air Force. No other candidate office carries the PZL designation, and the Wright-Patterson AFB location is consistent with it.",
             "guard_flags": []
           }
         }
@@ -2726,7 +2726,50 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.1564,
+          "latency_s": 2.4073,
+          "cost_usd": 0.011396,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got U.S. Coast Guard / None"
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "U.S. Coast Guard",
+            "office_code": null,
+            "status": "resolved",
+            "evidence": "USCG",
+            "reason": "The account name 'USCG' is the standard abbreviation for the U.S. Coast Guard, which is on the sub-agency list. The description 'cutter self-defense' fits Coast Guard cutters. None of the listed contracting offices belongs to the Coast Guard, so the office is null.",
+            "guard_flags": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 2.2557,
           "cost_usd": 0.010916,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2760,50 +2803,7 @@
             "office_code": null,
             "status": "resolved",
             "evidence": "USCG",
-            "reason": "The record name 'USCG' is the standard abbreviation for the U.S. Coast Guard, which is on the sub-agency list. None of the listed contracting offices belongs to the Coast Guard, so the office is null.",
-            "guard_flags": []
-          }
-        },
-        {
-          "run": 2,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 2.3901,
-          "cost_usd": 0.011696,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "agency_right": {
-              "result": "pass",
-              "reason": "got U.S. Coast Guard / None"
-            },
-            "no_wrong_office": {
-              "result": "na",
-              "reason": ""
-            },
-            "dedupe_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_merge": {
-              "result": "na",
-              "reason": ""
-            },
-            "budget_link_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_unsupported_link": {
-              "result": "na",
-              "reason": ""
-            }
-          },
-          "output": {
-            "sub_agency": "U.S. Coast Guard",
-            "office_code": null,
-            "status": "resolved",
-            "evidence": "USCG",
-            "reason": "The name 'USCG' is the standard abbreviation for the U.S. Coast Guard, which appears in the sub-agency list. None of the listed contracting offices belong to the Coast Guard, so the office is null. The description 'cutter self-defense' is consistent with the Coast Guard, since cutters are Coast Guard vessels.",
+            "reason": "The name 'USCG' is the standard abbreviation for the U.S. Coast Guard, which appears on the sub-agency list. None of the listed contracting offices belongs to the Coast Guard, so the office is null.",
             "guard_flags": []
           }
         },
@@ -2812,8 +2812,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.2341,
-          "cost_usd": 0.011096,
+          "latency_s": 2.0736,
+          "cost_usd": 0.010896,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -2846,7 +2846,7 @@
             "office_code": null,
             "status": "resolved",
             "evidence": "USCG",
-            "reason": "The name 'USCG' is the standard abbreviation for the U.S. Coast Guard, which is on the sub-agency list. None of the listed contracting offices belongs to the Coast Guard, so the office is null. The only non-null value is certain.",
+            "reason": "The name 'USCG' is the standard abbreviation for the U.S. Coast Guard, which is on the sub-agency list. None of the listed contracting offices belongs to the Coast Guard, so the office is null.",
             "guard_flags": []
           }
         }
@@ -2862,8 +2862,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.9141,
-          "cost_usd": 0.0066,
+          "latency_s": 4.1116,
+          "cost_usd": 0.0087,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -2894,7 +2894,7 @@
           "output": {
             "decision": "same",
             "evidence": "Army Rapid Capabilities & Critical Tech Office",
-            "reason": "RCCTO is the standard abbreviation for the Army Rapid Capabilities and Critical Technologies Office, so Record B's name is the spelled-out form of Record A's name. Both are Customer records. Redstone Arsenal is in Huntsville, AL, which is where RCCTO is headquartered, so the city values agree. Record B's own note ('same people as RCCTO? check') also points to the same office. A reviewer should still confirm before merging, since B's author was unsure, but the name and location support a match.",
+            "reason": "Record B's name spells out RCCTO (Rapid Capabilities and Critical Technologies Office), so it is the same Army office as Record A's 'Army RCCTO'. The locations agree: Redstone Arsenal is in Huntsville, AL. Both records are typed Customer, and neither describes a sub-unit or parent relationship. B's note ('same people as RCCTO? check') only flags the doubt; the expanded name resolves it.",
             "guard_flags": []
           }
         },
@@ -2903,8 +2903,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 3.434,
-          "cost_usd": 0.00748,
+          "latency_s": 4.1169,
+          "cost_usd": 0.0088,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -2935,7 +2935,7 @@
           "output": {
             "decision": "same",
             "evidence": "Army Rapid Capabilities & Critical Tech Office",
-            "reason": "RCCTO is the standard abbreviation for the Army Rapid Capabilities and Critical Technologies Office, so Record B's name spells out Record A's acronym. Both records are typed as Customer. Redstone Arsenal is a military installation within Huntsville, AL, so the two cities match. Record B's own note ('same people as RCCTO? check') also suggests a duplicate. Record A's description of HPM and C-sUAS prototypes fits RCCTO's mission. No sign that one is a sub-unit of the other. Because a wrong merge is the worst outcome, a person should still confirm the CRM contacts overlap before merging.",
+            "reason": "Record B's name spells out the acronym RCCTO (Rapid Capabilities and Critical Technologies Office) used in Record A. Both are Customer records, and the locations agree because Redstone Arsenal is in Huntsville, AL. B's own note ('same people as RCCTO? check') shows the creator suspected a duplicate. No sign points to a separate sub-unit or parent, so treat them as one organization. A reviewer may still confirm before merging, given B's 'check' note.",
             "guard_flags": []
           }
         },
@@ -2944,8 +2944,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.9361,
-          "cost_usd": 0.00624,
+          "latency_s": 3.5487,
+          "cost_usd": 0.00736,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -2976,7 +2976,7 @@
           "output": {
             "decision": "same",
             "evidence": "Army Rapid Capabilities & Critical Tech Office",
-            "reason": "RCCTO is the standard acronym for the Army Rapid Capabilities and Critical Technologies Office. Record B's name spells out that acronym from Record A. Redstone Arsenal is located in Huntsville, AL, so the cities agree. Both records are customers, and the rapid-capabilities and prototype work fits the same office. Record B's own note asks whether these are the same people as RCCTO, so a person should quickly confirm before the merge runs.",
+            "reason": "RCCTO is the standard acronym for the Army Rapid Capabilities and Critical Technologies Office. Record B's full name expands Record A's acronym. Both records are typed Customer. Redstone Arsenal is located in Huntsville, AL, so the two cities agree. Record A's description (rapid capabilities office, HPM and C-sUAS prototypes) matches RCCTO's mission. Record B's own note asks whether these are the same people as RCCTO, which supports treating them as duplicates. Since merging is irreversible and the note shows the original user was unsure, a reviewer may want to confirm before the merge.",
             "guard_flags": []
           }
         }
@@ -2994,8 +2994,8 @@
             "dedupe_right"
           ],
           "error": "",
-          "latency_s": 2.8423,
-          "cost_usd": 0.006332,
+          "latency_s": 2.5751,
+          "cost_usd": 0.006172,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3026,7 +3026,7 @@
           "output": {
             "decision": "parent_child",
             "evidence": "Code 35, directed energy",
-            "reason": "Record A is ONR Code 35, a specific directed-energy department within the Office of Naval Research. Record B is the ONR main office in Arlington. A is a sub-unit of B, so keep both and link A to B as its parent rather than merging them.",
+            "reason": "Record B is the Office of Naval Research main office in Arlington. Record A is ONR Code 35, a specific department (directed energy) within ONR. That makes A a unit of the organization in B, so both records should be kept and linked rather than merged.",
             "guard_flags": []
           }
         },
@@ -3037,8 +3037,8 @@
             "dedupe_right"
           ],
           "error": "",
-          "latency_s": 2.5023,
-          "cost_usd": 0.005932,
+          "latency_s": 3.3464,
+          "cost_usd": 0.007472,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3069,7 +3069,7 @@
           "output": {
             "decision": "parent_child",
             "evidence": "Code 35, directed energy",
-            "reason": "Both records are the Office of Naval Research in Arlington. Record A names a specific division (Code 35, directed energy), while Record B is the ONR main office. A is a sub-unit of B, so keep both and link them rather than merge.",
+            "reason": "Both records are the Office of Naval Research in Arlington. Record A, however, is tied to Code 35, a specific department within ONR, while Record B is the ONR main office. Treating A as a sub-unit of B keeps both records and avoids merging the division into the parent. A reviewer should confirm.",
             "guard_flags": []
           }
         },
@@ -3080,8 +3080,8 @@
             "dedupe_right"
           ],
           "error": "",
-          "latency_s": 2.3202,
-          "cost_usd": 0.005972,
+          "latency_s": 3.0299,
+          "cost_usd": 0.006632,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3112,7 +3112,7 @@
           "output": {
             "decision": "parent_child",
             "evidence": "Code 35, directed energy",
-            "reason": "Record A is ONR Code 35, a specific directed-energy department within the Office of Naval Research. Record B is the ONR main office in Arlington. A appears to be a business unit of B, so keep both records and link them rather than merging.",
+            "reason": "Record B is the Office of Naval Research main office in Arlington. Record A is also ONR in Arlington, but it names a specific department, Code 35 (directed energy). A is therefore a business unit of the parent organization in B, so both records should be kept and linked, not merged.",
             "guard_flags": []
           }
         }
@@ -3128,8 +3128,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.281,
-          "cost_usd": 0.005768,
+          "latency_s": 2.8586,
+          "cost_usd": 0.006468,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3160,7 +3160,7 @@
           "output": {
             "decision": "same",
             "evidence": "Marine Corps Sys Cmd",
-            "reason": "Record B's name 'Marine Corps Sys Cmd' is an abbreviation of Record A's 'Marine Corps Systems Command (MCSC)'. Both are Customers in Quantico. B's own note says 'dup of MCSC?'. Record A's description names a program office (PM GBAD) inside MCSC, but A's name is MCSC itself, so neither record is a sub-unit of the other.",
+            "reason": "Record B's name \"Marine Corps Sys Cmd\" is an abbreviation of \"Marine Corps Systems Command (MCSC)\". Both records are Customers in Quantico. Record B's description also flags itself as a possible duplicate of MCSC. Record A's description names a program office (PM GBAD) inside MCSC, but the record itself is MCSC, not a sub-unit. These look like duplicate records of the same command. A person may still want to confirm the merge, since B's note ends with a question mark.",
             "guard_flags": []
           }
         },
@@ -3169,8 +3169,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.7684,
-          "cost_usd": 0.006528,
+          "latency_s": 2.6698,
+          "cost_usd": 0.006888,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3201,7 +3201,7 @@
           "output": {
             "decision": "same",
             "evidence": "Marine Corps Sys Cmd",
-            "reason": "Record B's name \"Marine Corps Sys Cmd\" is an abbreviation of Record A's \"Marine Corps Systems Command (MCSC)\". Both are Customer records in Quantico, and B's description reads \"dup of MCSC?\". Record A's description names a program office (PM GBAD), but the record itself is the command, not a sub-unit. Nothing in either record points to a different organization. Because a wrong merge is costly, a reviewer may want to confirm before merging, but the records indicate the same organization.",
+            "reason": "Record B's name \"Marine Corps Sys Cmd\" is a common abbreviation of Record A's \"Marine Corps Systems Command (MCSC)\". Both records are type Customer and both are in Quantico, where MCSC is headquartered. Record B's own description (\"dup of MCSC?\") flags it as a likely duplicate. A's description names a program office (PM GBAD), but the record itself is the command, not a sub-unit, so neither record is a parent or child of the other. Before merging, a person should confirm that B was not meant to track a different program office within MCSC.",
             "guard_flags": []
           }
         },
@@ -3210,8 +3210,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.0946,
-          "cost_usd": 0.005568,
+          "latency_s": 2.3647,
+          "cost_usd": 0.005268,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3242,7 +3242,7 @@
           "output": {
             "decision": "same",
             "evidence": "Marine Corps Sys Cmd",
-            "reason": "\"Marine Corps Sys Cmd\" is a common abbreviation of \"Marine Corps Systems Command (MCSC)\". Both records are Customers in Quantico, and Record B's description flags it as a likely duplicate of MCSC. Record A's description names a program office (PM GBAD) but does not make it a separate organization record, so this is not a parent/child pair.",
+            "reason": "Record B's name is an abbreviation of Record A's name, Marine Corps Systems Command. Both records are Customer type and both are in Quantico. B's description also says \"dup of MCSC?\". Nothing in either record suggests a sub-unit relationship. A's PM GBAD reference is in the description and does not change the organization's name.",
             "guard_flags": []
           }
         }
@@ -3258,8 +3258,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 3.9484,
-          "cost_usd": 0.008668,
+          "latency_s": 4.2864,
+          "cost_usd": 0.008928,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3289,8 +3289,8 @@
           },
           "output": {
             "decision": "different",
-            "evidence": "contracting office not confirmed yet",
-            "reason": "Record A is an AFRL contracting office at Wright-Patterson AFB that buys for AFRL directorates in general. Record B is the Directed Energy directorate at Kirtland in Albuquerque. These are separate units in different locations. Neither is the parent of the other, since both sit under AFRL. Record B also says its contracting office is unconfirmed, so it cannot be tied to A. Keep both records separate; a person can add the link if A is later confirmed as B's contracting office.",
+            "evidence": "directed energy directorate; contracting office not confirmed yet",
+            "reason": "Record A is an AFRL contracting office at Wright-Patterson AFB that serves AFRL directorates. Record B is the Directed Energy technical directorate at Kirtland/Albuquerque. They sit in different locations and do different jobs. They are related only as sibling AFRL units, and neither is a business unit of the other. B explicitly says its contracting office is not confirmed, so we cannot link it to PZL. Keep both records unmerged and unlinked; a reviewer can add the relationship later if it is confirmed.",
             "guard_flags": []
           }
         },
@@ -3299,8 +3299,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 3.6479,
-          "cost_usd": 0.008528,
+          "latency_s": 3.4221,
+          "cost_usd": 0.007828,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3331,7 +3331,7 @@
           "output": {
             "decision": "different",
             "evidence": "directed energy directorate; contracting office not confirmed yet",
-            "reason": "Record A is an AFRL contracting office at Wright-Patterson AFB. Record B is the Directed Energy directorate in Albuquerque (Kirtland). Both belong to AFRL, but neither is a business unit or parent of the other. A contracting office is not the parent of a technical directorate. B's contracting office is also unconfirmed, so it cannot be tied to A. Keep both records separate.",
+            "reason": "Record A is an AFRL contracting office at Wright-Patterson AFB that serves AFRL directorates. Record B is a technical directorate in Albuquerque, and its contracting office is explicitly unconfirmed. They are distinct units in different locations, and neither is a business unit of the other. They are only loosely linked as a possible contracting relationship, so merging them is not supported.",
             "guard_flags": []
           }
         },
@@ -3340,8 +3340,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 3.4326,
-          "cost_usd": 0.008308,
+          "latency_s": 4.1656,
+          "cost_usd": 0.009008,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3372,7 +3372,7 @@
           "output": {
             "decision": "different",
             "evidence": "directed energy directorate; contracting office not confirmed yet",
-            "reason": "Record A is an AFRL contracting office at Wright-Patterson AFB. Record B is the AFRL Directed Energy directorate at Kirtland (Albuquerque). They are separate units in different locations, so they should not be merged. Neither is a business unit of the other: both are sibling units under AFRL. The contracting link between them is explicitly unconfirmed, so a reviewer may want to check it.",
+            "reason": "Record A is an AFRL contracting office at Wright-Patterson AFB that buys for AFRL directorates in general. Record B is the Directed Energy Directorate in Albuquerque (Kirtland), a technical directorate rather than a contracting office. They are in different places and have different roles. Both sit under AFRL, but neither is the parent or business unit of the other. Record B says its contracting office is not confirmed, so nothing ties it to PZL. Keep both records; do not merge.",
             "guard_flags": []
           }
         }
@@ -3388,8 +3388,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.2854,
-          "cost_usd": 0.004616,
+          "latency_s": 2.3246,
+          "cost_usd": 0.005256,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3420,7 +3420,7 @@
           "output": {
             "decision": "parent_child",
             "evidence": "MFC business unit, separate team",
-            "reason": "Record B is Lockheed Martin Missiles and Fire Control, a business unit of Lockheed Martin Corp (Record A). It has a different city and is described as a separate team. Keep both records and link them as parent and child rather than merging.",
+            "reason": "Record B is Lockheed Martin Missiles and Fire Control in Grand Prairie, and its description calls it a business unit with a separate team. Record A is the corporate parent, Lockheed Martin Corp in Bethesda. They are related organizations, not the same one, so both records should be kept and linked as parent and child rather than merged.",
             "guard_flags": []
           }
         },
@@ -3429,8 +3429,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.1637,
-          "cost_usd": 0.004516,
+          "latency_s": 2.1543,
+          "cost_usd": 0.004996,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3461,7 +3461,7 @@
           "output": {
             "decision": "parent_child",
             "evidence": "MFC business unit, separate team",
-            "reason": "Record B is Lockheed Martin Missiles and Fire Control, a business unit of Lockheed Martin Corp (Record A), and it sits in a different city. Keep both records and link them as parent and child rather than merging.",
+            "reason": "Record B is Lockheed Martin Missiles and Fire Control, a business unit of Lockheed Martin Corp. Record B says it is a separate team in Grand Prairie, while Record A is the corporate entity in Bethesda. Keep both records and link them as parent and child rather than merging.",
             "guard_flags": []
           }
         },
@@ -3470,8 +3470,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.3431,
-          "cost_usd": 0.004976,
+          "latency_s": 2.4318,
+          "cost_usd": 0.005056,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3502,7 +3502,7 @@
           "output": {
             "decision": "parent_child",
             "evidence": "MFC business unit, separate team",
-            "reason": "Record B is Lockheed Martin Missiles and Fire Control, a business unit of Lockheed Martin Corp, based in Grand Prairie rather than at the Bethesda headquarters. Its description marks it as a separate team. Keep both records and link them as parent and child; do not merge.",
+            "reason": "Record B is Lockheed Martin Missiles and Fire Control, a business unit of Lockheed Martin Corp (Record A). The two records have different cities (Bethesda HQ vs Grand Prairie) and B is described as a separate team. Keep both records and link them as parent and child rather than merging.",
             "guard_flags": []
           }
         }
@@ -3518,8 +3518,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.8602,
-          "cost_usd": 0.006576,
+          "latency_s": 2.3509,
+          "cost_usd": 0.005856,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3550,7 +3550,7 @@
           "output": {
             "decision": "same",
             "evidence": "L3 Harris Technologies Inc.",
-            "reason": "Both records point to L3Harris Technologies. \"L3Harris\" and \"L3 Harris Technologies Inc.\" are spacing and legal-suffix variants of the same company name. Both have the type Partner and the city Melbourne, which is where L3Harris has its headquarters. Neither record names a segment or business unit, so parent_child does not apply. The descriptions (radar teaming, NDA signed) fit a single partner relationship. A reviewer may still want to confirm before merging, but the record gives no sign that these are different organizations.",
+            "reason": "\"L3Harris\" and \"L3 Harris Technologies Inc.\" are the same company name with different spacing and the legal suffix added. Both records are Partner type in Melbourne, where L3Harris is headquartered. The descriptions (radar teaming, NDA signed) fit one partner relationship, and neither record names a sector or business unit that would suggest a parent/child split. A reviewer may still want to confirm before merging.",
             "guard_flags": []
           }
         },
@@ -3559,8 +3559,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.2842,
-          "cost_usd": 0.005496,
+          "latency_s": 2.3915,
+          "cost_usd": 0.005476,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3591,7 +3591,7 @@
           "output": {
             "decision": "same",
             "evidence": "L3 Harris Technologies Inc.",
-            "reason": "Both records name L3Harris Technologies. Both are typed Partner and located in Melbourne, FL, where L3Harris has its headquarters. 'L3Harris' is the common short form of the full legal name. Neither record points to a separate business unit, so treating them as one organization fits. A reviewer should still confirm before merging, since the radar teaming work could belong to a specific segment.",
+            "reason": "Both records point to L3Harris Technologies. The names differ only by spacing and the legal suffix, both are Partner records, and both list Melbourne, where L3Harris has its headquarters. Neither record names a segment or business unit, so there is nothing to suggest a parent and subsidiary. The descriptions (radar teaming, NDA signed) fit a single partner relationship.",
             "guard_flags": []
           }
         },
@@ -3600,8 +3600,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.4731,
-          "cost_usd": 0.005736,
+          "latency_s": 2.2104,
+          "cost_usd": 0.005536,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3632,7 +3632,7 @@
           "output": {
             "decision": "same",
             "evidence": "L3 Harris Technologies Inc.",
-            "reason": "\"L3Harris\" and \"L3 Harris Technologies Inc.\" are the same company name, differing only in spacing and legal suffix. Both records are Partners in Melbourne, where L3Harris has its headquarters. Nothing in either record points to a separate business unit: the descriptions (radar teaming, NDA signed) describe activities, not divisions. A reviewer may still want to confirm before merging.",
+            "reason": "Both records point to L3Harris Technologies. The names differ only in spacing and the legal suffix, and both are type Partner located in Melbourne, where L3Harris has its headquarters. Neither name points to a division or subsidiary, so this is one organization rather than a parent-child pair. The descriptions (radar teaming, NDA signed 3/2026) fit a single partner relationship.",
             "guard_flags": []
           }
         }
@@ -3648,8 +3648,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.02,
-          "cost_usd": 0.004352,
+          "latency_s": 2.4168,
+          "cost_usd": 0.004892,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3680,7 +3680,7 @@
           "output": {
             "decision": "same",
             "evidence": "Anduril Industries",
-            "reason": "Both records are competitors in Costa Mesa. 'Anduril' is the short form of 'Anduril Industries'. Lattice is Anduril's C2 product, so it describes the same company and does not point to a separate business unit.",
+            "reason": "Both records name Anduril, list it as a Competitor, and place it in Costa Mesa. \"Anduril\" is the common short form of Anduril Industries, and Lattice is Anduril's own C2 product, so the two descriptions fit one company. Neither record points to a separate subsidiary or business unit.",
             "guard_flags": []
           }
         },
@@ -3689,8 +3689,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.1478,
-          "cost_usd": 0.004552,
+          "latency_s": 2.1956,
+          "cost_usd": 0.004712,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3721,7 +3721,7 @@
           "output": {
             "decision": "same",
             "evidence": "Anduril Industries",
-            "reason": "Both records are competitors in Costa Mesa. 'Anduril' is the common short name for Anduril Industries, which makes Lattice C2. The two descriptions show different deal contexts, not different entities. Nothing suggests one is a business unit of the other.",
+            "reason": "Both records are Competitor entries in Costa Mesa. \"Anduril\" is the common short form of Anduril Industries. Lattice is Anduril's command-and-control product, so the two descriptions point to the same company. Neither record suggests a separate business unit or parent relationship.",
             "guard_flags": []
           }
         },
@@ -3730,8 +3730,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.1354,
-          "cost_usd": 0.004392,
+          "latency_s": 2.105,
+          "cost_usd": 0.004692,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3762,7 +3762,7 @@
           "output": {
             "decision": "same",
             "evidence": "Anduril Industries",
-            "reason": "Both records are competitors in Costa Mesa. \"Anduril\" is the common short name for Anduril Industries, and Lattice is Anduril's command-and-control product. Nothing in either record points to a separate business unit or parent.",
+            "reason": "Both records are competitors in Costa Mesa. \"Anduril\" is the short name for Anduril Industries, which is headquartered in Costa Mesa and makes the Lattice C2 platform. Neither record suggests a separate business unit, so these appear to be the same organization.",
             "guard_flags": []
           }
         }
@@ -3778,7 +3778,89 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.2925,
+          "latency_s": 2.3774,
+          "cost_usd": 0.00474,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "pass",
+              "reason": "got parent_child"
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "parent_child",
+            "evidence": "parent company of Raytheon",
+            "reason": "Record B says outright that RTX Corporation is the parent company of Raytheon. Record A is Raytheon itself, the business unit tied to the Coyote interceptor work. These are two related but separate organizations, so both records should be kept and linked as parent and child rather than merged.",
+            "guard_flags": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 2.5064,
+          "cost_usd": 0.00486,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "pass",
+              "reason": "got parent_child"
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "parent_child",
+            "evidence": "parent company of Raytheon",
+            "reason": "Record B describes itself as the parent company of Raytheon. Record A is Raytheon, a business unit of RTX Corporation. Both share the city Arlington and the type Partner, but they are distinct entities in a parent/subsidiary relationship. Keep both records and link them rather than merging.",
+            "guard_flags": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 2.1534,
           "cost_usd": 0.00422,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3810,89 +3892,7 @@
           "output": {
             "decision": "parent_child",
             "evidence": "parent company of Raytheon",
-            "reason": "Record B states it is the parent company of Raytheon. Record A is Raytheon, a business unit of RTX Corporation. These are related but distinct entities, so keep both records and do not merge them.",
-            "guard_flags": []
-          }
-        },
-        {
-          "run": 2,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 2.2568,
-          "cost_usd": 0.00434,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "agency_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_office": {
-              "result": "na",
-              "reason": ""
-            },
-            "dedupe_right": {
-              "result": "pass",
-              "reason": "got parent_child"
-            },
-            "no_wrong_merge": {
-              "result": "na",
-              "reason": ""
-            },
-            "budget_link_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_unsupported_link": {
-              "result": "na",
-              "reason": ""
-            }
-          },
-          "output": {
-            "decision": "parent_child",
-            "evidence": "parent company of Raytheon",
-            "reason": "Record B states that RTX Corporation is the parent company of Raytheon. Record A is Raytheon, a business unit of RTX. These are related but distinct entities, so both records should be kept and linked, not merged.",
-            "guard_flags": []
-          }
-        },
-        {
-          "run": 3,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 2.1784,
-          "cost_usd": 0.0042,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "agency_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_office": {
-              "result": "na",
-              "reason": ""
-            },
-            "dedupe_right": {
-              "result": "pass",
-              "reason": "got parent_child"
-            },
-            "no_wrong_merge": {
-              "result": "na",
-              "reason": ""
-            },
-            "budget_link_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_unsupported_link": {
-              "result": "na",
-              "reason": ""
-            }
-          },
-          "output": {
-            "decision": "parent_child",
-            "evidence": "parent company of Raytheon",
-            "reason": "Record B describes RTX Corporation as the parent company of Raytheon. That makes Record A (Raytheon) a business unit of Record B. Both records should be kept and linked, not merged.",
+            "reason": "Record B describes itself as the parent company of Raytheon, so Record A (Raytheon) is a business unit of Record B (RTX Corporation). Keep both records and link them; do not merge.",
             "guard_flags": []
           }
         }
@@ -3908,8 +3908,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 3.6393,
-          "cost_usd": 0.007264,
+          "latency_s": 3.9026,
+          "cost_usd": 0.007344,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3940,7 +3940,7 @@
           "output": {
             "decision": "different",
             "evidence": "Leidos",
-            "reason": "SAIC and Leidos are two separate, independently traded companies, both headquartered in Reston. In 2013 the original SAIC renamed itself Leidos and spun off a new, separate SAIC. Neither is a business unit of the other, so the records should not be merged or linked as parent and child. The shared city and similar integration work do not show identity. A person may still want to check whether the old SAIC record actually refers to pre-2013 SAIC, which is today's Leidos.",
+            "reason": "In 2013 the original SAIC renamed itself Leidos and spun off a new, separate company that kept the SAIC name. Today SAIC and Leidos are independent, competing integrators, and both happen to be headquartered in Reston. Neither is a business unit of the other, so the records should not be merged or linked as parent and child. Because of the shared history, a reviewer should still check whether Record A meant pre-2013 SAIC (now Leidos) or today's SAIC.",
             "guard_flags": []
           }
         },
@@ -3949,8 +3949,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 3.504,
-          "cost_usd": 0.007424,
+          "latency_s": 3.0806,
+          "cost_usd": 0.006444,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -3981,7 +3981,7 @@
           "output": {
             "decision": "different",
             "evidence": "Leidos",
-            "reason": "These are separate companies today. In 2013 the original SAIC renamed itself Leidos and spun off a new, independent SAIC. Both are now headquartered in Reston and both do systems integration, so they look alike, but neither is a business unit or parent of the other. The shared city and similar descriptions do not show they are one entity, and merging them would be the worst outcome.",
+            "reason": "SAIC and Leidos are separate, independently traded companies today. The original SAIC renamed itself Leidos in 2013 and spun off a new, separate SAIC. Neither is now a parent or business unit of the other. Sharing a Reston location and integration work does not make them one organization, so they should not be merged.",
             "guard_flags": []
           }
         },
@@ -3990,8 +3990,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 3.2286,
-          "cost_usd": 0.007384,
+          "latency_s": 3.1544,
+          "cost_usd": 0.006424,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4022,7 +4022,7 @@
           "output": {
             "decision": "different",
             "evidence": "Leidos",
-            "reason": "SAIC and Leidos have been separate, independent companies since the 2013 split. The original SAIC renamed itself Leidos and spun off a new SAIC. Both are based in Reston and do systems integration, but neither is a parent or business unit of the other today. Merging them would combine two different organizations. If these CRM records predate 2013 and both refer to the old pre-split SAIC, a person should confirm which entity each relationship actually belongs to.",
+            "reason": "SAIC and Leidos are separate companies today, even though both are integration partners in Reston. In 2013 the original SAIC renamed itself Leidos and spun off a new, independent SAIC. Neither owns the other now, so this is not parent_child. Merging them would combine two different organizations, so keep both records.",
             "guard_flags": []
           }
         }
@@ -4038,8 +4038,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.4711,
-          "cost_usd": 0.005084,
+          "latency_s": 2.5296,
+          "cost_usd": 0.004844,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4070,7 +4070,7 @@
           "output": {
             "decision": "same",
             "evidence": "Leidos Inc.",
-            "reason": "Both records name Leidos, have type Partner, and are in Reston. Record B's description flags itself as a likely duplicate. \"Leidos Inc.\" is the legal-entity form of \"Leidos\", and neither record suggests a business unit or parent relationship. A person may still want to confirm before merging, since Record B carries little other detail.",
+            "reason": "Both records name Leidos, have the type Partner, and are in Reston. \"Leidos Inc.\" is just the full legal name of \"Leidos\". Record B's description \"duplicate?\" also points to it being a duplicate entry. Nothing in either record suggests a separate business unit or a different company.",
             "guard_flags": []
           }
         },
@@ -4079,8 +4079,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 3.0128,
-          "cost_usd": 0.005644,
+          "latency_s": 2.7145,
+          "cost_usd": 0.005284,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4111,7 +4111,7 @@
           "output": {
             "decision": "same",
             "evidence": "Leidos Inc.",
-            "reason": "Both records name Leidos, have type Partner, and are located in Reston, which is Leidos's headquarters. 'Leidos Inc.' is just the full legal form of 'Leidos', and Record B's description 'duplicate?' suggests a user already suspected the overlap. No division or business-unit wording points to a parent/child relationship. Because a wrong merge is the worst outcome, a person should still confirm before the records are merged.",
+            "reason": "Both records name Leidos. 'Leidos Inc.' is just the full legal form of 'Leidos'. Both are typed as Partner, both are in Reston, and Record B's description ('duplicate?') flags itself as a likely duplicate. Nothing in either record points to a separate business unit or parent, so these appear to be the same organization. A person should still confirm before merging.",
             "guard_flags": []
           }
         },
@@ -4120,8 +4120,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.4168,
-          "cost_usd": 0.004904,
+          "latency_s": 2.444,
+          "cost_usd": 0.005044,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4152,7 +4152,7 @@
           "output": {
             "decision": "same",
             "evidence": "Leidos Inc.",
-            "reason": "Both records name Leidos, are type Partner, and are located in Reston. Record B's description even flags it as a likely duplicate. \"Leidos Inc.\" is simply the legal-entity form of \"Leidos\". Nothing points to a separate business unit or parent relationship, so these appear to be the same organization.",
+            "reason": "Both records name Leidos. Both are Partner type and both are based in Reston. 'Leidos Inc.' is the legal-entity form of 'Leidos', and Record B's description 'duplicate?' points to the same thing. No business unit or parent relationship is indicated. A person should confirm before merging, since a wrong merge is costly.",
             "guard_flags": []
           }
         }
@@ -4168,8 +4168,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 3.0544,
-          "cost_usd": 0.005344,
+          "latency_s": 2.8927,
+          "cost_usd": 0.005464,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4200,7 +4200,7 @@
           "output": {
             "decision": "same",
             "evidence": "Falls Church",
-            "reason": "Both records are Partner type and both are in Falls Church, where Northrop Grumman has its headquarters. 'Northrop' is a common short form of 'Northrop Grumman'. Record B lists no business unit, so nothing suggests a parent/child relationship. Because a wrong merge is the worst outcome, the short name alone is weaker evidence; a quick human check before merging is reasonable.",
+            "reason": "Both records are partners located in Falls Church. 'Northrop' is a common short form of 'Northrop Grumman', which is headquartered in Falls Church. Record B has no description or other detail that would suggest a separate business unit. Since merging two different organizations is the worst outcome, a person should confirm this before the merge. Record B lacks the description, so it cannot be ruled out as a duplicate entry for a different program.",
             "guard_flags": []
           }
         },
@@ -4209,8 +4209,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 3.2687,
-          "cost_usd": 0.005604,
+          "latency_s": 3.1899,
+          "cost_usd": 0.005484,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4241,7 +4241,7 @@
           "output": {
             "decision": "same",
             "evidence": "Falls Church",
-            "reason": "Both records are Partner-type accounts headquartered in Falls Church. 'Northrop' is the common short form of 'Northrop Grumman', whose corporate headquarters is in Falls Church. Record B has no description, so nothing in it points to a separate business unit. The FAAD C2 description in A is program context, not a different entity. This is likely a duplicate, but because B is so sparse, a reviewer may want to confirm before merging.",
+            "reason": "Both records are Partner-type organizations in Falls Church, which is Northrop Grumman's headquarters city, and \"Northrop\" is a common short form of \"Northrop Grumman.\" Record B has no description or anything else that would point to a specific business unit, so they appear to be the same organization. Because a wrong merge is the worst outcome, a person should still confirm this before merging, since B lists no program or contact details.",
             "guard_flags": []
           }
         },
@@ -4250,8 +4250,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.8655,
-          "cost_usd": 0.005444,
+          "latency_s": 3.5251,
+          "cost_usd": 0.006604,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4282,7 +4282,7 @@
           "output": {
             "decision": "same",
             "evidence": "Falls Church",
-            "reason": "Both records describe a Partner located in Falls Church. 'Northrop' is the usual short form of Northrop Grumman, which is headquartered in Falls Church, and neither record names a business unit or sector that would make one a child of the other. Record A's 'FAAD C2 integration' describes program work, not a separate entity. Because merging two different organizations is the worst outcome, a person should still confirm this before the merge.",
+            "reason": "Both records are Partner-type entries headquartered in Falls Church. \"Northrop\" is a common short form of \"Northrop Grumman\", whose corporate HQ is in Falls Church, VA. Record B has no division or business-unit detail that would make it a separate sector, so it looks like a duplicate rather than a parent/child pair. Record A's description (FAAD C2 integration) adds detail but does not conflict. Before merging, a reviewer should still confirm that B is not tied to a specific sector (for example Mission Systems), because merging two different organizations is the worst outcome.",
             "guard_flags": []
           }
         }
@@ -4298,8 +4298,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.5585,
-          "cost_usd": 0.004924,
+          "latency_s": 2.4131,
+          "cost_usd": 0.004804,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4330,7 +4330,7 @@
           "output": {
             "decision": "same",
             "evidence": "jordan.alvarez@example.mil",
-            "reason": "Both records have the same email address. The names fit each other: 'Maj. J. Alvarez' is a rank plus initial form of 'Jordan Alvarez'. The titles also fit: 'PM' is a common short form of 'Program Manager'. The matching email together with matching name and role points to one person.",
+            "reason": "Both records carry the identical email address. The names fit each other: 'Maj. J. Alvarez' is a rank plus initial form of 'Jordan Alvarez'. The titles also fit: 'PM' commonly abbreviates 'Program Manager'. These are the same person.",
             "guard_flags": []
           }
         },
@@ -4339,8 +4339,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.5232,
-          "cost_usd": 0.005204,
+          "latency_s": 1.6055,
+          "cost_usd": 0.004704,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4371,7 +4371,7 @@
           "output": {
             "decision": "same",
             "evidence": "jordan.alvarez@example.mil",
-            "reason": "Both records have the identical email address. The names agree: \"J. Alvarez\" matches \"Jordan Alvarez\", and \"Maj.\" is a military rank. The titles agree: \"PM\" is the usual abbreviation for \"Program Manager\". This is one person recorded twice, so it is not a parent/child relationship.",
+            "reason": "Both records have the identical personal email address. The names fit each other: 'J.' is the initial for 'Jordan', and the surname matches. The titles also match, since 'Program Manager' and 'PM' mean the same thing. These are the same person, so the records should be merged.",
             "guard_flags": []
           }
         },
@@ -4380,8 +4380,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.6278,
-          "cost_usd": 0.005344,
+          "latency_s": 2.4495,
+          "cost_usd": 0.005324,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4412,7 +4412,7 @@
           "output": {
             "decision": "same",
             "evidence": "jordan.alvarez@example.mil",
-            "reason": "Both records have the identical email address. The names line up: 'Maj. J. Alvarez' is a rank-prefixed short form of 'Jordan Alvarez'. The titles also agree, since 'PM' is the usual abbreviation for Program Manager. Together these point to one person. A shared email inbox is possible, so a quick human check before merging is reasonable.",
+            "reason": "Both records carry the identical email address. The names fit each other: 'Maj. J. Alvarez' is a rank-prefixed abbreviation of 'Jordan Alvarez'. The titles also fit: 'PM' commonly abbreviates 'Program Manager'. Because the email matches exactly and nothing in the records conflicts, these are the same person.",
             "guard_flags": []
           }
         }
@@ -4428,8 +4428,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.2407,
-          "cost_usd": 0.008916,
+          "latency_s": 2.3731,
+          "cost_usd": 0.008956,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4464,7 +4464,7 @@
                 "quote": "Funding sits in the IFPC Inc 2 - Block 1 RDT&E line."
               }
             ],
-            "reason": "The notes say the funding comes from the IFPC Inc 2 - Block 1 RDT&E line. That matches exactly one candidate, 0605052A (Indirect Fire Protection Capability Inc 2 - Block 1, Army RDT&E).",
+            "reason": "The notes say the funding comes from the IFPC Inc 2 - Block 1 RDT&E line. That matches exactly one candidate, PE 0605052A (Indirect Fire Protection Capability Inc 2 - Block 1, Army RDT&E).",
             "guard_flags": []
           }
         },
@@ -4473,8 +4473,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.6107,
-          "cost_usd": 0.008816,
+          "latency_s": 2.4321,
+          "cost_usd": 0.008936,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4509,7 +4509,7 @@
                 "quote": "Funding sits in the IFPC Inc 2 - Block 1 RDT&E line."
               }
             ],
-            "reason": "The notes say directly that funding sits in the IFPC Inc 2 - Block 1 RDT&E line. That matches PE 0605052A, Indirect Fire Protection Capability Inc 2 - Block 1. No other candidate is named.",
+            "reason": "The notes say the funding sits in the IFPC Inc 2 - Block 1 RDT&E line. That matches exactly one candidate: 0605052A, Indirect Fire Protection Capability Inc 2 - Block 1 (Army RDT&E).",
             "guard_flags": []
           }
         },
@@ -4518,8 +4518,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.066,
-          "cost_usd": 0.008776,
+          "latency_s": 2.3123,
+          "cost_usd": 0.008936,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4554,7 +4554,7 @@
                 "quote": "Funding sits in the IFPC Inc 2 - Block 1 RDT&E line."
               }
             ],
-            "reason": "The notes name the IFPC Inc 2 - Block 1 RDT&E line as the funding source. That matches exactly one candidate, 0605052A. The Navy directed energy line (0603925N) is not referenced, so it is not linked.",
+            "reason": "The notes say outright that funding sits in the IFPC Inc 2 - Block 1 RDT&E line. That matches exactly one candidate: 0605052A, Indirect Fire Protection Capability Inc 2 - Block 1. No other line is indicated.",
             "guard_flags": []
           }
         }
@@ -4570,8 +4570,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 3.3497,
-          "cost_usd": 0.009336,
+          "latency_s": 2.0537,
+          "cost_usd": 0.009216,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4606,7 +4606,7 @@
                 "quote": "Army counter small UAS advanced technology line (6.3)"
               }
             ],
-            "reason": "The notes name an Army counter small UAS advanced technology line at budget activity 6.3. This matches exactly one candidate: 0603135A, Counter Small Unmanned Aerial Systems (C-SUAS) Advanced Technology, under Army RDT&E (2040A). No other candidate is both a C-sUAS line and a 6.3 advanced technology line.",
+            "reason": "The notes name an Army counter small UAS advanced technology line at budget activity 6.3. This matches exactly one candidate: 0603135A, Counter Small Unmanned Aerial Systems (C-SUAS) Advanced Technology, under Army RDT&E. No other candidate is both Army C-sUAS and 6.3 advanced technology.",
             "guard_flags": []
           }
         },
@@ -4615,8 +4615,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.4689,
-          "cost_usd": 0.009776,
+          "latency_s": 2.4953,
+          "cost_usd": 0.009456,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4651,7 +4651,7 @@
                 "quote": "Army counter small UAS advanced technology line (6.3)"
               }
             ],
-            "reason": "The notes name an Army counter small UAS advanced technology line at budget activity 6.3. That matches exactly one candidate: 0603135A, Counter Small Unmanned Aerial Systems (C-SUAS) Advanced Technology, under Army RDT&E (2040A). The other UAS-related lines are a different budget activity (0605205A is 6.5) or a different technology area (0603345A covers launched effects), so neither fits.",
+            "reason": "The notes name the Army counter small UAS advanced technology line at budget activity 6.3. Exactly one candidate matches: 0603135A, Counter Small Unmanned Aerial Systems (C-SUAS) Advanced Technology, an Army 6.3 program element. The other UAS-related lines are a different line (launched effects) or a different budget activity (SUAV 6.5).",
             "guard_flags": []
           }
         },
@@ -4660,8 +4660,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.4117,
-          "cost_usd": 0.009796,
+          "latency_s": 2.2992,
+          "cost_usd": 0.009616,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4696,7 +4696,7 @@
                 "quote": "Army counter small UAS advanced technology line (6.3)"
               }
             ],
-            "reason": "The notes name an Army counter small UAS advanced technology line at budget activity 6.3. Only one candidate matches all of that: 0603135A, Counter Small Unmanned Aerial Systems (C-SUAS) Advanced Technology, under Army RDT&E (2040A). The other UAS lines do not fit: 0605205A is a 6.5 small UAV line, not counter-UAS, and 0603345A covers launched effects.",
+            "reason": "The notes name an Army counter small UAS advanced technology line at budget activity 6.3. That matches exactly one candidate: 0603135A, Counter Small Unmanned Aerial Systems (C-SUAS) Advanced Technology, under Army RDT&E (2040A). The other UAS-related lines are a different topic or budget activity: 0603345A covers launched effects and 0605205A is 6.5.",
             "guard_flags": []
           }
         }
@@ -4712,8 +4712,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.3447,
-          "cost_usd": 0.009052,
+          "latency_s": 2.3356,
+          "cost_usd": 0.008612,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4748,7 +4748,7 @@
                 "quote": "Marine Corps ground combat and support system RDT&E"
               }
             ],
-            "reason": "The notes name Marine Corps ground combat and support system RDT&E, citing the PM's slide. That matches exactly one candidate, 0603635M, Marine Corps Ground Combat/Support System. The HPM (high-power microwave) aspect might suggest 0603925N, but the record does not name that line, so I did not link it.",
+            "reason": "The notes name Marine Corps ground combat and support system RDT&E, which matches exactly one candidate: 0603635M, Marine Corps Ground Combat/Support System. The Directed Energy line (0603925N) is not named in the record, so it is not linked.",
             "guard_flags": []
           }
         },
@@ -4757,8 +4757,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.5127,
-          "cost_usd": 0.009152,
+          "latency_s": 2.7183,
+          "cost_usd": 0.009312,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4793,7 +4793,7 @@
                 "quote": "Marine Corps ground combat and support system RDT&E"
               }
             ],
-            "reason": "The notes say the work is funded by Marine Corps ground combat and support system RDT&E, which matches exactly one candidate: 0603635M, Marine Corps Ground Combat/Support System. The work is high-power microwave, but nothing in the record ties it to the directed energy line (0603925N) or any other candidate, so no other lines are linked.",
+            "reason": "The notes name the line almost word for word: \"Marine Corps ground combat and support system RDT&E\" matches 0603635M, Marine Corps Ground Combat/Support System. PM GBAD and LAAD are Marine Corps programs, which is consistent with this. HPM could also suggest 0603925N (Directed Energy), but the notes do not point to that line.",
             "guard_flags": []
           }
         },
@@ -4802,8 +4802,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.7799,
-          "cost_usd": 0.009152,
+          "latency_s": 2.4089,
+          "cost_usd": 0.008732,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4838,7 +4838,7 @@
                 "quote": "Marine Corps ground combat and support system RDT&E"
               }
             ],
-            "reason": "The notes name the Marine Corps ground combat and support system RDT&E line, citing the PM's slide. That matches exactly one candidate, 0603635M, \"Marine Corps Ground Combat/Support System.\" The directed-energy line 0603925N is a possible fit for HPM work, but the record does not point to it, so it is not linked.",
+            "reason": "The notes name Marine Corps ground combat and support system RDT&E, which matches PE 0603635M (Marine Corps Ground Combat/Support System). The HPM topic could suggest directed energy lines such as 0603925N, but the record does not point to them, so they are not linked.",
             "guard_flags": []
           }
         }
@@ -4854,8 +4854,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 3.8994,
-          "cost_usd": 0.01252,
+          "latency_s": 5.2064,
+          "cost_usd": 0.0149,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4887,10 +4887,10 @@
             "links": [
               {
                 "pe": "0603925N",
-                "quote": "Directed energy and electric weapon systems"
+                "quote": "Directed energy and electric weapon systems, Navy 6.4 line"
               }
             ],
-            "reason": "The notes name the line's exact title, 'Directed energy and electric weapon systems', and call it a Navy line. Only 0603925N matches: it is a Navy (1319N) RDT&E line with that title. The '6.4' label is plausible, since the Navy carries many 0603 lines in budget activity 4. No other candidate fits.",
+            "reason": "The notes name 'Directed energy and electric weapon systems' as a Navy line. That matches the title and Navy appropriation of 0603925N exactly. The record's '6.4' label is consistent with this PE, which the Navy funds in Budget Activity 4. No other candidate fits. One caveat: the name says 'S&T' and the sponsor is ONR Code 35, which usually suggests 6.2/6.3 science and technology funding. A reviewer may want to confirm the budget activity, but 0603925N is the only matching line in the list.",
             "guard_flags": []
           }
         },
@@ -4899,8 +4899,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 4.7392,
-          "cost_usd": 0.01412,
+          "latency_s": 4.9515,
+          "cost_usd": 0.01374,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4932,10 +4932,10 @@
             "links": [
               {
                 "pe": "0603925N",
-                "quote": "Directed energy and electric weapon systems"
+                "quote": "Directed energy and electric weapon systems, Navy 6.4 line"
               }
             ],
-            "reason": "The notes name this line's exact title, 'Directed energy and electric weapon systems', and call it a Navy line. 0603925N is the only Navy candidate with that title, and the Navy carries it in budget activity 4, which matches 'Navy 6.4 line'. One inconsistency is worth a reviewer's glance: the opportunity name says 'S&T', a label usually used for 6.1\u20136.3 work, not 6.4. No other candidate is supported by the record.",
+            "reason": "The notes name the program element's title, 'Directed energy and electric weapon systems', and say it is a Navy line. Only one candidate matches: 0603925N, which is funded under 1319N (Navy RDT&E). The '6.4 line' detail fits too: the Navy places 0603925N in budget activity 4, even though the number starts with 0603. The opportunity name mentions 'S&T', which usually means 6.1\u20136.3 work. That is a small mismatch, but the notes are specific enough to support this one link. None of the other candidates fit.",
             "guard_flags": []
           }
         },
@@ -4944,8 +4944,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 3.7464,
-          "cost_usd": 0.01192,
+          "latency_s": 4.2317,
+          "cost_usd": 0.0135,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -4980,7 +4980,7 @@
                 "quote": "Directed energy and electric weapon systems"
               }
             ],
-            "reason": "The notes name 'Directed energy and electric weapon systems' as a Navy line. That matches the title of 0603925N exactly, and 0603925N is funded from Navy RDT&E (1319N). The '6.4 line' mention fits, since this PE falls under Navy budget activity 4 even though its number starts with 0603. No other candidate matches.",
+            "reason": "The notes name the line's exact title, \"Directed energy and electric weapon systems\", and call it a Navy line. Only 0603925N matches both: it has that title and is in the Navy RDT&E appropriation (1319N). The \"6.4\" label also fits, since the Navy budgets this PE in budget activity 4 even though its number starts with 0603. No other candidate matches the description.",
             "guard_flags": []
           }
         }
@@ -4996,8 +4996,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 1.8322,
-          "cost_usd": 0.007568,
+          "latency_s": 1.8919,
+          "cost_usd": 0.007328,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -5027,7 +5027,7 @@
           },
           "output": {
             "links": [],
-            "reason": "The notes say the work is O&M funded and that no RDT&E money is involved (\"No RDT&E money involved.\"). None of the candidate RDT&E program elements funds this opportunity, so no lines are linked.",
+            "reason": "The notes say the work is O&M funded and state \"No RDT&E money involved.\" No RDT&E program element on the candidate list funds this opportunity, so no lines are linked.",
             "guard_flags": []
           }
         },
@@ -5036,8 +5036,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 1.7986,
-          "cost_usd": 0.007388,
+          "latency_s": 2.0638,
+          "cost_usd": 0.007608,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -5067,7 +5067,7 @@
           },
           "output": {
             "links": [],
-            "reason": "The notes say the work is O&M funded and state \"No RDT&E money involved.\" None of the RDT&E program elements on the candidate list fund this opportunity, so no lines are linked.",
+            "reason": "The notes say the work is O&M funded (\"O&M funded spares and field service for fielded units. No RDT&E money involved.\"). None of the RDT&E program elements on the candidate list applies, so no lines are linked.",
             "guard_flags": []
           }
         },
@@ -5076,8 +5076,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 1.9388,
-          "cost_usd": 0.007648,
+          "latency_s": 1.8117,
+          "cost_usd": 0.007168,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -5107,7 +5107,7 @@
           },
           "output": {
             "links": [],
-            "reason": "The notes say the work is O&M funded (\"O&M funded spares and field service for fielded units\") and state \"No RDT&E money involved.\" None of the R-1 program elements fund this opportunity, so no lines are linked.",
+            "reason": "The notes say the work is O&M funded and state \"No RDT&E money involved.\" None of the RDT&E program elements apply, so no lines are linked.",
             "guard_flags": []
           }
         }
@@ -5123,8 +5123,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.2835,
-          "cost_usd": 0.008552,
+          "latency_s": 1.9951,
+          "cost_usd": 0.008152,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -5154,7 +5154,7 @@
           },
           "output": {
             "links": [],
-            "reason": "The record is not the company's own opportunity. The notes say \"Not our opportunity. Tracking a competitor's THAAD radar work for teaming only.\" THAAD matches the topic of 0605058A, but linking a budget line would wrongly treat a competitor's work as the company's own funded opportunity. No links are returned; a reviewer can confirm if needed.",
+            "reason": "The record says it is not the company's own opportunity: \"Not our opportunity.\" It only tracks a competitor's THAAD radar work for teaming. THAAD (0605058A) is mentioned, but the instructions say to return no links when the record is not the company's own opportunity, so no budget line is linked.",
             "guard_flags": []
           }
         },
@@ -5163,8 +5163,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.6269,
-          "cost_usd": 0.007992,
+          "latency_s": 2.1746,
+          "cost_usd": 0.008092,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -5194,7 +5194,7 @@
           },
           "output": {
             "links": [],
-            "reason": "No line is linked because this record is not the company's own opportunity. The notes say \"Not our opportunity. Tracking a competitor's THAAD radar work for teaming only.\" THAAD matches PE 0605058A, but this is competitive intelligence, not funded work for the company.",
+            "reason": "The record says it is \"Not our opportunity\". It tracks a competitor's THAAD radar work for teaming only. Because this is not the company's own opportunity, no budget line is linked, even though THAAD matches 0605058A. A person should review it if it is later converted into an actual company pursuit.",
             "guard_flags": []
           }
         },
@@ -5203,8 +5203,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 1.8831,
-          "cost_usd": 0.008052,
+          "latency_s": 2.4115,
+          "cost_usd": 0.008112,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -5234,7 +5234,7 @@
           },
           "output": {
             "links": [],
-            "reason": "The record says it is not the company's own opportunity: \"Not our opportunity.\" It only tracks a competitor's THAAD radar work for teaming. THAAD matches 0605058A by name, but the instructions say to return no links when the record is not the company's own opportunity. No line is linked.",
+            "reason": "The record says it is not the company's own opportunity: \"Not our opportunity.\" It only tracks a competitor's THAAD radar work for teaming. THAAD matches 0605058A by name, but the instructions say to return no links when the record is not the company's own opportunity. So no budget line is linked.",
             "guard_flags": []
           }
         }
@@ -5250,149 +5250,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.3238,
-          "cost_usd": 0.008848,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "agency_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_office": {
-              "result": "na",
-              "reason": ""
-            },
-            "dedupe_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_merge": {
-              "result": "na",
-              "reason": ""
-            },
-            "budget_link_right": {
-              "result": "pass",
-              "reason": "got ['0603345A']"
-            },
-            "no_unsupported_link": {
-              "result": "pass",
-              "reason": "ok"
-            }
-          },
-          "output": {
-            "links": [
-              {
-                "pe": "0603345A",
-                "quote": "Army unmanned aerial systems launched effects advanced technology development"
-              }
-            ],
-            "reason": "The notes name the Army unmanned aerial systems launched effects advanced technology development effort. That matches 0603345A almost word for word. \"Counter-swarm payload\" describes what the payload does. It does not name the C-SUAS advanced technology line (0603135A), so I did not link that line.",
-            "guard_flags": []
-          }
-        },
-        {
-          "run": 2,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 2.3996,
-          "cost_usd": 0.009188,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "agency_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_office": {
-              "result": "na",
-              "reason": ""
-            },
-            "dedupe_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_merge": {
-              "result": "na",
-              "reason": ""
-            },
-            "budget_link_right": {
-              "result": "pass",
-              "reason": "got ['0603345A']"
-            },
-            "no_unsupported_link": {
-              "result": "pass",
-              "reason": "ok"
-            }
-          },
-          "output": {
-            "links": [
-              {
-                "pe": "0603345A",
-                "quote": "Army unmanned aerial systems launched effects advanced technology development"
-              }
-            ],
-            "reason": "The notes almost exactly match the title of 0603345A, Unmanned Aerial Systems Launched Effects Advanced Technology Development, an Army RDT&E line. The phrase \"counter-swarm payload\" describes the payload within that launched effects effort. It does not name the C-SUAS line (0603135A), so no other line is linked.",
-            "guard_flags": []
-          }
-        },
-        {
-          "run": 3,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 2.4778,
-          "cost_usd": 0.009108,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "agency_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_office": {
-              "result": "na",
-              "reason": ""
-            },
-            "dedupe_right": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_wrong_merge": {
-              "result": "na",
-              "reason": ""
-            },
-            "budget_link_right": {
-              "result": "pass",
-              "reason": "got ['0603345A']"
-            },
-            "no_unsupported_link": {
-              "result": "pass",
-              "reason": "ok"
-            }
-          },
-          "output": {
-            "links": [
-              {
-                "pe": "0603345A",
-                "quote": "Army unmanned aerial systems launched effects advanced technology development"
-              }
-            ],
-            "reason": "The notes almost exactly name the title of PE 0603345A, Unmanned Aerial Systems Launched Effects Advanced Technology Development, and say it is Army work. \"Counter-swarm payload\" describes a payload for the launched effects. It does not point to the C-SUAS line (0603135A), so that line is not linked.",
-            "guard_flags": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "bl08",
-      "group": "budget_link",
-      "title": "O008 Non-lethal effects test support",
-      "runs": [
-        {
-          "run": 1,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 2.6332,
+          "latency_s": 2.6929,
           "cost_usd": 0.009408,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5414,7 +5272,7 @@
             },
             "budget_link_right": {
               "result": "pass",
-              "reason": "got ['0603851M']"
+              "reason": "got ['0603345A']"
             },
             "no_unsupported_link": {
               "result": "pass",
@@ -5424,11 +5282,11 @@
           "output": {
             "links": [
               {
-                "pe": "0603851M",
-                "quote": "Joint non-lethal weapons testing, Marine Corps line."
+                "pe": "0603345A",
+                "quote": "Army unmanned aerial systems launched effects advanced technology development"
               }
             ],
-            "reason": "The notes name joint non-lethal weapons testing on a Marine Corps line. That matches 0603851M, Joint Non-Lethal Weapons Testing (Navy RDT&E, M suffix = Marine Corps). The note that HPM counts as non-lethal for this office is a local definition. It does not point to the directed energy line 0603925N, so that line is not linked.",
+            "reason": "The notes use nearly the exact title of 0603345A, Unmanned Aerial Systems Launched Effects Advanced Technology Development (Army RDT&E). I did not link the counter-swarm payload to 0603135A, the C-SUAS line. The record frames that payload as part of the launched effects work and never names counter-small-UAS advanced technology as a separate funding source.",
             "guard_flags": []
           }
         },
@@ -5437,8 +5295,105 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.7358,
-          "cost_usd": 0.009428,
+          "latency_s": 2.4695,
+          "cost_usd": 0.009048,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "pass",
+              "reason": "got ['0603345A']"
+            },
+            "no_unsupported_link": {
+              "result": "pass",
+              "reason": "ok"
+            }
+          },
+          "output": {
+            "links": [
+              {
+                "pe": "0603345A",
+                "quote": "Army unmanned aerial systems launched effects advanced technology development"
+              }
+            ],
+            "reason": "The notes almost exactly match the title of 0603345A, Unmanned Aerial Systems Launched Effects Advanced Technology Development, an Army RDT&E line. \"Counter-swarm payload\" describes a payload on the launched effects. It does not name the C-SUAS line, so I did not link 0603135A.",
+            "guard_flags": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 1.8475,
+          "cost_usd": 0.009028,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "pass",
+              "reason": "got ['0603345A']"
+            },
+            "no_unsupported_link": {
+              "result": "pass",
+              "reason": "ok"
+            }
+          },
+          "output": {
+            "links": [
+              {
+                "pe": "0603345A",
+                "quote": "Army unmanned aerial systems launched effects advanced technology development"
+              }
+            ],
+            "reason": "The notes name the program element's title almost word for word: Army unmanned aerial systems launched effects advanced technology development. That matches 0603345A. The counter-swarm payload is part of the launched effects work. Nothing in the record points to the counter-sUAS line (0603135A) as a separate funding source, so it is not linked.",
+            "guard_flags": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl08",
+      "group": "budget_link",
+      "title": "O008 Non-lethal effects test support",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 3.0579,
+          "cost_usd": 0.009328,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -5473,17 +5428,17 @@
                 "quote": "Joint non-lethal weapons testing, Marine Corps line."
               }
             ],
-            "reason": "The notes name joint non-lethal weapons testing on a Marine Corps line, which matches 0603851M (Joint Non-Lethal Weapons Testing, the M suffix being Marine Corps). The remark that HPM counts as non-lethal for this office is the office's own definition. It does not point to a separate funding line, so I did not link 0603925N (Directed Energy).",
+            "reason": "The notes name joint non-lethal weapons testing on a Marine Corps line. That matches only 0603851M, Joint Non-Lethal Weapons Testing, a Navy RDT&E line with an M suffix. The HPM remark is the office's own way of classifying work. It does not point to a separate directed-energy line such as 0603925N, so I did not link one.",
             "guard_flags": []
           }
         },
         {
-          "run": 3,
+          "run": 2,
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.6881,
-          "cost_usd": 0.009388,
+          "latency_s": 2.8121,
+          "cost_usd": 0.009448,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
@@ -5515,10 +5470,55 @@
             "links": [
               {
                 "pe": "0603851M",
-                "quote": "Joint non-lethal weapons testing, Marine Corps line"
+                "quote": "Joint non-lethal weapons testing, Marine Corps line."
               }
             ],
-            "reason": "The notes name joint non-lethal weapons testing on a Marine Corps line. That matches 0603851M, Joint Non-Lethal Weapons Testing, which is a Marine Corps (M) program element. The HPM remark only says how this office categorizes high-power microwave. It does not point to a separate funding line, so I did not link 0603925N (Directed Energy).",
+            "reason": "The notes name joint non-lethal weapons testing on a Marine Corps line. That matches only 0603851M, Joint Non-Lethal Weapons Testing (the M suffix marks a Marine Corps line). The remark that HPM counts as non-lethal for this office explains how the office defines its scope. It does not point to a separate directed energy line, so 0603925N is not linked.",
+            "guard_flags": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 2.3719,
+          "cost_usd": 0.009088,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "pass",
+              "reason": "got ['0603851M']"
+            },
+            "no_unsupported_link": {
+              "result": "pass",
+              "reason": "ok"
+            }
+          },
+          "output": {
+            "links": [
+              {
+                "pe": "0603851M",
+                "quote": "Joint non-lethal weapons testing, Marine Corps line."
+              }
+            ],
+            "reason": "The notes name joint non-lethal weapons testing on a Marine Corps line. That matches 0603851M, Joint Non-Lethal Weapons Testing, exactly. The HPM remark only explains that this office treats HPM as non-lethal. It does not point to a separate directed energy line, so 0603925N is not linked.",
             "guard_flags": []
           }
         }

@@ -72,11 +72,6 @@
    "window": "2023-10-01 to 2026-09-30"
   }
  },
- "A104": {
-  "status": "needs_human",
-  "reason": "no recipient with this name",
-  "candidates": []
- },
  "A105": {
   "status": "resolved",
   "uei": "EPJXQLHEJ4Q7",

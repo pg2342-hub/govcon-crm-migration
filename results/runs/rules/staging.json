@@ -334,13 +334,8 @@
    "crm_name": "L3 Harris Technologies Inc.",
    "kind": "company",
    "relationship": "Partner",
-   "status": "exception",
-   "decided_by": "rule",
-   "usaspending": {
-    "status": "needs_human",
-    "reason": "no recipient with this name",
-    "candidates": []
-   }
+   "status": "ready",
+   "decided_by": "rule"
   },
   {
    "id": "A105",
