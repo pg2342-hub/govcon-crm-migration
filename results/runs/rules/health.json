@@ -4,16 +4,16 @@
  "funnel": {
   "exported": 280,
   "after_dedupe": 259,
-  "ready": 213,
+  "ready": 214,
   "review": 5,
-  "exception": 41
+  "exception": 40
  },
  "merged": 21,
  "parent_links": 0,
  "exceptions_by_type": [
   [
    "office needs a person",
-   13
+   12
   ],
   [
    "amount unreadable",
@@ -42,7 +42,7 @@
   "link:rules": 8
  },
  "coverage": {
-  "gov_offices_mapped": 7,
+  "gov_offices_mapped": 8,
   "gov_offices_total": 20,
   "companies_with_uei": 8,
   "companies_total": 14,

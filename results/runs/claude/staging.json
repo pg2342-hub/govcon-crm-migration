@@ -135,7 +135,7 @@
    "decided_by": "claude",
    "sub_agency": "Department of the Army",
    "office_code": "W911QX",
-   "evidence": "contracts through ACC-APG Adelphi",
+   "evidence": "ACC-APG Adelphi",
    "guard_flags": []
   },
   {
@@ -147,7 +147,7 @@
    "decided_by": "claude",
    "sub_agency": "Department of the Army",
    "office_code": "W50RAJ",
-   "evidence": "PEO M&S contracting office",
+   "evidence": "PEO Missiles & Space",
    "guard_flags": []
   },
   {
@@ -812,7 +812,7 @@
     {
      "pe": "0603851M",
      "title": "Joint Non-Lethal Weapons Testing",
-     "quote": "Joint non-lethal weapons testing, Marine Corps line.",
+     "quote": "Joint non-lethal weapons testing, Marine Corps line",
      "fy2025_actuals": 29360,
      "fy2026_total": 9832,
      "fy2027_total": 14152,

@@ -30,12 +30,14 @@ Latest live run (Claude at low effort, three runs, about $1.22 for all 120 grade
 
 | | Worst run | Critical errors | Budget links | Gate |
 |---|---|---|---|---|
-| Rules only (alias tables and string similarity, what a CSV import tool does) | 23 of 40 | 5 | 6 of 8 | NO-GO |
-| Rules plus Claude, guarded | 37 of 40 | 0 | 8 of 8 | NO-GO |
+| Rules only (alias tables and string similarity, what a CSV import tool does) | 25 of 40 | 4 | 6 of 8 | NO-GO |
+| Rules plus Claude, guarded | 38 of 40 | 0 | 7 of 8 | NO-GO |
 
-Claude never wrote a wrong office, merge or budget line, and the guards never had to override one of its answers in these runs. Its misses were Marine Corps Systems Command, whose USAspending office is listed only as "COMMANDER" and which it sent to a person rather than guess, and ONR's Code 35, which it kept as a unit of ONR rather than merging. The gate holds the run at 37 because the bar is 38; the labels were not changed to get under it.
+Claude scored 39, 38 and 39 of 40 and never wrote a wrong office, merge or budget line; the guards never had to override one of its answers. It kept ONR's Code 35 as a unit of ONR rather than merging it (the label says merge), and on one run it declined to link deal O004 because the deal is titled S&T while its notes call the line 6.4, which the record does not settle. The gate requires every budget link on every run, so it says NO-GO; the labels and the bar were not changed.
 
-The full migration with Claude costs about $0.68 for 280 records and 88 model calls.
+Reference data note: USAspending lists Marine Corps Systems Command's contracting office (M67854) only as "COMMANDER". `data/ref/offices.json` records the names a customer team actually uses for it, and both resolvers read them. Before that was added, both resolvers missed it and the rules baseline wrote NAVAIR's code instead.
+
+The full migration with Claude costs about $0.66 for 280 records and 88 model calls.
 
 ### What the live runs caught
 

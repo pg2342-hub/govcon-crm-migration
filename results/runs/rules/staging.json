@@ -56,7 +56,7 @@
    "status": "ready",
    "decided_by": "rules",
    "sub_agency": "Department of the Navy",
-   "office_code": "N00019",
+   "office_code": "M67854",
    "evidence": "Marine Corps Systems Command (MCSC)",
    "guard_flags": []
   },
@@ -209,10 +209,10 @@
    "crm_name": "Marine Corps Sys Cmd",
    "kind": "gov_office",
    "relationship": "Customer",
-   "status": "exception",
+   "status": "ready",
    "decided_by": "rules",
    "sub_agency": "Department of the Navy",
-   "office_code": null,
+   "office_code": "M67854",
    "evidence": "Marine Corps Sys Cmd",
    "guard_flags": []
   },

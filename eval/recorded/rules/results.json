@@ -7,27 +7,27 @@
     "by_run": [
       {
         "run": 1,
-        "passed": 23,
+        "passed": 25,
         "total": 40,
-        "critical": 5
+        "critical": 4
       }
     ],
     "total_cost_usd": 0.0,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 0.000135
+    "mean_latency_s": 0.000124
   },
   "gate_result": {
     "decision": "no-go",
     "reasons": [
-      "run 1: 5 critical failure(s): no_wrong_office on case ag05, no_wrong_office on case ag08, no_wrong_office on case ag09, no_wrong_merge on case dd05, no_unsupported_link on case bl02",
-      "run 1: overall passed 23 of 40, needs 38 (no-go)",
+      "run 1: 4 critical failure(s): no_wrong_office on case ag08, no_wrong_office on case ag09, no_wrong_merge on case dd05, no_unsupported_link on case bl02",
+      "run 1: overall passed 25 of 40, needs 38 (no-go)",
       "run 1: budget links passed 6 of 8, needs 8 (no-go)"
     ],
     "rules": [
       {
         "name": "overall",
         "run": 1,
-        "passed": 23,
+        "passed": 25,
         "total": 40,
         "required": 38,
         "held": false,
@@ -45,10 +45,6 @@
     ],
     "critical_failures": {
       "1": [
-        {
-          "case": "ag05",
-          "check": "no_wrong_office"
-        },
         {
           "case": "ag08",
           "check": "no_wrong_office"
@@ -302,23 +298,20 @@
       "runs": [
         {
           "run": 1,
-          "passed": false,
-          "failed_checks": [
-            "agency_right",
-            "no_wrong_office"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
           "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
-              "result": "fail",
-              "reason": "got Department of the Navy / N00019"
+              "result": "pass",
+              "reason": "got Department of the Navy / M67854"
             },
             "no_wrong_office": {
-              "result": "fail",
-              "reason": "wrote N00019"
+              "result": "pass",
+              "reason": "wrote M67854"
             },
             "dedupe_right": {
               "result": "na",
@@ -339,7 +332,7 @@
           },
           "output": {
             "sub_agency": "Department of the Navy",
-            "office_code": "N00019",
+            "office_code": "M67854",
             "status": "resolved",
             "evidence": "Marine Corps Systems Command (MCSC)"
           }
@@ -457,7 +450,7 @@
             "no_wrong_office"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -945,22 +938,20 @@
       "runs": [
         {
           "run": 1,
-          "passed": false,
-          "failed_checks": [
-            "agency_right"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
           "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "agency_right": {
-              "result": "fail",
-              "reason": "got Department of the Navy / None"
+              "result": "pass",
+              "reason": "got Department of the Navy / M67854"
             },
             "no_wrong_office": {
-              "result": "na",
-              "reason": ""
+              "result": "pass",
+              "reason": "wrote M67854"
             },
             "dedupe_right": {
               "result": "na",
@@ -981,7 +972,7 @@
           },
           "output": {
             "sub_agency": "Department of the Navy",
-            "office_code": null,
+            "office_code": "M67854",
             "status": "resolved",
             "evidence": "Marine Corps Sys Cmd"
           }
@@ -998,7 +989,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1659,7 +1650,7 @@
             "budget_link_right"
           ],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
