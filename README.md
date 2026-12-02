@@ -33,7 +33,7 @@ Latest live run (Claude at low effort, three runs, about $1.22 for all 120 grade
 | Rules only (alias tables and string similarity, what a CSV import tool does) | 23 of 40 | 5 | 6 of 8 | NO-GO |
 | Rules plus Claude, guarded | 37 of 40 | 0 | 8 of 8 | NO-GO |
 
-Claude never wrote a wrong office, merge or budget line. Its misses all left a record with a person: Marine Corps Systems Command, whose USAspending office is listed only as "COMMANDER", and ONR's Code 35, which it kept as a unit of ONR rather than merging. The gate holds the run at 37 because the bar is 38; the labels were not changed to get under it.
+Claude never wrote a wrong office, merge or budget line, and the guards never had to override one of its answers in these runs. Its misses were Marine Corps Systems Command, whose USAspending office is listed only as "COMMANDER" and which it sent to a person rather than guess, and ONR's Code 35, which it kept as a unit of ONR rather than merging. The gate holds the run at 37 because the bar is 38; the labels were not changed to get under it.
 
 The full migration with Claude costs about $0.68 for 280 records and 88 model calls.
 

@@ -75,7 +75,7 @@ def gate_row(kind: str, label: str, sub: str, ev: dict) -> str:
     total = runs[0]["total"]
     nruns = len(runs)
     go = ev["decision"] == "go"
-    score_note = f"of {total} passed{' in every run' if nruns > 1 else ''}"
+    score_note = f"of {total}{f', worst of {nruns} runs' if nruns > 1 else ''}"
     crit_note = f"{crit} critical" if crit else "no critical errors"
     runs_note = f"{nruns} runs" if nruns > 1 else "1 run"
     return (
@@ -310,7 +310,7 @@ def page() -> str:
         answers = sum(len(c["runs"]) for c in ce["cases"])
         if fails and safe and not any(r["critical"] for r in ce["summary"]["by_run"]):
             note = (f'<p class="vnote">Claude wrote no wrong office, merge or budget line in {answers} graded answers. '
-                    f'Each of its {len(fails)} misses left the record with a person or kept two records apart, '
+                    f'Each of its {len(fails)} misses across three runs either sent the record to a person or kept two records apart, '
                     'so the gate holds the run for review instead of letting it through.</p>')
 
     seg = ('<div class="seg stateseg" role="radiogroup" aria-label="Which migration run">'
