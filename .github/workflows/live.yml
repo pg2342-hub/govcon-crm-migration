@@ -1,0 +1,41 @@
+name: live run
+on:
+  workflow_dispatch:
+  push:
+    branches: [live-run]
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Pull the FY2027 R-1 and check it against the hand-checked lines
+        run: python scripts/pull_reference.py
+      - name: Go-live gate, Claude, 3 runs
+        working-directory: eval
+        run: golive run golive.yml --agent agents:claude_agent --runs 3 --out ../out/eval/claude || echo "claude gate exit $?"
+      - name: Go-live gate, rules baseline
+        working-directory: eval
+        run: golive run golive.yml --agent agents:rules_agent --runs 1 --out ../out/eval/rules || echo "rules gate exit $?"
+      - name: Full migration with Claude and USAspending enrichment
+        run: |
+          mkdir -p out/claude out/rules
+          python -m migrate.pipeline --resolver claude --enrich --out out/claude
+          python -m migrate.pipeline --resolver rules --out out/rules
+      - name: Print results bundle
+        if: always()
+        run: |
+          mkdir -p bundle/eval/recorded/claude bundle/eval/recorded/rules bundle/data/ref bundle/data/live bundle/runs
+          cp out/eval/claude/results.json bundle/eval/recorded/claude/ || true
+          cp out/eval/rules/results.json bundle/eval/recorded/rules/ || true
+          cp data/ref/r1_fy2027.json bundle/data/ref/ || true
+          cp out/claude/enrichment.json bundle/data/live/ || true
+          cp -r out/claude bundle/runs/claude || true
+          cp -r out/rules bundle/runs/rules || true
+          tar czf bundle.tgz bundle
+          echo "BUNDLE-BEGIN"; base64 -w 0 bundle.tgz; echo; echo "BUNDLE-END"

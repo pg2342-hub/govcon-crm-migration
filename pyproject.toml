@@ -1,0 +1,27 @@
+[project]
+name = "govcon-crm-migration"
+version = "0.1.0"
+description = "Move a commercial CRM export into a federal opportunity model, with Claude for the fuzzy calls and a go-live gate in front of it."
+requires-python = ">=3.11"
+dependencies = [
+  "anthropic>=2.16",
+  "golive-gate[claude]==0.1.1",
+  "pdfplumber>=0.11",
+  "pyyaml>=6",
+  "rapidfuzz>=3",
+  "requests>=2.31",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

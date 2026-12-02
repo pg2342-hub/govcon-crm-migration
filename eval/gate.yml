@@ -1,0 +1,9 @@
+gate:
+  name: CRM migration go-live gate
+  max_critical_failures: 0
+  rules:
+    - name: overall
+      min_pass: 38
+    - name: budget links
+      group: budget_link
+      min_pass: all

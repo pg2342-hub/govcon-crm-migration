@@ -1,0 +1,5 @@
+cases: cases.yml
+checks: checks:checks
+agent: agents:claude_agent
+gate: gate.yml
+runs: 3

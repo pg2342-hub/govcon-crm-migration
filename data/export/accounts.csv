@@ -1,0 +1,39 @@
+Account ID,Account Name,Type,Billing City,Description
+A001,Army RCCTO,Customer,Redstone Arsenal,"Rapid capabilities office, HPM and C-sUAS prototypes"
+A002,Army Rapid Capabilities & Critical Tech Office,Customer,Huntsville,same people as RCCTO? check
+A003,ONR,Customer,Arlington,"Code 35, directed energy"
+A004,Office of Naval Research - Arlington,Customer,Arlington,ONR main office
+A005,Marine Corps Systems Command (MCSC),Customer,Quantico,"PM GBAD, LAAD counter-drone"
+A006,AFRL Directed Energy (Kirtland),Prospect,Albuquerque,directed energy directorate; contracting office not confirmed yet
+A007,AFRL/RI Rome NY,Prospect,Rome,"information directorate, C2 integration"
+A008,SOCOM HQ,Prospect,Tampa,"SOF AT&L, met at SOF Week"
+A009,MDA,Prospect,Huntsville,Golden Dome interest
+A010,DARPA,Prospect,Arlington,TTO program manager
+A011,DIU,Customer,Mountain View,"CSO for counter-UAS, Replicator 2"
+A012,ARL Adelphi (ACC-APG),Prospect,Adelphi,"Army Research Lab, contracts through ACC-APG Adelphi"
+A013,PEO Missiles & Space,Customer,Redstone Arsenal,PEO M&S contracting office
+A014,CBP Air and Marine Ops,Prospect,Washington,border counter-drone
+A015,NAVAIR Pax River,Prospect,Patuxent River,PMA-263 small UAS
+A016,Space Development Agency,Prospect,Washington,"not core, tracking layer"
+A017,NSWC Dahlgren,Customer,Dahlgren,directed energy test range
+A018,Marine Corps Sys Cmd,Customer,Quantico,dup of MCSC?
+A019,AFRL PZL,Customer,Wright-Patterson AFB,contracting for AFRL directorates
+A020,USCG,Prospect,Washington,cutter self-defense
+A101,Lockheed Martin Corp,Partner,Bethesda,prime on two Army bids
+A102,Lockheed Martin Missiles and Fire Control,Partner,Grand Prairie,"MFC business unit, separate team"
+A103,L3Harris,Partner,Melbourne,radar teaming
+A104,L3 Harris Technologies Inc.,Partner,Melbourne,NDA signed 3/2026
+A105,Anduril,Competitor,Costa Mesa,Lattice C2
+A106,Anduril Industries,Competitor,Costa Mesa,competitor on DIU CSO
+A107,Raytheon,Partner,Arlington,Coyote interceptor pairing
+A108,RTX Corporation,Partner,Arlington,parent company of Raytheon
+A109,SAIC,Partner,Reston,integration partner
+A110,Leidos,Partner,Reston,"systems integration, Navy"
+A111,Northrop Grumman,Partner,Falls Church,FAAD C2 integration
+A112,BAE Systems Inc,Partner,Falls Church,APKWS
+A113,General Dynamics Land Systems,Partner,Sterling Heights,vehicle integration
+A114,Booz Allen Hamilton,Partner,McLean,SETA at RCCTO
+A115,Kratos Defense,Partner,San Diego,targets for testing
+A116,AeroVironment,Competitor,Arlington,Switchblade
+A117,Leidos Inc.,Partner,Reston,duplicate?
+A118,Northrop,Partner,Falls Church,

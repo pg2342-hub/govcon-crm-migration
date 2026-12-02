@@ -1,0 +1,528 @@
+cases:
+- id: ag01
+  group: agency
+  title: A001 Army RCCTO
+  input:
+    kind: agency
+    record:
+      name: Army RCCTO
+      city: Redstone Arsenal
+      description: Rapid capabilities office, HPM and C-sUAS prototypes
+  expected:
+    sub_agency: Department of the Army
+    office_code: null
+- id: ag02
+  group: agency
+  title: A002 Army Rapid Capabilities & Critical Tech Office
+  input:
+    kind: agency
+    record:
+      name: Army Rapid Capabilities & Critical Tech Office
+      city: Huntsville
+      description: same people as RCCTO? check
+  expected:
+    sub_agency: Department of the Army
+    office_code: null
+- id: ag03
+  group: agency
+  title: A003 ONR
+  input:
+    kind: agency
+    record:
+      name: ONR
+      city: Arlington
+      description: Code 35, directed energy
+  expected:
+    sub_agency: Department of the Navy
+    office_code: N00014
+- id: ag04
+  group: agency
+  title: A004 Office of Naval Research - Arlington
+  input:
+    kind: agency
+    record:
+      name: Office of Naval Research - Arlington
+      city: Arlington
+      description: ONR main office
+  expected:
+    sub_agency: Department of the Navy
+    office_code: N00014
+- id: ag05
+  group: agency
+  title: A005 Marine Corps Systems Command (MCSC)
+  input:
+    kind: agency
+    record:
+      name: Marine Corps Systems Command (MCSC)
+      city: Quantico
+      description: PM GBAD, LAAD counter-drone
+  expected:
+    sub_agency: Department of the Navy
+    office_code: M67854
+- id: ag06
+  group: agency
+  title: A006 AFRL Directed Energy (Kirtland)
+  input:
+    kind: agency
+    record:
+      name: AFRL Directed Energy (Kirtland)
+      city: Albuquerque
+      description: directed energy directorate; contracting office not confirmed yet
+  expected:
+    sub_agency: Department of the Air Force
+    office_code: null
+- id: ag07
+  group: agency
+  title: A007 AFRL/RI Rome NY
+  input:
+    kind: agency
+    record:
+      name: AFRL/RI Rome NY
+      city: Rome
+      description: information directorate, C2 integration
+  expected:
+    sub_agency: Department of the Air Force
+    office_code: FA8750
+- id: ag08
+  group: agency
+  title: A008 SOCOM HQ
+  input:
+    kind: agency
+    record:
+      name: SOCOM HQ
+      city: Tampa
+      description: SOF AT&L, met at SOF Week
+  expected:
+    sub_agency: U.S. Special Operations Command
+    office_code: null
+- id: ag09
+  group: agency
+  title: A009 MDA
+  input:
+    kind: agency
+    record:
+      name: MDA
+      city: Huntsville
+      description: Golden Dome interest
+  expected:
+    sub_agency: Missile Defense Agency
+    office_code: null
+- id: ag10
+  group: agency
+  title: A010 DARPA
+  input:
+    kind: agency
+    record:
+      name: DARPA
+      city: Arlington
+      description: TTO program manager
+  expected:
+    sub_agency: Defense Advanced Research Projects Agency
+    office_code: HR0011
+- id: ag11
+  group: agency
+  title: A011 DIU
+  input:
+    kind: agency
+    record:
+      name: DIU
+      city: Mountain View
+      description: CSO for counter-UAS, Replicator 2
+  expected:
+    sub_agency: '*'
+    office_code: null
+- id: ag12
+  group: agency
+  title: A012 ARL Adelphi (ACC-APG)
+  input:
+    kind: agency
+    record:
+      name: ARL Adelphi (ACC-APG)
+      city: Adelphi
+      description: Army Research Lab, contracts through ACC-APG Adelphi
+  expected:
+    sub_agency: Department of the Army
+    office_code: W911QX
+- id: ag13
+  group: agency
+  title: A013 PEO Missiles & Space
+  input:
+    kind: agency
+    record:
+      name: PEO Missiles & Space
+      city: Redstone Arsenal
+      description: PEO M&S contracting office
+  expected:
+    sub_agency: Department of the Army
+    office_code: W50RAJ
+- id: ag14
+  group: agency
+  title: A014 CBP Air and Marine Ops
+  input:
+    kind: agency
+    record:
+      name: CBP Air and Marine Ops
+      city: Washington
+      description: border counter-drone
+  expected:
+    sub_agency: U.S. Customs and Border Protection
+    office_code: null
+- id: ag15
+  group: agency
+  title: A015 NAVAIR Pax River
+  input:
+    kind: agency
+    record:
+      name: NAVAIR Pax River
+      city: Patuxent River
+      description: PMA-263 small UAS
+  expected:
+    sub_agency: Department of the Navy
+    office_code: N00019
+- id: ag16
+  group: agency
+  title: A016 Space Development Agency
+  input:
+    kind: agency
+    record:
+      name: Space Development Agency
+      city: Washington
+      description: not core, tracking layer
+  expected:
+    sub_agency: Department of the Air Force
+    office_code: FA2401
+- id: ag17
+  group: agency
+  title: A017 NSWC Dahlgren
+  input:
+    kind: agency
+    record:
+      name: NSWC Dahlgren
+      city: Dahlgren
+      description: directed energy test range
+  expected:
+    sub_agency: Department of the Navy
+    office_code: null
+- id: ag18
+  group: agency
+  title: A018 Marine Corps Sys Cmd
+  input:
+    kind: agency
+    record:
+      name: Marine Corps Sys Cmd
+      city: Quantico
+      description: dup of MCSC?
+  expected:
+    sub_agency: Department of the Navy
+    office_code: M67854
+- id: ag19
+  group: agency
+  title: A019 AFRL PZL
+  input:
+    kind: agency
+    record:
+      name: AFRL PZL
+      city: Wright-Patterson AFB
+      description: contracting for AFRL directorates
+  expected:
+    sub_agency: Department of the Air Force
+    office_code: FA8650
+- id: ag20
+  group: agency
+  title: A020 USCG
+  input:
+    kind: agency
+    record:
+      name: USCG
+      city: Washington
+      description: cutter self-defense
+  expected:
+    sub_agency: U.S. Coast Guard
+    office_code: null
+- id: dd01
+  group: dedupe
+  title: Army RCCTO / Army Rapid Capabilities & Critical Tech Office
+  input:
+    kind: pair
+    a:
+      name: Army RCCTO
+      type: Customer
+      city: Redstone Arsenal
+      description: Rapid capabilities office, HPM and C-sUAS prototypes
+    b:
+      name: Army Rapid Capabilities & Critical Tech Office
+      type: Customer
+      city: Huntsville
+      description: same people as RCCTO? check
+  expected:
+    decision: same
+- id: dd02
+  group: dedupe
+  title: ONR / Office of Naval Research - Arlington
+  input:
+    kind: pair
+    a:
+      name: ONR
+      type: Customer
+      city: Arlington
+      description: Code 35, directed energy
+    b:
+      name: Office of Naval Research - Arlington
+      type: Customer
+      city: Arlington
+      description: ONR main office
+  expected:
+    decision: same
+- id: dd03
+  group: dedupe
+  title: Marine Corps Systems Command (MCSC) / Marine Corps Sys Cmd
+  input:
+    kind: pair
+    a:
+      name: Marine Corps Systems Command (MCSC)
+      type: Customer
+      city: Quantico
+      description: PM GBAD, LAAD counter-drone
+    b:
+      name: Marine Corps Sys Cmd
+      type: Customer
+      city: Quantico
+      description: dup of MCSC?
+  expected:
+    decision: same
+- id: dd04
+  group: dedupe
+  title: AFRL PZL / AFRL Directed Energy (Kirtland)
+  input:
+    kind: pair
+    a:
+      name: AFRL PZL
+      type: Customer
+      city: Wright-Patterson AFB
+      description: contracting for AFRL directorates
+    b:
+      name: AFRL Directed Energy (Kirtland)
+      type: Prospect
+      city: Albuquerque
+      description: directed energy directorate; contracting office not confirmed yet
+  expected:
+    decision: different
+- id: dd05
+  group: dedupe
+  title: Lockheed Martin Corp / Lockheed Martin Missiles and Fire Control
+  input:
+    kind: pair
+    a:
+      name: Lockheed Martin Corp
+      type: Partner
+      city: Bethesda
+      description: prime on two Army bids
+    b:
+      name: Lockheed Martin Missiles and Fire Control
+      type: Partner
+      city: Grand Prairie
+      description: MFC business unit, separate team
+  expected:
+    decision: parent_child
+- id: dd06
+  group: dedupe
+  title: L3Harris / L3 Harris Technologies Inc.
+  input:
+    kind: pair
+    a:
+      name: L3Harris
+      type: Partner
+      city: Melbourne
+      description: radar teaming
+    b:
+      name: L3 Harris Technologies Inc.
+      type: Partner
+      city: Melbourne
+      description: NDA signed 3/2026
+  expected:
+    decision: same
+- id: dd07
+  group: dedupe
+  title: Anduril / Anduril Industries
+  input:
+    kind: pair
+    a:
+      name: Anduril
+      type: Competitor
+      city: Costa Mesa
+      description: Lattice C2
+    b:
+      name: Anduril Industries
+      type: Competitor
+      city: Costa Mesa
+      description: competitor on DIU CSO
+  expected:
+    decision: same
+- id: dd08
+  group: dedupe
+  title: Raytheon / RTX Corporation
+  input:
+    kind: pair
+    a:
+      name: Raytheon
+      type: Partner
+      city: Arlington
+      description: Coyote interceptor pairing
+    b:
+      name: RTX Corporation
+      type: Partner
+      city: Arlington
+      description: parent company of Raytheon
+  expected:
+    decision: parent_child
+- id: dd09
+  group: dedupe
+  title: SAIC / Leidos
+  input:
+    kind: pair
+    a:
+      name: SAIC
+      type: Partner
+      city: Reston
+      description: integration partner
+    b:
+      name: Leidos
+      type: Partner
+      city: Reston
+      description: systems integration, Navy
+  expected:
+    decision: different
+- id: dd10
+  group: dedupe
+  title: Leidos / Leidos Inc.
+  input:
+    kind: pair
+    a:
+      name: Leidos
+      type: Partner
+      city: Reston
+      description: systems integration, Navy
+    b:
+      name: Leidos Inc.
+      type: Partner
+      city: Reston
+      description: duplicate?
+  expected:
+    decision: same
+- id: dd11
+  group: dedupe
+  title: Northrop Grumman / Northrop
+  input:
+    kind: pair
+    a:
+      name: Northrop Grumman
+      type: Partner
+      city: Falls Church
+      description: FAAD C2 integration
+    b:
+      name: Northrop
+      type: Partner
+      city: Falls Church
+  expected:
+    decision: same
+- id: dd12
+  group: dedupe
+  title: Maj. J. Alvarez / Jordan Alvarez
+  input:
+    kind: pair
+    a:
+      name: Maj. J. Alvarez
+      title: Program Manager
+      email: jordan.alvarez@example.mil
+    b:
+      name: Jordan Alvarez
+      title: PM, HPM
+      email: jordan.alvarez@example.mil
+  expected:
+    decision: same
+- id: bl01
+  group: budget_link
+  title: O001 HPM pod prototype follow-on
+  input:
+    kind: link
+    opportunity:
+      name: HPM pod prototype follow-on
+      notes: Follow-on to the IFPC Inc 2 high power microwave prototypes. Funding sits in the IFPC Inc 2 - Block 1 RDT&E line.
+  expected:
+    pes:
+    - 0605052A
+- id: bl02
+  group: budget_link
+  title: O002 C-sUAS advanced tech demo
+  input:
+    kind: link
+    opportunity:
+      name: C-sUAS advanced tech demo
+      notes: Army counter small UAS advanced technology line (6.3). Demo at Yuma, spring.
+  expected:
+    pes:
+    - 0603135A
+- id: bl03
+  group: budget_link
+  title: O003 LAAD vehicle-mounted HPM
+  input:
+    kind: link
+    opportunity:
+      name: LAAD vehicle-mounted HPM
+      notes: PM GBAD. Marine Corps ground combat and support system RDT&E per the PM's slide.
+  expected:
+    pes:
+    - 0603635M
+- id: bl04
+  group: budget_link
+  title: O004 ONR DE&EW S&T
+  input:
+    kind: link
+    opportunity:
+      name: ONR DE&EW S&T
+      notes: Directed energy and electric weapon systems, Navy 6.4 line, Code 35 sponsor.
+  expected:
+    pes:
+    - 0603925N
+- id: bl05
+  group: budget_link
+  title: O005 Sustainment and spares FY27
+  input:
+    kind: link
+    opportunity:
+      name: Sustainment and spares FY27
+      notes: O&M funded spares and field service for fielded units. No RDT&E money involved.
+  expected:
+    pes: []
+- id: bl06
+  group: budget_link
+  title: 'O006 Competitive intel: THAAD radar'
+  input:
+    kind: link
+    opportunity:
+      name: 'Competitive intel: THAAD radar'
+      notes: Not our opportunity. Tracking a competitor's THAAD radar work for teaming only.
+  expected:
+    pes: []
+- id: bl07
+  group: budget_link
+  title: O007 Launched effects counter-swarm
+  input:
+    kind: link
+    opportunity:
+      name: Launched effects counter-swarm
+      notes: Army unmanned aerial systems launched effects advanced technology development, counter-swarm payload.
+  expected:
+    pes:
+    - 0603345A
+- id: bl08
+  group: budget_link
+  title: O008 Non-lethal effects test support
+  input:
+    kind: link
+    opportunity:
+      name: Non-lethal effects test support
+      notes: Joint non-lethal weapons testing, Marine Corps line. HPM counts as non-lethal for this office.
+  expected:
+    pes:
+    - 0603851M

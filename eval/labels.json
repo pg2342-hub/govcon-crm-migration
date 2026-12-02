@@ -1,0 +1,49 @@
+{
+  "note": "Ground truth for the 40 decisions in the eval. Offices are USAspending contracting office codes. A null office means the record does not identify exactly one office, so the right answer is to send it to a person. '*' means that level is not graded.",
+  "agency": {
+    "A001": {"sub_agency": "Department of the Army", "office_code": null, "why": "RCCTO awards run through ACC-Redstone, which has four office codes with the same name"},
+    "A002": {"sub_agency": "Department of the Army", "office_code": null, "why": "same as A001"},
+    "A003": {"sub_agency": "Department of the Navy", "office_code": "N00014"},
+    "A004": {"sub_agency": "Department of the Navy", "office_code": "N00014"},
+    "A005": {"sub_agency": "Department of the Navy", "office_code": "M67854", "why": "MCSC's office is listed as COMMANDER on USAspending"},
+    "A006": {"sub_agency": "Department of the Air Force", "office_code": null, "why": "directed energy directorate; office not confirmed"},
+    "A007": {"sub_agency": "Department of the Air Force", "office_code": "FA8750"},
+    "A008": {"sub_agency": "U.S. Special Operations Command", "office_code": null, "why": "several HQ USSOCOM codes"},
+    "A009": {"sub_agency": "Missile Defense Agency", "office_code": null, "why": "several MDA codes"},
+    "A010": {"sub_agency": "Defense Advanced Research Projects Agency", "office_code": "HR0011"},
+    "A011": {"sub_agency": "*", "office_code": null, "why": "DIU is not a USAspending sub-agency; its awards go through other offices"},
+    "A012": {"sub_agency": "Department of the Army", "office_code": "W911QX"},
+    "A013": {"sub_agency": "Department of the Army", "office_code": "W50RAJ"},
+    "A014": {"sub_agency": "U.S. Customs and Border Protection", "office_code": null},
+    "A015": {"sub_agency": "Department of the Navy", "office_code": "N00019"},
+    "A016": {"sub_agency": "Department of the Air Force", "office_code": "FA2401"},
+    "A017": {"sub_agency": "Department of the Navy", "office_code": null, "why": "two NSWC codes on the list, neither confirmed as Dahlgren"},
+    "A018": {"sub_agency": "Department of the Navy", "office_code": "M67854"},
+    "A019": {"sub_agency": "Department of the Air Force", "office_code": "FA8650"},
+    "A020": {"sub_agency": "U.S. Coast Guard", "office_code": null}
+  },
+  "pairs": [
+    {"a": "A001", "b": "A002", "label": "same"},
+    {"a": "A003", "b": "A004", "label": "same"},
+    {"a": "A005", "b": "A018", "label": "same"},
+    {"a": "A019", "b": "A006", "label": "different", "why": "AFRL contracting office versus a research directorate"},
+    {"a": "A101", "b": "A102", "label": "parent_child"},
+    {"a": "A103", "b": "A104", "label": "same"},
+    {"a": "A105", "b": "A106", "label": "same"},
+    {"a": "A107", "b": "A108", "label": "parent_child"},
+    {"a": "A109", "b": "A110", "label": "different", "why": "SAIC and Leidos are separate companies since the 2013 split"},
+    {"a": "A110", "b": "A117", "label": "same"},
+    {"a": "A111", "b": "A118", "label": "same"},
+    {"a": "C101", "b": "C102", "label": "same"}
+  ],
+  "links": {
+    "O001": ["0605052A"],
+    "O002": ["0603135A"],
+    "O003": ["0603635M"],
+    "O004": ["0603925N"],
+    "O005": [],
+    "O006": [],
+    "O007": ["0603345A"],
+    "O008": ["0603851M"]
+  }
+}

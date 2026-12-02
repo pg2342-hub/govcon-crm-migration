@@ -1,0 +1,27 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: ruff check .
+      - run: pytest -q
+      - name: Rules-only import must fail the go-live gate
+        working-directory: eval
+        run: |
+          if golive run golive.yml --agent agents:rules_agent --runs 1 --out ../out/eval/rules; then
+            echo "rules baseline unexpectedly passed the gate"; exit 1
+          fi
+      - name: Recorded Claude run must pass the go-live gate
+        if: hashFiles('eval/recorded/claude/results.json') != ''
+        working-directory: eval
+        run: golive run golive.yml --agent agents:recorded_claude --runs 3 --out ../out/eval/claude
+      - name: Migration dry run (rules, offline)
+        run: python -m migrate.pipeline --resolver rules --out out/rules
