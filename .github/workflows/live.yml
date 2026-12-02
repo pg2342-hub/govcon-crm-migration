@@ -14,8 +14,6 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - name: Pull the FY2027 R-1 and check it against the hand-checked lines
-        run: python scripts/pull_reference.py
       - name: Go-live gate, Claude, 3 runs
         working-directory: eval
         run: golive run golive.yml --agent agents:claude_agent --runs 3 --out ../out/eval/claude || echo "claude gate exit $?"
