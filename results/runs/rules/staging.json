@@ -1,0 +1,2968 @@
+{
+ "organizations": [
+  {
+   "id": "A001",
+   "crm_name": "Army RCCTO",
+   "kind": "gov_office",
+   "relationship": "Customer",
+   "status": "exception",
+   "decided_by": "rules",
+   "sub_agency": "Department of the Army",
+   "office_code": null,
+   "evidence": "Army RCCTO",
+   "guard_flags": []
+  },
+  {
+   "id": "A002",
+   "crm_name": "Army Rapid Capabilities & Critical Tech Office",
+   "kind": "gov_office",
+   "relationship": "Customer",
+   "status": "exception",
+   "decided_by": "rules",
+   "sub_agency": "Department of the Army",
+   "office_code": null,
+   "evidence": "Army Rapid Capabilities & Critical Tech Office",
+   "guard_flags": []
+  },
+  {
+   "id": "A003",
+   "crm_name": "ONR",
+   "kind": "gov_office",
+   "relationship": "Customer",
+   "status": "exception",
+   "decided_by": "rules",
+   "sub_agency": "Department of the Navy",
+   "office_code": null,
+   "evidence": "ONR",
+   "guard_flags": []
+  },
+  {
+   "id": "A004",
+   "crm_name": "Office of Naval Research - Arlington",
+   "kind": "gov_office",
+   "relationship": "Customer",
+   "status": "ready",
+   "decided_by": "rules",
+   "sub_agency": "Department of the Navy",
+   "office_code": "N00014",
+   "evidence": "Office of Naval Research - Arlington",
+   "guard_flags": []
+  },
+  {
+   "id": "A005",
+   "crm_name": "Marine Corps Systems Command (MCSC)",
+   "kind": "gov_office",
+   "relationship": "Customer",
+   "status": "ready",
+   "decided_by": "rules",
+   "sub_agency": "Department of the Navy",
+   "office_code": "N00019",
+   "evidence": "Marine Corps Systems Command (MCSC)",
+   "guard_flags": []
+  },
+  {
+   "id": "A006",
+   "crm_name": "AFRL Directed Energy (Kirtland)",
+   "kind": "gov_office",
+   "relationship": "Prospect",
+   "status": "exception",
+   "decided_by": "rules",
+   "sub_agency": "Department of the Air Force",
+   "office_code": null,
+   "evidence": "AFRL Directed Energy (Kirtland)",
+   "guard_flags": []
+  },
+  {
+   "id": "A007",
+   "crm_name": "AFRL/RI Rome NY",
+   "kind": "gov_office",
+   "relationship": "Prospect",
+   "status": "exception",
+   "decided_by": "rules",
+   "sub_agency": "Department of the Air Force",
+   "office_code": null,
+   "evidence": "AFRL/RI Rome NY",
+   "guard_flags": []
+  },
+  {
+   "id": "A008",
+   "crm_name": "SOCOM HQ",
+   "kind": "gov_office",
+   "relationship": "Prospect",
+   "status": "ready",
+   "decided_by": "rules",
+   "sub_agency": "U.S. Special Operations Command",
+   "office_code": "H92415",
+   "evidence": "SOCOM HQ",
+   "guard_flags": []
+  },
+  {
+   "id": "A009",
+   "crm_name": "MDA",
+   "kind": "gov_office",
+   "relationship": "Prospect",
+   "status": "ready",
+   "decided_by": "rules",
+   "sub_agency": "Missile Defense Agency",
+   "office_code": "HQ0851",
+   "evidence": "MDA",
+   "guard_flags": []
+  },
+  {
+   "id": "A010",
+   "crm_name": "DARPA",
+   "kind": "gov_office",
+   "relationship": "Prospect",
+   "status": "exception",
+   "decided_by": "rules",
+   "sub_agency": "Defense Advanced Research Projects Agency",
+   "office_code": null,
+   "evidence": "DARPA",
+   "guard_flags": []
+  },
+  {
+   "id": "A011",
+   "crm_name": "DIU",
+   "kind": "gov_office",
+   "relationship": "Customer",
+   "status": "exception",
+   "decided_by": "rules",
+   "sub_agency": "Washington Headquarters Services",
+   "office_code": null,
+   "evidence": "DIU",
+   "guard_flags": []
+  },
+  {
+   "id": "A012",
+   "crm_name": "ARL Adelphi (ACC-APG)",
+   "kind": "gov_office",
+   "relationship": "Prospect",
+   "status": "ready",
+   "decided_by": "rules",
+   "sub_agency": "Department of the Army",
+   "office_code": "W911QX",
+   "evidence": "ARL Adelphi (ACC-APG)",
+   "guard_flags": []
+  },
+  {
+   "id": "A013",
+   "crm_name": "PEO Missiles & Space",
+   "kind": "gov_office",
+   "relationship": "Customer",
+   "status": "exception",
+   "decided_by": "rules",
+   "sub_agency": "Department of the Army",
+   "office_code": null,
+   "evidence": "PEO Missiles & Space",
+   "guard_flags": []
+  },
+  {
+   "id": "A014",
+   "crm_name": "CBP Air and Marine Ops",
+   "kind": "gov_office",
+   "relationship": "Prospect",
+   "status": "exception",
+   "decided_by": "rules",
+   "sub_agency": "Department of the Navy",
+   "office_code": null,
+   "evidence": "CBP Air and Marine Ops",
+   "guard_flags": []
+  },
+  {
+   "id": "A015",
+   "crm_name": "NAVAIR Pax River",
+   "kind": "gov_office",
+   "relationship": "Prospect",
+   "status": "exception",
+   "decided_by": "rules",
+   "sub_agency": "Department of the Navy",
+   "office_code": null,
+   "evidence": "NAVAIR Pax River",
+   "guard_flags": []
+  },
+  {
+   "id": "A016",
+   "crm_name": "Space Development Agency",
+   "kind": "gov_office",
+   "relationship": "Prospect",
+   "status": "ready",
+   "decided_by": "rules",
+   "sub_agency": "Department of the Air Force",
+   "office_code": "FA2401",
+   "evidence": "Space Development Agency",
+   "guard_flags": []
+  },
+  {
+   "id": "A017",
+   "crm_name": "NSWC Dahlgren",
+   "kind": "gov_office",
+   "relationship": "Customer",
+   "status": "exception",
+   "decided_by": "rules",
+   "sub_agency": "Department of the Navy",
+   "office_code": null,
+   "evidence": "NSWC Dahlgren",
+   "guard_flags": []
+  },
+  {
+   "id": "A018",
+   "crm_name": "Marine Corps Sys Cmd",
+   "kind": "gov_office",
+   "relationship": "Customer",
+   "status": "exception",
+   "decided_by": "rules",
+   "sub_agency": "Department of the Navy",
+   "office_code": null,
+   "evidence": "Marine Corps Sys Cmd",
+   "guard_flags": []
+  },
+  {
+   "id": "A019",
+   "crm_name": "AFRL PZL",
+   "kind": "gov_office",
+   "relationship": "Customer",
+   "status": "ready",
+   "decided_by": "rules",
+   "sub_agency": "Department of the Air Force",
+   "office_code": "FA8650",
+   "evidence": "AFRL PZL",
+   "guard_flags": []
+  },
+  {
+   "id": "A020",
+   "crm_name": "USCG",
+   "kind": "gov_office",
+   "relationship": "Prospect",
+   "status": "exception",
+   "decided_by": "rules",
+   "sub_agency": "U.S. Coast Guard",
+   "office_code": null,
+   "evidence": "USCG",
+   "guard_flags": []
+  },
+  {
+   "id": "A101",
+   "crm_name": "Lockheed Martin Corp",
+   "kind": "company",
+   "relationship": "Partner",
+   "status": "ready",
+   "decided_by": "rule",
+   "merged_from": [
+    "A102"
+   ],
+   "usaspending": {
+    "status": "resolved",
+    "uei": "ZFN2JJXBLZT3",
+    "recipient_name": "LOCKHEED MARTIN CORP",
+    "same_name_parents": 15,
+    "dod_contracts": {
+     "awards_found": 100,
+     "top_awards": [
+      {
+       "piid": "N0001917C0001",
+       "amount": 35135514910.2,
+       "sub_agency": "Defense Contract Management Agency",
+       "start": "2017-11-17",
+       "description": "LRIP LOT 12 ADVANCE ACQUISITION CONTRACT"
+      },
+      {
+       "piid": "N0001902C3002",
+       "amount": 34173959111.96,
+       "sub_agency": "Defense Contract Management Agency",
+       "start": "2001-10-26",
+       "description": "200204!008532!1700!AF600 !NAVAL AIR SYSTEMS COMMAND       !N0001902C3002  !A!N! !N!       "
+      },
+      {
+       "piid": "N0001920C0009",
+       "amount": 30170802847.06,
+       "sub_agency": "Department of the Navy",
+       "start": "2019-11-26",
+       "description": "THE PURPOSE OF THIS MODIFICATION IS TO AWARD F-35A LRIP 15 USAF  AIRCRAFT* LONG LEAD FUNDI"
+      }
+     ],
+     "sum_top_100_usd": 516544551846.87,
+     "window": "2023-10-01 to 2026-09-30"
+    }
+   },
+   "uei": "ZFN2JJXBLZT3"
+  },
+  {
+   "id": "A103",
+   "crm_name": "L3Harris",
+   "kind": "company",
+   "relationship": "Partner",
+   "status": "ready",
+   "decided_by": "rule",
+   "usaspending": {
+    "status": "resolved",
+    "uei": "SJULQDJ8NZU7",
+    "recipient_name": "L3HARRIS TECHNOLOGIES, INC",
+    "same_name_parents": 6,
+    "dod_contracts": {
+     "awards_found": 100,
+     "top_awards": [
+      {
+       "piid": "F1962802C0010",
+       "amount": 2226709932.96,
+       "sub_agency": "Department of the Air Force",
+       "start": "2002-01-30",
+       "description": "200204!000024!5700!GV59 !ESC/NDK !F1962802C0010 !A!N! !N! !20020130!20020930!052819732!052"
+      },
+      {
+       "piid": "FA882320C0004",
+       "amount": 1340840517.98,
+       "sub_agency": "Department of the Air Force",
+       "start": "2020-02-25",
+       "description": "AWARD OF MAINTENANCE OF SPACE SURVEILLENCE AND INTEGRATED CAPABILITIES CONTRACT"
+      },
+      {
+       "piid": "HQ014714C0001",
+       "amount": 1176856658.89,
+       "sub_agency": "Missile Defense Agency",
+       "start": "2013-10-31",
+       "description": "MRBM TARGETS"
+      }
+     ],
+     "sum_top_100_usd": 24207512411.02,
+     "window": "2023-10-01 to 2026-09-30"
+    }
+   },
+   "uei": "SJULQDJ8NZU7"
+  },
+  {
+   "id": "A104",
+   "crm_name": "L3 Harris Technologies Inc.",
+   "kind": "company",
+   "relationship": "Partner",
+   "status": "exception",
+   "decided_by": "rule",
+   "usaspending": {
+    "status": "needs_human",
+    "reason": "no recipient with this name",
+    "candidates": []
+   }
+  },
+  {
+   "id": "A105",
+   "crm_name": "Anduril",
+   "kind": "company",
+   "relationship": "Competitor",
+   "status": "ready",
+   "decided_by": "rule",
+   "merged_from": [
+    "A106"
+   ],
+   "usaspending": {
+    "status": "resolved",
+    "uei": "EPJXQLHEJ4Q7",
+    "recipient_name": "ANDURIL INDUSTRIES  INC.",
+    "same_name_parents": 4,
+    "dod_contracts": {
+     "awards_found": 100,
+     "top_awards": [
+      {
+       "piid": "H9240224F0057",
+       "amount": 249978466.39,
+       "sub_agency": "U.S. Special Operations Command",
+       "start": "2024-08-31",
+       "description": "ROADRUNNER, ANVIL AND QUASAR PACKAGES"
+      },
+      {
+       "piid": "W9128Z26FA005",
+       "amount": 142039256.09,
+       "sub_agency": "Department of the Army",
+       "start": "2026-03-16",
+       "description": "THE ORDER IS IN SUPPORT OF JIATF 401 AND WILL PROVIDE ANDURIL LATTICE PLATFORM LICENSES AN"
+      },
+      {
+       "piid": "H9240226FE027",
+       "amount": 85785300.0,
+       "sub_agency": "U.S. Special Operations Command",
+       "start": "2026-04-27",
+       "description": "SIP TO137 GHOST SHIELD"
+      }
+     ],
+     "sum_top_100_usd": 1412626652.52,
+     "window": "2023-10-01 to 2026-09-30"
+    }
+   },
+   "uei": "EPJXQLHEJ4Q7"
+  },
+  {
+   "id": "A107",
+   "crm_name": "Raytheon",
+   "kind": "company",
+   "relationship": "Partner",
+   "status": "exception",
+   "decided_by": "rule",
+   "usaspending": {
+    "status": "needs_human",
+    "reason": "2 parent recipients share this name",
+    "candidates": [
+     "RAYTHEON COMPANY (C6Z6WQKFN7M6)",
+     "RAYTHEON COMPANY (FDMACTHU1BX1)"
+    ]
+   }
+  },
+  {
+   "id": "A108",
+   "crm_name": "RTX Corporation",
+   "kind": "company",
+   "relationship": "Partner",
+   "status": "ready",
+   "decided_by": "rule",
+   "usaspending": {
+    "status": "resolved",
+    "uei": "PPLZG8J3N9D4",
+    "recipient_name": "RTX CORPORATION",
+    "same_name_parents": 3,
+    "dod_contracts": {
+     "awards_found": 100,
+     "top_awards": [
+      {
+       "piid": "N0001920C0011",
+       "amount": 7498605067.74,
+       "sub_agency": "Department of the Navy",
+       "start": "2020-03-23",
+       "description": "LOT 15 FMS-1 F135 CTOL PROP SYSTEM"
+      },
+      {
+       "piid": "N0001923C0030",
+       "amount": 6644057263.33,
+       "sub_agency": "Department of the Navy",
+       "start": "2023-09-28",
+       "description": "LOT 18 PNR/TOOLING"
+      },
+      {
+       "piid": "N0002405C5346",
+       "amount": 5668542889.12,
+       "sub_agency": "Defense Contract Management Agency",
+       "start": "2005-05-25",
+       "description": ""
+      }
+     ],
+     "sum_top_100_usd": 153791422712.6,
+     "window": "2023-10-01 to 2026-09-30"
+    }
+   },
+   "uei": "PPLZG8J3N9D4"
+  },
+  {
+   "id": "A109",
+   "crm_name": "SAIC",
+   "kind": "company",
+   "relationship": "Partner",
+   "status": "exception",
+   "decided_by": "rule",
+   "usaspending": {
+    "status": "needs_human",
+    "reason": "no recipient with this name",
+    "candidates": [
+     "APOGEE-SAIC CAPABILITIES INTEGRATOR, LLC",
+     "MOSAIC ATM, INC.",
+     "MOSAIC TECHNOLOGIES GROUP LLC"
+    ]
+   }
+  },
+  {
+   "id": "A110",
+   "crm_name": "Leidos",
+   "kind": "company",
+   "relationship": "Partner",
+   "status": "exception",
+   "decided_by": "rule",
+   "merged_from": [
+    "A117"
+   ],
+   "usaspending": {
+    "status": "needs_human",
+    "reason": "9 parent recipients share this name",
+    "candidates": [
+     "LEIDOS HOLDINGS, INC. (ZL41ERXMPAR3)",
+     "LEIDOS, INC. (MDSWM6MB1BH7)",
+     "LEIDOS, INC. (JSTDGZNFP4A3)"
+    ]
+   }
+  },
+  {
+   "id": "A111",
+   "crm_name": "Northrop Grumman",
+   "kind": "company",
+   "relationship": "Partner",
+   "status": "ready",
+   "decided_by": "rule",
+   "merged_from": [
+    "A118"
+   ],
+   "usaspending": {
+    "status": "resolved",
+    "uei": "NKVZLJL93QT6",
+    "recipient_name": "NORTHROP GRUMMAN CORPORATION",
+    "same_name_parents": 1,
+    "dod_contracts": {
+     "awards_found": 100,
+     "top_awards": [
+      {
+       "piid": "FA821920C0006",
+       "amount": 14379062923.19,
+       "sub_agency": "Department of the Air Force",
+       "start": "2020-09-08",
+       "description": "GROUND-BASED STRATEGIC DETERRENT (GBSD) ENGINEERING AND MANUFACTURING DEVELOPMENT (EMD) AN"
+      },
+      {
+       "piid": "F4261098C0001",
+       "amount": 10008567439.01,
+       "sub_agency": "Defense Contract Management Agency",
+       "start": "1998-07-01",
+       "description": "200506!000026!5700!FA8214!OO-ALC/PKME/LMKE                !F4261098C0001  !A!N! !Y!       "
+      },
+      {
+       "piid": "N0001918C1037",
+       "amount": 8494915896.67,
+       "sub_agency": "Defense Contract Management Agency",
+       "start": "2018-02-15",
+       "description": "E-2D ADVANCED HAWKEYE AIRCRAFT (FRP-7)"
+      }
+     ],
+     "sum_top_100_usd": 99511967918.88,
+     "window": "2023-10-01 to 2026-09-30"
+    }
+   },
+   "uei": "NKVZLJL93QT6"
+  },
+  {
+   "id": "A112",
+   "crm_name": "BAE Systems Inc",
+   "kind": "company",
+   "relationship": "Partner",
+   "status": "exception",
+   "decided_by": "rule",
+   "usaspending": {
+    "status": "needs_human",
+    "reason": "no recipient with this name",
+    "candidates": []
+   }
+  },
+  {
+   "id": "A113",
+   "crm_name": "General Dynamics Land Systems",
+   "kind": "company",
+   "relationship": "Partner",
+   "status": "ready",
+   "decided_by": "rule",
+   "usaspending": {
+    "status": "resolved",
+    "uei": "HAWKSQF848W7",
+    "recipient_name": "GENERAL DYNAMICS LAND SYSTEMS INC.",
+    "same_name_parents": 2,
+    "dod_contracts": {
+     "awards_found": 100,
+     "top_awards": [
+      {
+       "piid": "W56HZV19C0036",
+       "amount": 1350971927.42,
+       "sub_agency": "Department of the Army",
+       "start": "2018-12-17",
+       "description": "MOBILE PROTECTED FIREPOWER ENGINEERING MANUFACTURING AND DEVELOPMENT / MIDDLE TIER ACQUISI"
+      },
+      {
+       "piid": "W56HZV22C0012",
+       "amount": 1213290825.89,
+       "sub_agency": "Department of the Army",
+       "start": "2022-02-28",
+       "description": "BASE CONTRACT AWARD"
+      },
+      {
+       "piid": "W56HZV22F0353",
+       "amount": 1167292893.71,
+       "sub_agency": "Department of the Army",
+       "start": "2022-07-28",
+       "description": "M1 ABRAMS FAMILY OF VEHICLES."
+      }
+     ],
+     "sum_top_100_usd": 24124363784.12,
+     "window": "2023-10-01 to 2026-09-30"
+    }
+   },
+   "uei": "HAWKSQF848W7"
+  },
+  {
+   "id": "A114",
+   "crm_name": "Booz Allen Hamilton",
+   "kind": "company",
+   "relationship": "Partner",
+   "status": "ready",
+   "decided_by": "rule",
+   "usaspending": {
+    "status": "resolved",
+    "uei": "MBPHTU7Y9S65",
+    "recipient_name": "BOOZ ALLEN HAMILTON HOLDING CORPORATION",
+    "same_name_parents": 2,
+    "dod_contracts": {
+     "awards_found": 100,
+     "top_awards": [
+      {
+       "piid": "EH03",
+       "amount": 319292477.13,
+       "sub_agency": "Defense Contract Management Agency",
+       "start": "2012-06-06",
+       "description": "SUPPORT SERVICES FOR PEO SUBS"
+      },
+      {
+       "piid": "FA875021F1007",
+       "amount": 311098725.08,
+       "sub_agency": "Defense Contract Management Agency",
+       "start": "2021-03-18",
+       "description": "INTELLIGENCE, SURVEILLANCE, AND RECONNAISSANCE FIORE"
+      },
+      {
+       "piid": "N0016423F3004",
+       "amount": 280445702.49,
+       "sub_agency": "Department of the Navy",
+       "start": "2023-05-09",
+       "description": "PROFESSIONAL SUPPORT SERVICES IN SUPPORT OF THE PROGRAM EXECUTIVE OFFICE FOR UNMANNED AND "
+      }
+     ],
+     "sum_top_100_usd": 11048848122.72,
+     "window": "2023-10-01 to 2026-09-30"
+    }
+   },
+   "uei": "MBPHTU7Y9S65"
+  },
+  {
+   "id": "A115",
+   "crm_name": "Kratos Defense",
+   "kind": "company",
+   "relationship": "Partner",
+   "status": "exception",
+   "decided_by": "rule",
+   "usaspending": {
+    "status": "needs_human",
+    "reason": "no recipient with this name",
+    "candidates": [
+     "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
+     "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
+     "KRATOS DEFENSE & SECURITY SOLUTIONS, INC."
+    ]
+   }
+  },
+  {
+   "id": "A116",
+   "crm_name": "AeroVironment",
+   "kind": "company",
+   "relationship": "Competitor",
+   "status": "ready",
+   "decided_by": "rule",
+   "usaspending": {
+    "status": "resolved",
+    "uei": "MWKWXVSSC518",
+    "recipient_name": "AEROVIRONMENT, INC",
+    "same_name_parents": 2,
+    "dod_contracts": {
+     "awards_found": 100,
+     "top_awards": [
+      {
+       "piid": "W31P4Q20C0024",
+       "amount": 406452759.15,
+       "sub_agency": "Department of the Army",
+       "start": "2020-04-30",
+       "description": "SWITCHBLADE HARDWARE PRODUCTION-FMS UK- BASE YEAR"
+      },
+      {
+       "piid": "W58RGZ23C0007",
+       "amount": 323054027.34,
+       "sub_agency": "Department of the Army",
+       "start": "2022-11-09",
+       "description": "UKRAINE RQ-20B ALL ENVIRONMENT (AE) 3 AND LONG ENDURANCE (LE) PUMA UNMANNED AIRCRAFT SYSTE"
+      },
+      {
+       "piid": "W91CRB26FA055",
+       "amount": 256750468.49,
+       "sub_agency": "Department of the Army",
+       "start": "2026-01-02",
+       "description": "LOW ALTITUDE STALKING AND STRIKE ORDNANCE SCD IS A"
+      }
+     ],
+     "sum_top_100_usd": 2562053712.84,
+     "window": "2023-10-01 to 2026-09-30"
+    }
+   },
+   "uei": "MWKWXVSSC518"
+  }
+ ],
+ "opportunities": [
+  {
+   "id": "O001",
+   "title": "HPM pod prototype follow-on",
+   "org_id": "A001",
+   "status": "ready",
+   "stage": "Submitted",
+   "value_usd": 14500000.0,
+   "vehicle": "Sole source",
+   "budget_lines": [],
+   "close_date": "2027-03-20"
+  },
+  {
+   "id": "O002",
+   "title": "C-sUAS advanced tech demo",
+   "org_id": "A001",
+   "status": "review",
+   "stage": "Proposal",
+   "value_usd": 6200000.0,
+   "vehicle": "SBIR Phase I",
+   "budget_lines": [
+    {
+     "pe": "0603119A",
+     "title": "Ground Advanced Technology",
+     "quote": "Army counter small UAS advanced technology line (6.3). Demo ",
+     "fy2025_actuals": 89885,
+     "fy2026_total": 188507,
+     "fy2027_total": 25043,
+     "page": 12
+    }
+   ],
+   "close_date": "2027-03-17"
+  },
+  {
+   "id": "O003",
+   "title": "LAAD vehicle-mounted HPM",
+   "org_id": "A005",
+   "status": "review",
+   "stage": "Qualify",
+   "value_usd": 9800000.0,
+   "vehicle": "OTA",
+   "budget_lines": [
+    {
+     "pe": "0603635M",
+     "title": "Marine Corps Ground Combat/Support System",
+     "quote": "PM GBAD. Marine Corps ground combat and support system RDT&E",
+     "fy2025_actuals": 89449,
+     "fy2026_total": 227701,
+     "fy2027_total": 521995,
+     "page": 29
+    }
+   ],
+   "close_date": "2027-01-10"
+  },
+  {
+   "id": "O004",
+   "title": "ONR DE&EW S&T",
+   "org_id": "A003",
+   "status": "review",
+   "stage": "Shape",
+   "value_usd": 3100000.0,
+   "vehicle": "OTA",
+   "budget_lines": [
+    {
+     "pe": "0603925N",
+     "title": "Directed Energy and Electric Weapon Systems",
+     "quote": "Directed energy and electric weapon systems, Navy 6.4 line, ",
+     "fy2025_actuals": 19319,
+     "fy2026_total": 14480,
+     "fy2027_total": 94825,
+     "page": 29
+    }
+   ],
+   "close_date": "2027-06-21"
+  },
+  {
+   "id": "O005",
+   "title": "Sustainment and spares FY27",
+   "org_id": "A013",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 1200000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2027-09-03"
+  },
+  {
+   "id": "O006",
+   "title": "Competitive intel: THAAD radar",
+   "org_id": "A009",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": null,
+   "vehicle": "SBIR Phase I",
+   "budget_lines": [],
+   "close_date": "2027-06-16"
+  },
+  {
+   "id": "O007",
+   "title": "Launched effects counter-swarm",
+   "org_id": "A013",
+   "status": "review",
+   "stage": "Qualify",
+   "value_usd": 4400000.0,
+   "vehicle": "OTA",
+   "budget_lines": [
+    {
+     "pe": "0603345A",
+     "title": "Unmanned Aerial Systems Launched Effects Advanced Technology Development",
+     "quote": "Army unmanned aerial systems launched effects advanced techn",
+     "fy2025_actuals": null,
+     "fy2026_total": 13898,
+     "fy2027_total": 33129,
+     "page": 12
+    }
+   ],
+   "close_date": "2027-08-22"
+  },
+  {
+   "id": "O008",
+   "title": "Non-lethal effects test support",
+   "org_id": "A005",
+   "status": "review",
+   "stage": "Shape",
+   "value_usd": 750000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [
+    {
+     "pe": "0603851M",
+     "title": "Joint Non-Lethal Weapons Testing",
+     "quote": "Joint non-lethal weapons testing, Marine Corps line. HPM cou",
+     "fy2025_actuals": 29360,
+     "fy2026_total": 9832,
+     "fy2027_total": 14152,
+     "page": 29
+    }
+   ],
+   "close_date": "2027-07-18"
+  },
+  {
+   "id": "O009",
+   "title": "Range time 9",
+   "org_id": "A007",
+   "status": "ready",
+   "stage": "Lost",
+   "value_usd": 750000.0,
+   "vehicle": "SBIR Phase I",
+   "budget_lines": [],
+   "close_date": "2026-06-07"
+  },
+  {
+   "id": "O010",
+   "title": "Base defense pilot 10",
+   "org_id": "A014",
+   "status": "ready",
+   "stage": "Proposal",
+   "value_usd": 2500000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2025-02-28"
+  },
+  {
+   "id": "O011",
+   "title": "Vehicle integration study 11",
+   "org_id": "A009",
+   "status": "ready",
+   "stage": "Lost",
+   "value_usd": 750000.0,
+   "vehicle": "CSO",
+   "budget_lines": [],
+   "close_date": "2027-05-25"
+  },
+  {
+   "id": "O012",
+   "title": "Swarm defeat demo 12",
+   "org_id": "A004",
+   "status": "ready",
+   "stage": "Awarded",
+   "value_usd": 200000.0,
+   "vehicle": "GSA schedule",
+   "budget_lines": [],
+   "close_date": "2026-08-10"
+  },
+  {
+   "id": "O013",
+   "title": "Follow-on production estimate 13",
+   "org_id": "A015",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 1800000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2026-03-18"
+  },
+  {
+   "id": "O014",
+   "title": "Sbir topic response 14",
+   "org_id": "A015",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 4000000.0,
+   "vehicle": "SBIR Phase I",
+   "budget_lines": [],
+   "close_date": "2027-06-03"
+  },
+  {
+   "id": "O015",
+   "title": "Site survey 15",
+   "org_id": "A013",
+   "status": "ready",
+   "stage": "Awarded",
+   "value_usd": 1100000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2027-06-03"
+  },
+  {
+   "id": "O016",
+   "title": "Sbir topic response 16",
+   "org_id": "A002",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 250000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2026-05-05"
+  },
+  {
+   "id": "O017",
+   "title": "Sbir topic response 17",
+   "org_id": "A006",
+   "status": "exception",
+   "stage": "Submitted",
+   "value_usd": null,
+   "vehicle": "IDIQ task order",
+   "budget_lines": [],
+   "close_date": "2025-02-08"
+  },
+  {
+   "id": "O018",
+   "title": "Ew integration 18",
+   "org_id": "A012",
+   "status": "ready",
+   "stage": "Proposal",
+   "value_usd": 100000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2027-09-07"
+  },
+  {
+   "id": "O019",
+   "title": "Sbir topic response 19",
+   "org_id": "A014",
+   "status": "ready",
+   "stage": "Awarded",
+   "value_usd": 2500000.0,
+   "vehicle": "CSO",
+   "budget_lines": [],
+   "close_date": "2026-01-10"
+  },
+  {
+   "id": "O020",
+   "title": "Ew integration 20",
+   "org_id": "A018",
+   "status": "ready",
+   "stage": "Submitted",
+   "value_usd": 4000000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2026-12-23"
+  },
+  {
+   "id": "O021",
+   "title": "Site survey 21",
+   "org_id": "A011",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 200000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2027-01-25"
+  },
+  {
+   "id": "O022",
+   "title": "Swarm defeat demo 22",
+   "org_id": "A017",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 150000.0,
+   "vehicle": "CSO",
+   "budget_lines": [],
+   "close_date": "2027-09-27"
+  },
+  {
+   "id": "O023",
+   "title": "Ew integration 23",
+   "org_id": "A999",
+   "status": "exception",
+   "stage": "Qualify",
+   "value_usd": 150000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2026-05-09"
+  },
+  {
+   "id": "O024",
+   "title": "Training and fielding 24",
+   "org_id": "A008",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 4000000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2026-08-11"
+  },
+  {
+   "id": "O025",
+   "title": "Sbir topic response 25",
+   "org_id": "A010",
+   "status": "ready",
+   "stage": "Lost",
+   "value_usd": 1100000.0,
+   "vehicle": "GSA schedule",
+   "budget_lines": [],
+   "close_date": "2025-07-21"
+  },
+  {
+   "id": "O026",
+   "title": "Site survey 26",
+   "org_id": "A020",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 250000.0,
+   "vehicle": "GSA schedule",
+   "budget_lines": [],
+   "close_date": "2025-06-07"
+  },
+  {
+   "id": "O027",
+   "title": "Training and fielding 27",
+   "org_id": "A012",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 4000000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2026-12-10"
+  },
+  {
+   "id": "O028",
+   "title": "Base defense pilot 28",
+   "org_id": "A001",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 1100000.0,
+   "vehicle": "BAA",
+   "budget_lines": [],
+   "close_date": "2026-04-09"
+  },
+  {
+   "id": "O029",
+   "title": "C2 interface 29",
+   "org_id": "A002",
+   "status": "exception",
+   "stage": "Lost",
+   "value_usd": 2500000.0,
+   "vehicle": "BAA",
+   "budget_lines": [],
+   "close_date": null
+  },
+  {
+   "id": "O030",
+   "title": "C2 interface 30",
+   "org_id": "A009",
+   "status": "ready",
+   "stage": "Proposal",
+   "value_usd": 250000.0,
+   "vehicle": "Sole source",
+   "budget_lines": [],
+   "close_date": "2027-02-17"
+  },
+  {
+   "id": "O031",
+   "title": "Base defense pilot 31",
+   "org_id": "A005",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 1100000.0,
+   "vehicle": "GSA schedule",
+   "budget_lines": [],
+   "close_date": "2026-10-09"
+  },
+  {
+   "id": "O032",
+   "title": "Base defense pilot 32",
+   "org_id": "A004",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 1800000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2025-12-28"
+  },
+  {
+   "id": "O033",
+   "title": "Site survey 33",
+   "org_id": "A010",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 200000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2026-09-24"
+  },
+  {
+   "id": "O034",
+   "title": "Follow-on production estimate 34",
+   "org_id": "A015",
+   "status": "exception",
+   "stage": "Identify",
+   "value_usd": null,
+   "vehicle": "Sole source",
+   "budget_lines": [],
+   "close_date": "2027-07-02"
+  },
+  {
+   "id": "O035",
+   "title": "Vehicle integration study 35",
+   "org_id": "A006",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 1100000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2026-10-03"
+  },
+  {
+   "id": "O036",
+   "title": "Site survey 36",
+   "org_id": "A011",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 4000000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2025-12-14"
+  },
+  {
+   "id": "O037",
+   "title": "Counter-drone sensor fusion 37",
+   "org_id": "A015",
+   "status": "ready",
+   "stage": "Lost",
+   "value_usd": 4000000.0,
+   "vehicle": "SBIR Phase I",
+   "budget_lines": [],
+   "close_date": "2026-11-17"
+  },
+  {
+   "id": "O038",
+   "title": "Follow-on production estimate 38",
+   "org_id": "A009",
+   "status": "ready",
+   "stage": "Proposal",
+   "value_usd": 1100000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2027-10-02"
+  },
+  {
+   "id": "O039",
+   "title": "Training and fielding 39",
+   "org_id": "A014",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 100000.0,
+   "vehicle": "IDIQ task order",
+   "budget_lines": [],
+   "close_date": "2025-09-23"
+  },
+  {
+   "id": "O040",
+   "title": "Hpm effects testing 40",
+   "org_id": "A009",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 1800000.0,
+   "vehicle": "BAA",
+   "budget_lines": [],
+   "close_date": "2026-07-22"
+  },
+  {
+   "id": "O041",
+   "title": "Sbir topic response 41",
+   "org_id": "A007",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 1100000.0,
+   "vehicle": "GSA schedule",
+   "budget_lines": [],
+   "close_date": "2027-08-10"
+  },
+  {
+   "id": "O042",
+   "title": "Site survey 42",
+   "org_id": "A019",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 150000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2026-02-23"
+  },
+  {
+   "id": "O043",
+   "title": "C2 interface 43",
+   "org_id": "A001",
+   "status": "ready",
+   "stage": "Awarded",
+   "value_usd": 750000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2025-05-10"
+  },
+  {
+   "id": "O044",
+   "title": "Swarm defeat demo 44",
+   "org_id": "A006",
+   "status": "ready",
+   "stage": "Awarded",
+   "value_usd": 100000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2025-02-11"
+  },
+  {
+   "id": "O045",
+   "title": "Follow-on production estimate 45",
+   "org_id": "A020",
+   "status": "ready",
+   "stage": "Submitted",
+   "value_usd": 4000000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2027-10-23"
+  },
+  {
+   "id": "O046",
+   "title": "Training and fielding 46",
+   "org_id": "A999",
+   "status": "exception",
+   "stage": "Qualify",
+   "value_usd": 1800000.0,
+   "vehicle": "IDIQ task order",
+   "budget_lines": [],
+   "close_date": "2025-07-06"
+  },
+  {
+   "id": "O047",
+   "title": "Range time 47",
+   "org_id": "A017",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 250000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2026-04-20"
+  },
+  {
+   "id": "O048",
+   "title": "C2 interface 48",
+   "org_id": "A005",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 1800000.0,
+   "vehicle": "BAA",
+   "budget_lines": [],
+   "close_date": "2026-10-13"
+  },
+  {
+   "id": "O049",
+   "title": "Swarm defeat demo 49",
+   "org_id": "A014",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 4000000.0,
+   "vehicle": "SBIR Phase I",
+   "budget_lines": [],
+   "close_date": "2026-12-18"
+  },
+  {
+   "id": "O050",
+   "title": "Range time 50",
+   "org_id": "A009",
+   "status": "ready",
+   "stage": "Lost",
+   "value_usd": 2500000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2027-08-03"
+  },
+  {
+   "id": "O051",
+   "title": "Follow-on production estimate 51",
+   "org_id": "A010",
+   "status": "exception",
+   "stage": "Shape",
+   "value_usd": null,
+   "vehicle": "Sole source",
+   "budget_lines": [],
+   "close_date": "2026-08-09"
+  },
+  {
+   "id": "O052",
+   "title": "Follow-on production estimate 52",
+   "org_id": "A020",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 1100000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2027-10-19"
+  },
+  {
+   "id": "O053",
+   "title": "Training and fielding 53",
+   "org_id": "A015",
+   "status": "ready",
+   "stage": "Submitted",
+   "value_usd": 2500000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2026-09-09"
+  },
+  {
+   "id": "O054",
+   "title": "Training and fielding 54",
+   "org_id": "A011",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 250000.0,
+   "vehicle": "CSO",
+   "budget_lines": [],
+   "close_date": "2026-07-13"
+  },
+  {
+   "id": "O055",
+   "title": "Vehicle integration study 55",
+   "org_id": "A002",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 1100000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2026-09-26"
+  },
+  {
+   "id": "O056",
+   "title": "Site survey 56",
+   "org_id": "A013",
+   "status": "ready",
+   "stage": "Submitted",
+   "value_usd": 1100000.0,
+   "vehicle": "SBIR Phase I",
+   "budget_lines": [],
+   "close_date": "2026-04-01"
+  },
+  {
+   "id": "O057",
+   "title": "Vehicle integration study 57",
+   "org_id": "A005",
+   "status": "ready",
+   "stage": "Awarded",
+   "value_usd": 4000000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2027-01-22"
+  },
+  {
+   "id": "O058",
+   "title": "Counter-drone sensor fusion 58",
+   "org_id": "A001",
+   "status": "exception",
+   "stage": "Lost",
+   "value_usd": 1800000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": null
+  },
+  {
+   "id": "O059",
+   "title": "Ew integration 59",
+   "org_id": "A002",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 2500000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2027-09-08"
+  },
+  {
+   "id": "O060",
+   "title": "C2 interface 60",
+   "org_id": "A020",
+   "status": "ready",
+   "stage": "Proposal",
+   "value_usd": 750000.0,
+   "vehicle": "GSA schedule",
+   "budget_lines": [],
+   "close_date": "2026-03-11"
+  },
+  {
+   "id": "O061",
+   "title": "Counter-drone sensor fusion 61",
+   "org_id": "A011",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 1800000.0,
+   "vehicle": "GSA schedule",
+   "budget_lines": [],
+   "close_date": "2026-01-14"
+  },
+  {
+   "id": "O062",
+   "title": "Hpm effects testing 62",
+   "org_id": "A009",
+   "status": "ready",
+   "stage": "Submitted",
+   "value_usd": 250000.0,
+   "vehicle": "IDIQ task order",
+   "budget_lines": [],
+   "close_date": "2025-03-10"
+  },
+  {
+   "id": "O063",
+   "title": "Vehicle integration study 63",
+   "org_id": "A002",
+   "status": "ready",
+   "stage": "Awarded",
+   "value_usd": 1800000.0,
+   "vehicle": "Sole source",
+   "budget_lines": [],
+   "close_date": "2025-10-27"
+  },
+  {
+   "id": "O064",
+   "title": "Counter-drone sensor fusion 64",
+   "org_id": "A003",
+   "status": "ready",
+   "stage": "Proposal",
+   "value_usd": 2500000.0,
+   "vehicle": "SBIR Phase I",
+   "budget_lines": [],
+   "close_date": "2025-09-06"
+  },
+  {
+   "id": "O065",
+   "title": "Base defense pilot 65",
+   "org_id": "A010",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 150000.0,
+   "vehicle": "GSA schedule",
+   "budget_lines": [],
+   "close_date": "2026-10-20"
+  },
+  {
+   "id": "O066",
+   "title": "Counter-drone sensor fusion 66",
+   "org_id": "A019",
+   "status": "ready",
+   "stage": "Awarded",
+   "value_usd": 1100000.0,
+   "vehicle": "IDIQ task order",
+   "budget_lines": [],
+   "close_date": "2025-01-23"
+  },
+  {
+   "id": "O067",
+   "title": "Training and fielding 67",
+   "org_id": "A009",
+   "status": "ready",
+   "stage": "Proposal",
+   "value_usd": 250000.0,
+   "vehicle": "IDIQ task order",
+   "budget_lines": [],
+   "close_date": "2025-07-24"
+  },
+  {
+   "id": "O068",
+   "title": "Follow-on production estimate 68",
+   "org_id": "A018",
+   "status": "exception",
+   "stage": "Submitted",
+   "value_usd": null,
+   "vehicle": "IDIQ task order",
+   "budget_lines": [],
+   "close_date": "2027-02-07"
+  },
+  {
+   "id": "O069",
+   "title": "Base defense pilot 69",
+   "org_id": "A999",
+   "status": "exception",
+   "stage": "Lost",
+   "value_usd": 1800000.0,
+   "vehicle": "IDIQ task order",
+   "budget_lines": [],
+   "close_date": "2026-06-14"
+  },
+  {
+   "id": "O070",
+   "title": "Hpm effects testing 70",
+   "org_id": "A012",
+   "status": "ready",
+   "stage": "Submitted",
+   "value_usd": 1100000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2026-10-19"
+  },
+  {
+   "id": "O071",
+   "title": "Swarm defeat demo 71",
+   "org_id": "A001",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 150000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2026-06-06"
+  },
+  {
+   "id": "O072",
+   "title": "Vehicle integration study 72",
+   "org_id": "A009",
+   "status": "ready",
+   "stage": "Proposal",
+   "value_usd": 2500000.0,
+   "vehicle": "BAA",
+   "budget_lines": [],
+   "close_date": "2027-10-22"
+  },
+  {
+   "id": "O073",
+   "title": "Vehicle integration study 73",
+   "org_id": "A003",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 1100000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2025-05-24"
+  },
+  {
+   "id": "O074",
+   "title": "Site survey 74",
+   "org_id": "A001",
+   "status": "ready",
+   "stage": "Submitted",
+   "value_usd": 4000000.0,
+   "vehicle": "IDIQ task order",
+   "budget_lines": [],
+   "close_date": "2026-09-19"
+  },
+  {
+   "id": "O075",
+   "title": "Sbir topic response 75",
+   "org_id": "A008",
+   "status": "ready",
+   "stage": "Proposal",
+   "value_usd": 1800000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2026-06-15"
+  },
+  {
+   "id": "O076",
+   "title": "Range time 76",
+   "org_id": "A017",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 250000.0,
+   "vehicle": "CSO",
+   "budget_lines": [],
+   "close_date": "2027-06-03"
+  },
+  {
+   "id": "O077",
+   "title": "Sbir topic response 77",
+   "org_id": "A007",
+   "status": "ready",
+   "stage": "Lost",
+   "value_usd": 150000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2026-06-07"
+  },
+  {
+   "id": "O078",
+   "title": "Hpm effects testing 78",
+   "org_id": "A014",
+   "status": "ready",
+   "stage": "Lost",
+   "value_usd": 100000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2027-02-28"
+  },
+  {
+   "id": "O079",
+   "title": "Ew integration 79",
+   "org_id": "A008",
+   "status": "ready",
+   "stage": "Submitted",
+   "value_usd": 2500000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2025-02-02"
+  },
+  {
+   "id": "O080",
+   "title": "Vehicle integration study 80",
+   "org_id": "A014",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 750000.0,
+   "vehicle": "SBIR Phase I",
+   "budget_lines": [],
+   "close_date": "2025-06-09"
+  },
+  {
+   "id": "O081",
+   "title": "Vehicle integration study 81",
+   "org_id": "A005",
+   "status": "ready",
+   "stage": "Proposal",
+   "value_usd": 1100000.0,
+   "vehicle": "IDIQ task order",
+   "budget_lines": [],
+   "close_date": "2027-07-17"
+  },
+  {
+   "id": "O082",
+   "title": "Ew integration 82",
+   "org_id": "A020",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 750000.0,
+   "vehicle": "GSA schedule",
+   "budget_lines": [],
+   "close_date": "2027-03-22"
+  },
+  {
+   "id": "O083",
+   "title": "Counter-drone sensor fusion 83",
+   "org_id": "A002",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 2500000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2026-10-08"
+  },
+  {
+   "id": "O084",
+   "title": "C2 interface 84",
+   "org_id": "A012",
+   "status": "ready",
+   "stage": "Submitted",
+   "value_usd": 1100000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2026-12-07"
+  },
+  {
+   "id": "O085",
+   "title": "Range time 85",
+   "org_id": "A013",
+   "status": "exception",
+   "stage": "Shape",
+   "value_usd": null,
+   "vehicle": "GSA schedule",
+   "budget_lines": [],
+   "close_date": "2025-01-16"
+  },
+  {
+   "id": "O086",
+   "title": "Vehicle integration study 86",
+   "org_id": "A015",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 150000.0,
+   "vehicle": "SBIR Phase I",
+   "budget_lines": [],
+   "close_date": "2027-10-01"
+  },
+  {
+   "id": "O087",
+   "title": "Follow-on production estimate 87",
+   "org_id": "A010",
+   "status": "exception",
+   "stage": "Lost",
+   "value_usd": 150000.0,
+   "vehicle": "SBIR Phase I",
+   "budget_lines": [],
+   "close_date": null
+  },
+  {
+   "id": "O088",
+   "title": "Swarm defeat demo 88",
+   "org_id": "A006",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 100000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2026-04-18"
+  },
+  {
+   "id": "O089",
+   "title": "Training and fielding 89",
+   "org_id": "A012",
+   "status": "ready",
+   "stage": "Submitted",
+   "value_usd": 800000.0,
+   "vehicle": "IDIQ task order",
+   "budget_lines": [],
+   "close_date": "2026-10-15"
+  },
+  {
+   "id": "O090",
+   "title": "Swarm defeat demo 90",
+   "org_id": "A006",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 150000.0,
+   "vehicle": "Sole source",
+   "budget_lines": [],
+   "close_date": "2027-12-12"
+  },
+  {
+   "id": "O091",
+   "title": "Sbir topic response 91",
+   "org_id": "A005",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 1800000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2026-05-17"
+  },
+  {
+   "id": "O092",
+   "title": "Ew integration 92",
+   "org_id": "A999",
+   "status": "exception",
+   "stage": "Qualify",
+   "value_usd": 1800000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2026-06-24"
+  },
+  {
+   "id": "O093",
+   "title": "Ew integration 93",
+   "org_id": "A012",
+   "status": "ready",
+   "stage": "Awarded",
+   "value_usd": 800000.0,
+   "vehicle": "IDIQ task order",
+   "budget_lines": [],
+   "close_date": "2025-12-04"
+  },
+  {
+   "id": "O094",
+   "title": "Counter-drone sensor fusion 94",
+   "org_id": "A010",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 250000.0,
+   "vehicle": "BAA",
+   "budget_lines": [],
+   "close_date": "2026-11-15"
+  },
+  {
+   "id": "O095",
+   "title": "Site survey 95",
+   "org_id": "A017",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 750000.0,
+   "vehicle": "BAA",
+   "budget_lines": [],
+   "close_date": "2026-03-20"
+  },
+  {
+   "id": "O096",
+   "title": "Hpm effects testing 96",
+   "org_id": "A012",
+   "status": "ready",
+   "stage": "Awarded",
+   "value_usd": 1100000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2026-07-19"
+  },
+  {
+   "id": "O097",
+   "title": "Ew integration 97",
+   "org_id": "A018",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 200000.0,
+   "vehicle": "CSO",
+   "budget_lines": [],
+   "close_date": "2026-07-06"
+  },
+  {
+   "id": "O098",
+   "title": "Vehicle integration study 98",
+   "org_id": "A019",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 1800000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2026-06-16"
+  },
+  {
+   "id": "O099",
+   "title": "Swarm defeat demo 99",
+   "org_id": "A010",
+   "status": "ready",
+   "stage": "Proposal",
+   "value_usd": 1800000.0,
+   "vehicle": "BAA",
+   "budget_lines": [],
+   "close_date": "2026-12-07"
+  },
+  {
+   "id": "O100",
+   "title": "C2 interface 100",
+   "org_id": "A007",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 1800000.0,
+   "vehicle": "Sole source",
+   "budget_lines": [],
+   "close_date": "2026-06-10"
+  },
+  {
+   "id": "O101",
+   "title": "C2 interface 101",
+   "org_id": "A007",
+   "status": "ready",
+   "stage": "Awarded",
+   "value_usd": 1800000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2025-05-20"
+  },
+  {
+   "id": "O102",
+   "title": "Follow-on production estimate 102",
+   "org_id": "A018",
+   "status": "exception",
+   "stage": "Shape",
+   "value_usd": null,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2025-02-08"
+  },
+  {
+   "id": "O103",
+   "title": "Vehicle integration study 103",
+   "org_id": "A016",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 4000000.0,
+   "vehicle": "GSA schedule",
+   "budget_lines": [],
+   "close_date": "2025-11-19"
+  },
+  {
+   "id": "O104",
+   "title": "Swarm defeat demo 104",
+   "org_id": "A013",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 2500000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2026-08-15"
+  },
+  {
+   "id": "O105",
+   "title": "Follow-on production estimate 105",
+   "org_id": "A020",
+   "status": "ready",
+   "stage": "Proposal",
+   "value_usd": 100000.0,
+   "vehicle": "BAA",
+   "budget_lines": [],
+   "close_date": "2026-07-19"
+  },
+  {
+   "id": "O106",
+   "title": "Sbir topic response 106",
+   "org_id": "A009",
+   "status": "ready",
+   "stage": "Lost",
+   "value_usd": 1800000.0,
+   "vehicle": "Sole source",
+   "budget_lines": [],
+   "close_date": "2026-06-01"
+  },
+  {
+   "id": "O107",
+   "title": "Vehicle integration study 107",
+   "org_id": "A006",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 150000.0,
+   "vehicle": "Sole source",
+   "budget_lines": [],
+   "close_date": "2026-02-15"
+  },
+  {
+   "id": "O108",
+   "title": "Swarm defeat demo 108",
+   "org_id": "A020",
+   "status": "ready",
+   "stage": "Proposal",
+   "value_usd": 2500000.0,
+   "vehicle": "SBIR Phase I",
+   "budget_lines": [],
+   "close_date": "2025-03-18"
+  },
+  {
+   "id": "O109",
+   "title": "Range time 109",
+   "org_id": "A004",
+   "status": "ready",
+   "stage": "Submitted",
+   "value_usd": 150000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2025-05-25"
+  },
+  {
+   "id": "O110",
+   "title": "Hpm effects testing 110",
+   "org_id": "A001",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 1800000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2026-08-12"
+  },
+  {
+   "id": "O111",
+   "title": "Hpm effects testing 111",
+   "org_id": "A003",
+   "status": "ready",
+   "stage": "Lost",
+   "value_usd": 100000.0,
+   "vehicle": "BAA",
+   "budget_lines": [],
+   "close_date": "2026-08-27"
+  },
+  {
+   "id": "O112",
+   "title": "Sbir topic response 112",
+   "org_id": "A014",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 1800000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2026-10-13"
+  },
+  {
+   "id": "O113",
+   "title": "Counter-drone sensor fusion 113",
+   "org_id": "A007",
+   "status": "ready",
+   "stage": "Proposal",
+   "value_usd": 800000.0,
+   "vehicle": "CSO",
+   "budget_lines": [],
+   "close_date": "2027-08-21"
+  },
+  {
+   "id": "O114",
+   "title": "Hpm effects testing 114",
+   "org_id": "A011",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 150000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2025-02-28"
+  },
+  {
+   "id": "O115",
+   "title": "Ew integration 115",
+   "org_id": "A999",
+   "status": "exception",
+   "stage": "Lost",
+   "value_usd": 250000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2025-11-28"
+  },
+  {
+   "id": "O116",
+   "title": "Follow-on production estimate 116",
+   "org_id": "A011",
+   "status": "exception",
+   "stage": "Submitted",
+   "value_usd": 4000000.0,
+   "vehicle": "CSO",
+   "budget_lines": [],
+   "close_date": null
+  },
+  {
+   "id": "O117",
+   "title": "Training and fielding 117",
+   "org_id": "A014",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 100000.0,
+   "vehicle": "Sole source",
+   "budget_lines": [],
+   "close_date": "2026-11-13"
+  },
+  {
+   "id": "O118",
+   "title": "Hpm effects testing 118",
+   "org_id": "A004",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 250000.0,
+   "vehicle": "Sole source",
+   "budget_lines": [],
+   "close_date": "2027-01-22"
+  },
+  {
+   "id": "O119",
+   "title": "Range time 119",
+   "org_id": "A003",
+   "status": "exception",
+   "stage": "Lost",
+   "value_usd": null,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2026-12-05"
+  },
+  {
+   "id": "O120",
+   "title": "Site survey 120",
+   "org_id": "A017",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 250000.0,
+   "vehicle": "Sole source",
+   "budget_lines": [],
+   "close_date": "2026-03-08"
+  },
+  {
+   "id": "O121",
+   "title": "Swarm defeat demo 121",
+   "org_id": "A006",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 2500000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2026-05-10"
+  },
+  {
+   "id": "O122",
+   "title": "Swarm defeat demo 122",
+   "org_id": "A015",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 4000000.0,
+   "vehicle": "BAA",
+   "budget_lines": [],
+   "close_date": "2026-05-16"
+  },
+  {
+   "id": "O123",
+   "title": "Base defense pilot 123",
+   "org_id": "A019",
+   "status": "ready",
+   "stage": "Lost",
+   "value_usd": 1800000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2026-01-20"
+  },
+  {
+   "id": "O124",
+   "title": "Base defense pilot 124",
+   "org_id": "A020",
+   "status": "ready",
+   "stage": "Lost",
+   "value_usd": 1100000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2026-04-04"
+  },
+  {
+   "id": "O125",
+   "title": "Ew integration 125",
+   "org_id": "A007",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 1800000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2027-11-17"
+  },
+  {
+   "id": "O126",
+   "title": "Counter-drone sensor fusion 126",
+   "org_id": "A009",
+   "status": "ready",
+   "stage": "Lost",
+   "value_usd": 2500000.0,
+   "vehicle": "BAA",
+   "budget_lines": [],
+   "close_date": "2027-08-06"
+  },
+  {
+   "id": "O127",
+   "title": "Range time 127",
+   "org_id": "A007",
+   "status": "ready",
+   "stage": "Awarded",
+   "value_usd": 200000.0,
+   "vehicle": "BAA",
+   "budget_lines": [],
+   "close_date": "2027-04-11"
+  },
+  {
+   "id": "O128",
+   "title": "Swarm defeat demo 128",
+   "org_id": "A006",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 1100000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2027-10-16"
+  },
+  {
+   "id": "O129",
+   "title": "Training and fielding 129",
+   "org_id": "A013",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 4000000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2025-07-22"
+  },
+  {
+   "id": "O130",
+   "title": "Ew integration 130",
+   "org_id": "A003",
+   "status": "ready",
+   "stage": "Identify",
+   "value_usd": 2500000.0,
+   "vehicle": "Sole source",
+   "budget_lines": [],
+   "close_date": "2026-06-18"
+  },
+  {
+   "id": "O131",
+   "title": "Hpm effects testing 131",
+   "org_id": "A001",
+   "status": "ready",
+   "stage": "Qualify",
+   "value_usd": 4000000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2027-11-28"
+  },
+  {
+   "id": "O132",
+   "title": "C2 interface 132",
+   "org_id": "A013",
+   "status": "ready",
+   "stage": "Shape",
+   "value_usd": 2500000.0,
+   "vehicle": null,
+   "budget_lines": [],
+   "close_date": "2025-07-07"
+  },
+  {
+   "id": "O133",
+   "title": "Ew integration 133",
+   "org_id": "A014",
+   "status": "ready",
+   "stage": "Proposal",
+   "value_usd": 150000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2026-10-27"
+  },
+  {
+   "id": "O134",
+   "title": "C2 interface 134",
+   "org_id": "A013",
+   "status": "ready",
+   "stage": "Submitted",
+   "value_usd": 2500000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2026-06-04"
+  },
+  {
+   "id": "O135",
+   "title": "Base defense pilot 135",
+   "org_id": "A017",
+   "status": "ready",
+   "stage": "Lost",
+   "value_usd": 4000000.0,
+   "vehicle": "CSO",
+   "budget_lines": [],
+   "close_date": "2027-10-27"
+  },
+  {
+   "id": "O136",
+   "title": "Counter-drone sensor fusion 136",
+   "org_id": "A003",
+   "status": "exception",
+   "stage": "Shape",
+   "value_usd": null,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2027-07-23"
+  },
+  {
+   "id": "O137",
+   "title": "C2 interface 137",
+   "org_id": "A011",
+   "status": "ready",
+   "stage": "Awarded",
+   "value_usd": 150000.0,
+   "vehicle": "BAA",
+   "budget_lines": [],
+   "close_date": "2026-11-09"
+  },
+  {
+   "id": "O138",
+   "title": "Vehicle integration study 138",
+   "org_id": "A999",
+   "status": "exception",
+   "stage": "Qualify",
+   "value_usd": 150000.0,
+   "vehicle": "OTA",
+   "budget_lines": [],
+   "close_date": "2026-08-11"
+  },
+  {
+   "id": "O139",
+   "title": "Ew integration 139",
+   "org_id": "A014",
+   "status": "ready",
+   "stage": "Awarded",
+   "value_usd": 1800000.0,
+   "vehicle": "Sole source",
+   "budget_lines": [],
+   "close_date": "2027-12-23"
+  },
+  {
+   "id": "O140",
+   "title": "Base defense pilot 140",
+   "org_id": "A019",
+   "status": "ready",
+   "stage": "Submitted",
+   "value_usd": 2500000.0,
+   "vehicle": "SBIR Phase II",
+   "budget_lines": [],
+   "close_date": "2027-02-23"
+  }
+ ],
+ "contacts": [
+  {
+   "id": "C001",
+   "name": "Quinn Hughes",
+   "title": "Capture Manager",
+   "org_id": "A004",
+   "email": "quinn.hughes@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C002",
+   "name": "Quinn Brooks",
+   "title": "Capture Manager",
+   "org_id": "A107",
+   "email": "quinn.brooks@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C003",
+   "name": "Reese Nash",
+   "title": "BD Director",
+   "org_id": "A107",
+   "email": "reese.nash@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C004",
+   "name": "Jordan Alvarez",
+   "title": "Contracting Officer",
+   "org_id": "A101",
+   "email": "jordan.alvarez@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C005",
+   "name": "Sawyer Jensen",
+   "title": "Contracting Officer",
+   "org_id": "A005",
+   "email": "sawyer.jensen@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C006",
+   "name": "Emerson Dawson",
+   "title": "Branch Chief",
+   "org_id": "A111",
+   "email": "emerson.dawson@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C007",
+   "name": "Casey Chen",
+   "title": "BD Director",
+   "org_id": "A009",
+   "email": "casey.chen@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C008",
+   "name": "Morgan Hughes",
+   "title": "BD Director",
+   "org_id": "A011",
+   "email": "morgan.hughes@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C009",
+   "name": "Jordan Ito",
+   "title": "Lt Col, PM",
+   "org_id": "A116",
+   "email": "jordan.ito@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C010",
+   "name": "Emerson Brooks",
+   "title": "Lt Col, PM",
+   "org_id": "A101",
+   "email": "emerson.brooks@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C011",
+   "name": "Reese Hughes",
+   "title": "Capture Manager",
+   "org_id": "A010",
+   "email": "reese.hughes@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C012",
+   "name": "Logan Mercer",
+   "title": "Program Manager",
+   "org_id": "A007",
+   "email": "logan.mercer@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C013",
+   "name": "Hayden Nash",
+   "title": "Capture Manager",
+   "org_id": "A111",
+   "email": "hayden.nash@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C014",
+   "name": "Reese Dawson",
+   "title": "Lt Col, PM",
+   "org_id": "A104",
+   "email": "reese.dawson@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C015",
+   "name": "Reese Grant",
+   "title": "Test Director",
+   "org_id": "A114",
+   "email": "reese.grant@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C016",
+   "name": "Sawyer Jensen",
+   "title": "Branch Chief",
+   "org_id": "A107",
+   "email": "sawyer.jensen@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C017",
+   "name": "Jordan Patel",
+   "title": "Capture Manager",
+   "org_id": "A108",
+   "email": "jordan.patel@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C019",
+   "name": "Jordan Ellis",
+   "title": "Chief Engineer",
+   "org_id": "A003",
+   "email": "jordan.ellis at example.mil",
+   "status": "exception"
+  },
+  {
+   "id": "C020",
+   "name": "Jordan Mercer",
+   "title": "Contracting Officer",
+   "org_id": "A116",
+   "email": "jordan.mercer@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C021",
+   "name": "Taylor Ellis",
+   "title": "Branch Chief",
+   "org_id": "A104",
+   "email": "taylor.ellis@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C022",
+   "name": "Parker Ito",
+   "title": "Branch Chief",
+   "org_id": "A107",
+   "email": "parker.ito@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C023",
+   "name": "Hayden Alvarez",
+   "title": "Contract Specialist",
+   "org_id": "A109",
+   "email": "hayden.alvarez@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C024",
+   "name": "Jordan Kim",
+   "title": "Chief Engineer",
+   "org_id": "A109",
+   "email": "jordan.kim@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C025",
+   "name": "Reese Lopez",
+   "title": "BD Director",
+   "org_id": "A008",
+   "email": "reese.lopez@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C026",
+   "name": "Jordan Chen",
+   "title": "Chief Engineer",
+   "org_id": "A105",
+   "email": "jordan.chen@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C027",
+   "name": "Reese Foster",
+   "title": "Deputy PM",
+   "org_id": "A001",
+   "email": "reese.foster@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C028",
+   "name": "Morgan Ito",
+   "title": "Chief Engineer",
+   "org_id": "A104",
+   "email": "morgan.ito@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C029",
+   "name": "Jamie Mercer",
+   "title": "Program Manager",
+   "org_id": "A101",
+   "email": "jamie.mercer@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C030",
+   "name": "Morgan Foster",
+   "title": "BD Director",
+   "org_id": "A111",
+   "email": "morgan.foster@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C031",
+   "name": "Rowan Jensen",
+   "title": "Test Director",
+   "org_id": "A012",
+   "email": "rowan.jensen@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C032",
+   "name": "Reese Foster",
+   "title": "Lt Col, PM",
+   "org_id": "A113",
+   "email": "reese.foster@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C033",
+   "name": "Parker Foster",
+   "title": "Chief Engineer",
+   "org_id": "A004",
+   "email": "parker.foster@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C034",
+   "name": "Riley Ellis",
+   "title": "BD Director",
+   "org_id": "A112",
+   "email": "riley.ellis@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C035",
+   "name": "Rowan Brooks",
+   "title": "Capture Manager",
+   "org_id": "A111",
+   "email": "rowan.brooks@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C036",
+   "name": "Rowan Kim",
+   "title": "Capture Manager",
+   "org_id": "A011",
+   "email": "rowan.kim@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C037",
+   "name": "Morgan Lopez",
+   "title": "BD Director",
+   "org_id": "A020",
+   "email": "morgan.lopez@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C038",
+   "name": "Taylor Ito",
+   "title": "Branch Chief",
+   "org_id": "A004",
+   "email": "taylor.ito at example.mil",
+   "status": "exception"
+  },
+  {
+   "id": "C039",
+   "name": "Casey Mercer",
+   "title": "BD Director",
+   "org_id": "A112",
+   "email": "casey.mercer@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C040",
+   "name": "Reese Brooks",
+   "title": "Lt Col, PM",
+   "org_id": "A013",
+   "email": "reese.brooks@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C042",
+   "name": "Taylor Mercer",
+   "title": "Branch Chief",
+   "org_id": "A109",
+   "email": "taylor.mercer@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C043",
+   "name": "Drew Lopez",
+   "title": "Capture Manager",
+   "org_id": "A013",
+   "email": "drew.lopez@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C044",
+   "name": "Riley Ito",
+   "title": "Contracting Officer",
+   "org_id": "A001",
+   "email": "riley.ito@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C045",
+   "name": "Rowan Nash",
+   "title": "Test Director",
+   "org_id": "A001",
+   "email": "rowan.nash@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C046",
+   "name": "Avery Alvarez",
+   "title": "Program Manager",
+   "org_id": "A111",
+   "email": "avery.alvarez@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C047",
+   "name": "Sawyer Chen",
+   "title": "Branch Chief",
+   "org_id": "A110",
+   "email": "sawyer.chen@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C048",
+   "name": "Logan Lopez",
+   "title": "Test Director",
+   "org_id": "A013",
+   "email": "logan.lopez@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C049",
+   "name": "Casey Alvarez",
+   "title": "Deputy PM",
+   "org_id": "A014",
+   "email": "casey.alvarez@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C050",
+   "name": "Hayden Patel",
+   "title": "Program Manager",
+   "org_id": "A015",
+   "email": "hayden.patel@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C051",
+   "name": "Emerson Mercer",
+   "title": "Contract Specialist",
+   "org_id": "A108",
+   "email": "emerson.mercer@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C053",
+   "name": "Logan Ortiz",
+   "title": "Contract Specialist",
+   "org_id": "A004",
+   "email": "logan.ortiz@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C054",
+   "name": "Morgan Kim",
+   "title": "Deputy PM",
+   "org_id": "A018",
+   "email": "morgan.kim@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C055",
+   "name": "Riley Ortiz",
+   "title": "Contract Specialist",
+   "org_id": "A108",
+   "email": "riley.ortiz@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C056",
+   "name": "Rowan Ortiz",
+   "title": "Program Manager",
+   "org_id": "A111",
+   "email": "rowan.ortiz@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C057",
+   "name": "Casey Ortiz",
+   "title": "Deputy PM",
+   "org_id": "A007",
+   "email": "casey.ortiz at example.mil",
+   "status": "exception"
+  },
+  {
+   "id": "C058",
+   "name": "Rowan Ellis",
+   "title": "Contracting Officer",
+   "org_id": "A110",
+   "email": "rowan.ellis@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C060",
+   "name": "Sawyer Ortiz",
+   "title": "Capture Manager",
+   "org_id": "A111",
+   "email": "sawyer.ortiz@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C061",
+   "name": "Avery Grant",
+   "title": "Contracting Officer",
+   "org_id": "A007",
+   "email": "avery.grant@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C062",
+   "name": "Casey Kim",
+   "title": "Test Director",
+   "org_id": "A020",
+   "email": "casey.kim@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C063",
+   "name": "Quinn Hughes",
+   "title": "BD Director",
+   "org_id": "A112",
+   "email": "quinn.hughes@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C064",
+   "name": "Sawyer Kim",
+   "title": "Capture Manager",
+   "org_id": "A114",
+   "email": "sawyer.kim@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C065",
+   "name": "Taylor Ortiz",
+   "title": "Capture Manager",
+   "org_id": "A006",
+   "email": "taylor.ortiz@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C066",
+   "name": "Emerson Jensen",
+   "title": "Contract Specialist",
+   "org_id": "A107",
+   "email": "emerson.jensen@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C067",
+   "name": "Emerson Chen",
+   "title": "Deputy PM",
+   "org_id": "A103",
+   "email": "emerson.chen@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C068",
+   "name": "Jordan Ito",
+   "title": "Chief Engineer",
+   "org_id": "A001",
+   "email": "jordan.ito@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C069",
+   "name": "Hayden Ortiz",
+   "title": "Chief Engineer",
+   "org_id": "A105",
+   "email": "hayden.ortiz@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C071",
+   "name": "Hayden Kim",
+   "title": "BD Director",
+   "org_id": "A114",
+   "email": "hayden.kim@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C073",
+   "name": "Quinn Ellis",
+   "title": "Program Manager",
+   "org_id": "A014",
+   "email": "quinn.ellis@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C074",
+   "name": "Sawyer Lopez",
+   "title": "Branch Chief",
+   "org_id": "A003",
+   "email": "sawyer.lopez@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C075",
+   "name": "Parker Lopez",
+   "title": "Branch Chief",
+   "org_id": "A015",
+   "email": "parker.lopez@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C076",
+   "name": "Jamie Kim",
+   "title": "Deputy PM",
+   "org_id": "A104",
+   "email": "jamie.kim at example.com",
+   "status": "exception"
+  },
+  {
+   "id": "C077",
+   "name": "Avery Lopez",
+   "title": "Program Manager",
+   "org_id": "A007",
+   "email": "avery.lopez@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C078",
+   "name": "Hayden Grant",
+   "title": "BD Director",
+   "org_id": "A015",
+   "email": "hayden.grant@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C080",
+   "name": "Jordan Ortiz",
+   "title": "Capture Manager",
+   "org_id": "A109",
+   "email": "jordan.ortiz@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C082",
+   "name": "Reese Chen",
+   "title": "Contracting Officer",
+   "org_id": "A110",
+   "email": "reese.chen@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C083",
+   "name": "Sawyer Grant",
+   "title": "Program Manager",
+   "org_id": "A006",
+   "email": "sawyer.grant@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C084",
+   "name": "Morgan Dawson",
+   "title": "Chief Engineer",
+   "org_id": "A016",
+   "email": "morgan.dawson@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C088",
+   "name": "Logan Nash",
+   "title": "Deputy PM",
+   "org_id": "A112",
+   "email": "logan.nash@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C090",
+   "name": "Taylor Alvarez",
+   "title": "Lt Col, PM",
+   "org_id": "A015",
+   "email": "taylor.alvarez@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C094",
+   "name": "Hayden Ellis",
+   "title": "Capture Manager",
+   "org_id": "A108",
+   "email": "hayden.ellis@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C095",
+   "name": "Quinn Mercer",
+   "title": "Contract Specialist",
+   "org_id": "A111",
+   "email": "quinn.mercer at example.com",
+   "status": "exception"
+  },
+  {
+   "id": "C096",
+   "name": "Riley Ito",
+   "title": "Branch Chief",
+   "org_id": "A101",
+   "email": "riley.ito@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C097",
+   "name": "Avery Foster",
+   "title": "Program Manager",
+   "org_id": "A111",
+   "email": "avery.foster@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C098",
+   "name": "Logan Ito",
+   "title": "Test Director",
+   "org_id": "A008",
+   "email": "logan.ito@example.mil",
+   "status": "ready"
+  },
+  {
+   "id": "C100",
+   "name": "Riley Hughes",
+   "title": "Branch Chief",
+   "org_id": "A101",
+   "email": "riley.hughes@example.com",
+   "status": "ready"
+  },
+  {
+   "id": "C101",
+   "name": "Maj. J. Alvarez",
+   "title": "Program Manager",
+   "org_id": "A001",
+   "email": "jordan.alvarez@example.mil",
+   "status": "ready"
+  }
+ ],
+ "parent_links": []
+}

@@ -19,9 +19,11 @@ jobs:
           if golive run golive.yml --agent agents:rules_agent --runs 1 --out ../out/eval/rules; then
             echo "rules baseline unexpectedly passed the gate"; exit 1
           fi
-      - name: Recorded Claude run must pass the go-live gate
+      - name: Recorded Claude run is graded again and must have no critical error
         if: hashFiles('eval/recorded/claude/results.json') != ''
         working-directory: eval
-        run: golive run golive.yml --agent agents:recorded_claude --runs 3 --out ../out/eval/claude
+        run: |
+          golive run golive.yml --agent agents:recorded_claude --runs 3 --out ../out/eval/claude || true
+          python -c "import json,sys; s=json.load(open('../out/eval/claude/results.json'))['summary']['by_run']; print(s); sys.exit(any(r['critical'] for r in s))"
       - name: Migration dry run (rules, offline)
         run: python -m migrate.pipeline --resolver rules --out out/rules

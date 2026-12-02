@@ -90,7 +90,7 @@ def gate_row(kind: str, label: str, sub: str, ev: dict) -> str:
 
 def funnel_svg(h: dict) -> str:
     f = h["funnel"]
-    w, x0, bar_h, gap = 560, 150, 30, 14
+    w, x0, bar_h, gap = 600, 190, 30, 14
     scale = (w - x0 - 70) / f["exported"]
     rows = [("Exported", f["exported"], "var(--ink-2)"), ("After merging duplicates", f["after_dedupe"], "var(--ink-2)"),
             ("Ready", f["ready"], "var(--green)"), ("Review", f["review"], "var(--green-wash)"),
@@ -120,7 +120,7 @@ def summary_bar(h: dict) -> str:
     return (
         f'<div class="sum"><div class="sumbar" aria-hidden="true">{segs}</div><div class="sumk">'
         f'<div><b>{f["ready"]}</b><span><i class="k ready"></i>ready, owner approves in bulk</span></div>'
-        f'<div><b>{f["review"]}</b><span><i class="k review"></i>review, a model changed it</span></div>'
+        f'<div><b>{f["review"]}</b><span><i class="k review"></i>review, a person glances at it</span></div>'
         f'<div><b>{f["exception"]}</b><span><i class="k exception"></i>exception, a person decides</span></div>'
         f'<div><b>{h["merged"]}</b><span>duplicates merged, {h["parent_links"]} kept as parent and unit</span></div>'
         f'</div><p class="sumnote">{tot} staged records from {f["exported"]} exported. Model cost: {model}.</p></div>'
@@ -155,9 +155,15 @@ def offices_table(run: dict, labels: dict, offices: dict) -> str:
         else:
             got = '<span class="muted">to a person</span>'
         if lab:
-            ok = code == lab.get("office_code")
-            verdict = '<span class="v ok">Right</span>' if ok else (
-                '<span class="v bad crit">Wrong office</span>' if code else '<span class="v bad">Missed</span>')
+            sub_ok = lab.get("sub_agency") in ("*", o.get("sub_agency"))
+            if code and code != lab.get("office_code"):
+                verdict = '<span class="v bad crit">Wrong office</span>'
+            elif not sub_ok:
+                verdict = '<span class="v bad">Wrong agency</span>'
+            elif code == lab.get("office_code"):
+                verdict = '<span class="v ok">Right</span>'
+            else:
+                verdict = '<span class="v bad">Missed</span>'
         else:
             verdict = ""
         flags = ", ".join(o.get("guard_flags") or [])
@@ -252,7 +258,8 @@ def cases_table(evs: dict) -> str:
 
 CSS = (ROOT / "scripts" / "demo_base.css").read_text() + """
 .stateseg{margin:44px 0 0}
-.panel[hidden]{display:none}
+.statepanel[hidden]{display:none}
+.verdict .strip{grid-template-columns:repeat(20,minmax(0,1fr))}
 .sum{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:20px 24px}
 .sumbar{display:flex;gap:3px;height:16px;border-radius:6px;overflow:hidden}
 .sb.ready{background:var(--green)}.sb.review{background:var(--green-wash);box-shadow:inset 0 0 0 1.5px var(--green)}.sb.exception{background:var(--ink)}
@@ -266,7 +273,7 @@ CSS = (ROOT / "scripts" / "demo_base.css").read_text() + """
 .funnel .fl{font:400 13px var(--sans);fill:var(--ink-2)}
 .funnel .fn{font:400 14px var(--mono);fill:var(--ink);font-variant-numeric:tabular-nums}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:0 0 14px}
-.tile{text-align:left;border:1px solid var(--rule);border-radius:14px;background:#f7f7f5;padding:14px 16px;cursor:pointer;color:var(--ink);font:inherit}
+.tile{display:flex;flex-direction:column;align-items:flex-start;text-align:left;border:1px solid var(--rule);border-radius:14px;background:#f7f7f5;padding:14px 16px;cursor:pointer;color:var(--ink);font:inherit}
 .tile b{display:block;font:300 30px/1 var(--serif)}
 .tile span{display:block;font-size:14px;color:var(--ink-2);margin-top:6px}
 .tile[aria-expanded=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
@@ -303,7 +310,7 @@ def page() -> str:
         h = run["health"]
         cov = h["coverage"]
         panels.append(f"""
-<div class="panel" data-state="{k}"{"" if k == default else " hidden"}>
+<div class="statepanel" data-state="{k}"{"" if k == default else " hidden"}>
 {summary_bar(h)}
 <div class="layout"><div class="content">
   <h2 id="funnel-{k}">From export to staging</h2>
@@ -352,7 +359,7 @@ python -m migrate.pipeline --resolver rules</pre></div>
 </main>
 <script>
 const radios=(sel,fn)=>{{const bs=[...document.querySelectorAll(sel)];bs.forEach(b=>b.addEventListener('click',()=>{{bs.forEach(x=>x.setAttribute('aria-checked',String(x===b)));fn(b)}}))}};
-radios('.stateseg button',b=>document.querySelectorAll('.panel').forEach(p=>p.hidden=p.dataset.state!==b.dataset.state));
+radios('.stateseg button',b=>document.querySelectorAll('.statepanel').forEach(p=>p.hidden=p.dataset.state!==b.dataset.state));
 radios('.cases-sec .seg button',b=>{{const t=b.dataset.t;document.querySelectorAll('#cases tbody tr').forEach(r=>r.hidden=!(t==='all'||r.dataset.tier===t))}});
 document.querySelectorAll('.tiles').forEach(g=>{{const ts=[...g.querySelectorAll('.tile')];ts.forEach(t=>t.addEventListener('click',()=>{{ts.forEach(x=>{{const on=x===t;x.setAttribute('aria-expanded',String(on));document.getElementById(x.getAttribute('aria-controls')).hidden=!on}})}}))}});
 document.querySelectorAll('.cell').forEach(c=>c.addEventListener('click',()=>{{document.querySelectorAll('#cases tr.lit').forEach(r=>r.classList.remove('lit'));document.querySelectorAll('#cases tbody tr').forEach(r=>r.hidden=false);const row=document.getElementById('case-'+c.dataset.case);row&&row.classList.add('lit')}}));

@@ -1,0 +1,324 @@
+{
+ "A101": {
+  "status": "resolved",
+  "uei": "ZFN2JJXBLZT3",
+  "recipient_name": "LOCKHEED MARTIN CORP",
+  "same_name_parents": 15,
+  "dod_contracts": {
+   "awards_found": 100,
+   "top_awards": [
+    {
+     "piid": "N0001917C0001",
+     "amount": 35135514910.2,
+     "sub_agency": "Defense Contract Management Agency",
+     "start": "2017-11-17",
+     "description": "LRIP LOT 12 ADVANCE ACQUISITION CONTRACT"
+    },
+    {
+     "piid": "N0001902C3002",
+     "amount": 34173959111.96,
+     "sub_agency": "Defense Contract Management Agency",
+     "start": "2001-10-26",
+     "description": "200204!008532!1700!AF600 !NAVAL AIR SYSTEMS COMMAND       !N0001902C3002  !A!N! !N!       "
+    },
+    {
+     "piid": "N0001920C0009",
+     "amount": 30170802847.06,
+     "sub_agency": "Department of the Navy",
+     "start": "2019-11-26",
+     "description": "THE PURPOSE OF THIS MODIFICATION IS TO AWARD F-35A LRIP 15 USAF  AIRCRAFT* LONG LEAD FUNDI"
+    }
+   ],
+   "sum_top_100_usd": 516544551846.87,
+   "window": "2023-10-01 to 2026-09-30"
+  }
+ },
+ "A102": {
+  "status": "needs_human",
+  "reason": "no recipient with this name",
+  "candidates": []
+ },
+ "A103": {
+  "status": "resolved",
+  "uei": "SJULQDJ8NZU7",
+  "recipient_name": "L3HARRIS TECHNOLOGIES, INC",
+  "same_name_parents": 6,
+  "dod_contracts": {
+   "awards_found": 100,
+   "top_awards": [
+    {
+     "piid": "F1962802C0010",
+     "amount": 2226709932.96,
+     "sub_agency": "Department of the Air Force",
+     "start": "2002-01-30",
+     "description": "200204!000024!5700!GV59 !ESC/NDK !F1962802C0010 !A!N! !N! !20020130!20020930!052819732!052"
+    },
+    {
+     "piid": "FA882320C0004",
+     "amount": 1340840517.98,
+     "sub_agency": "Department of the Air Force",
+     "start": "2020-02-25",
+     "description": "AWARD OF MAINTENANCE OF SPACE SURVEILLENCE AND INTEGRATED CAPABILITIES CONTRACT"
+    },
+    {
+     "piid": "HQ014714C0001",
+     "amount": 1176856658.89,
+     "sub_agency": "Missile Defense Agency",
+     "start": "2013-10-31",
+     "description": "MRBM TARGETS"
+    }
+   ],
+   "sum_top_100_usd": 24207512411.02,
+   "window": "2023-10-01 to 2026-09-30"
+  }
+ },
+ "A104": {
+  "status": "needs_human",
+  "reason": "no recipient with this name",
+  "candidates": []
+ },
+ "A105": {
+  "status": "resolved",
+  "uei": "EPJXQLHEJ4Q7",
+  "recipient_name": "ANDURIL INDUSTRIES  INC.",
+  "same_name_parents": 4,
+  "dod_contracts": {
+   "awards_found": 100,
+   "top_awards": [
+    {
+     "piid": "H9240224F0057",
+     "amount": 249978466.39,
+     "sub_agency": "U.S. Special Operations Command",
+     "start": "2024-08-31",
+     "description": "ROADRUNNER, ANVIL AND QUASAR PACKAGES"
+    },
+    {
+     "piid": "W9128Z26FA005",
+     "amount": 142039256.09,
+     "sub_agency": "Department of the Army",
+     "start": "2026-03-16",
+     "description": "THE ORDER IS IN SUPPORT OF JIATF 401 AND WILL PROVIDE ANDURIL LATTICE PLATFORM LICENSES AN"
+    },
+    {
+     "piid": "H9240226FE027",
+     "amount": 85785300.0,
+     "sub_agency": "U.S. Special Operations Command",
+     "start": "2026-04-27",
+     "description": "SIP TO137 GHOST SHIELD"
+    }
+   ],
+   "sum_top_100_usd": 1412626652.52,
+   "window": "2023-10-01 to 2026-09-30"
+  }
+ },
+ "A107": {
+  "status": "needs_human",
+  "reason": "2 parent recipients share this name",
+  "candidates": [
+   "RAYTHEON COMPANY (C6Z6WQKFN7M6)",
+   "RAYTHEON COMPANY (FDMACTHU1BX1)"
+  ]
+ },
+ "A108": {
+  "status": "resolved",
+  "uei": "PPLZG8J3N9D4",
+  "recipient_name": "RTX CORPORATION",
+  "same_name_parents": 3,
+  "dod_contracts": {
+   "awards_found": 100,
+   "top_awards": [
+    {
+     "piid": "N0001920C0011",
+     "amount": 7498605067.74,
+     "sub_agency": "Department of the Navy",
+     "start": "2020-03-23",
+     "description": "LOT 15 FMS-1 F135 CTOL PROP SYSTEM"
+    },
+    {
+     "piid": "N0001923C0030",
+     "amount": 6644057263.33,
+     "sub_agency": "Department of the Navy",
+     "start": "2023-09-28",
+     "description": "LOT 18 PNR/TOOLING"
+    },
+    {
+     "piid": "N0002405C5346",
+     "amount": 5668542889.12,
+     "sub_agency": "Defense Contract Management Agency",
+     "start": "2005-05-25",
+     "description": ""
+    }
+   ],
+   "sum_top_100_usd": 153791422712.6,
+   "window": "2023-10-01 to 2026-09-30"
+  }
+ },
+ "A109": {
+  "status": "needs_human",
+  "reason": "no recipient with this name",
+  "candidates": [
+   "APOGEE-SAIC CAPABILITIES INTEGRATOR, LLC",
+   "MOSAIC ATM, INC.",
+   "MOSAIC TECHNOLOGIES GROUP LLC"
+  ]
+ },
+ "A110": {
+  "status": "needs_human",
+  "reason": "9 parent recipients share this name",
+  "candidates": [
+   "LEIDOS HOLDINGS, INC. (ZL41ERXMPAR3)",
+   "LEIDOS, INC. (MDSWM6MB1BH7)",
+   "LEIDOS, INC. (JSTDGZNFP4A3)"
+  ]
+ },
+ "A111": {
+  "status": "resolved",
+  "uei": "NKVZLJL93QT6",
+  "recipient_name": "NORTHROP GRUMMAN CORPORATION",
+  "same_name_parents": 1,
+  "dod_contracts": {
+   "awards_found": 100,
+   "top_awards": [
+    {
+     "piid": "FA821920C0006",
+     "amount": 14379062923.19,
+     "sub_agency": "Department of the Air Force",
+     "start": "2020-09-08",
+     "description": "GROUND-BASED STRATEGIC DETERRENT (GBSD) ENGINEERING AND MANUFACTURING DEVELOPMENT (EMD) AN"
+    },
+    {
+     "piid": "F4261098C0001",
+     "amount": 10008567439.01,
+     "sub_agency": "Defense Contract Management Agency",
+     "start": "1998-07-01",
+     "description": "200506!000026!5700!FA8214!OO-ALC/PKME/LMKE                !F4261098C0001  !A!N! !Y!       "
+    },
+    {
+     "piid": "N0001918C1037",
+     "amount": 8494915896.67,
+     "sub_agency": "Defense Contract Management Agency",
+     "start": "2018-02-15",
+     "description": "E-2D ADVANCED HAWKEYE AIRCRAFT (FRP-7)"
+    }
+   ],
+   "sum_top_100_usd": 99511967918.88,
+   "window": "2023-10-01 to 2026-09-30"
+  }
+ },
+ "A112": {
+  "status": "needs_human",
+  "reason": "no recipient with this name",
+  "candidates": []
+ },
+ "A113": {
+  "status": "resolved",
+  "uei": "HAWKSQF848W7",
+  "recipient_name": "GENERAL DYNAMICS LAND SYSTEMS INC.",
+  "same_name_parents": 2,
+  "dod_contracts": {
+   "awards_found": 100,
+   "top_awards": [
+    {
+     "piid": "W56HZV19C0036",
+     "amount": 1350971927.42,
+     "sub_agency": "Department of the Army",
+     "start": "2018-12-17",
+     "description": "MOBILE PROTECTED FIREPOWER ENGINEERING MANUFACTURING AND DEVELOPMENT / MIDDLE TIER ACQUISI"
+    },
+    {
+     "piid": "W56HZV22C0012",
+     "amount": 1213290825.89,
+     "sub_agency": "Department of the Army",
+     "start": "2022-02-28",
+     "description": "BASE CONTRACT AWARD"
+    },
+    {
+     "piid": "W56HZV22F0353",
+     "amount": 1167292893.71,
+     "sub_agency": "Department of the Army",
+     "start": "2022-07-28",
+     "description": "M1 ABRAMS FAMILY OF VEHICLES."
+    }
+   ],
+   "sum_top_100_usd": 24124363784.12,
+   "window": "2023-10-01 to 2026-09-30"
+  }
+ },
+ "A114": {
+  "status": "resolved",
+  "uei": "MBPHTU7Y9S65",
+  "recipient_name": "BOOZ ALLEN HAMILTON HOLDING CORPORATION",
+  "same_name_parents": 2,
+  "dod_contracts": {
+   "awards_found": 100,
+   "top_awards": [
+    {
+     "piid": "EH03",
+     "amount": 319292477.13,
+     "sub_agency": "Defense Contract Management Agency",
+     "start": "2012-06-06",
+     "description": "SUPPORT SERVICES FOR PEO SUBS"
+    },
+    {
+     "piid": "FA875021F1007",
+     "amount": 311098725.08,
+     "sub_agency": "Defense Contract Management Agency",
+     "start": "2021-03-18",
+     "description": "INTELLIGENCE, SURVEILLANCE, AND RECONNAISSANCE FIORE"
+    },
+    {
+     "piid": "N0016423F3004",
+     "amount": 280445702.49,
+     "sub_agency": "Department of the Navy",
+     "start": "2023-05-09",
+     "description": "PROFESSIONAL SUPPORT SERVICES IN SUPPORT OF THE PROGRAM EXECUTIVE OFFICE FOR UNMANNED AND "
+    }
+   ],
+   "sum_top_100_usd": 11048848122.72,
+   "window": "2023-10-01 to 2026-09-30"
+  }
+ },
+ "A115": {
+  "status": "needs_human",
+  "reason": "no recipient with this name",
+  "candidates": [
+   "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
+   "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
+   "KRATOS DEFENSE & SECURITY SOLUTIONS, INC."
+  ]
+ },
+ "A116": {
+  "status": "resolved",
+  "uei": "MWKWXVSSC518",
+  "recipient_name": "AEROVIRONMENT, INC",
+  "same_name_parents": 2,
+  "dod_contracts": {
+   "awards_found": 100,
+   "top_awards": [
+    {
+     "piid": "W31P4Q20C0024",
+     "amount": 406452759.15,
+     "sub_agency": "Department of the Army",
+     "start": "2020-04-30",
+     "description": "SWITCHBLADE HARDWARE PRODUCTION-FMS UK- BASE YEAR"
+    },
+    {
+     "piid": "W58RGZ23C0007",
+     "amount": 323054027.34,
+     "sub_agency": "Department of the Army",
+     "start": "2022-11-09",
+     "description": "UKRAINE RQ-20B ALL ENVIRONMENT (AE) 3 AND LONG ENDURANCE (LE) PUMA UNMANNED AIRCRAFT SYSTE"
+    },
+    {
+     "piid": "W91CRB26FA055",
+     "amount": 256750468.49,
+     "sub_agency": "Department of the Army",
+     "start": "2026-01-02",
+     "description": "LOW ALTITUDE STALKING AND STRIKE ORDNANCE SCD IS A"
+    }
+   ],
+   "sum_top_100_usd": 2562053712.84,
+   "window": "2023-10-01 to 2026-09-30"
+  }
+ }
+}

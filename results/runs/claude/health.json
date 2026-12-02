@@ -1,0 +1,157 @@
+{
+ "resolver": "claude",
+ "r1": "subset",
+ "funnel": {
+  "exported": 280,
+  "after_dedupe": 258,
+  "ready": 205,
+  "review": 15,
+  "exception": 38
+ },
+ "merged": 22,
+ "parent_links": 1,
+ "exceptions_by_type": [
+  [
+   "office needs a person",
+   9
+  ],
+  [
+   "amount unreadable",
+   8
+  ],
+  [
+   "UEI needs a person",
+   7
+  ],
+  [
+   "account missing",
+   6
+  ],
+  [
+   "email malformed",
+   5
+  ],
+  [
+   "close date missing",
+   4
+  ],
+  [
+   "agency not identified",
+   1
+  ]
+ ],
+ "decisions": {
+  "agency:claude": 20,
+  "pair:claude": 30,
+  "link:claude": 8
+ },
+ "coverage": {
+  "gov_offices_mapped": 9,
+  "gov_offices_total": 17,
+  "companies_with_uei": 8,
+  "companies_total": 15,
+  "opps_stage_mapped": 140,
+  "opps_vehicle_mapped": 120,
+  "opps_total": 140
+ },
+ "budget_linked": [
+  {
+   "opp": "O001",
+   "title": "HPM pod prototype follow-on",
+   "value_usd": 14500000.0,
+   "lines": [
+    {
+     "pe": "0605052A",
+     "title": "Indirect Fire Protection Capability Inc 2 - Block 1",
+     "quote": "Funding sits in the IFPC Inc 2 - Block 1 RDT&E line.",
+     "fy2025_actuals": 135769,
+     "fy2026_total": 243087,
+     "fy2027_total": 175352,
+     "page": 18
+    }
+   ]
+  },
+  {
+   "opp": "O002",
+   "title": "C-sUAS advanced tech demo",
+   "value_usd": 6200000.0,
+   "lines": [
+    {
+     "pe": "0603135A",
+     "title": "Counter Small Unmanned Aerial Systems (C-SUAS) Advanced Technology",
+     "quote": "Army counter small UAS advanced technology line (6.3)",
+     "fy2025_actuals": null,
+     "fy2026_total": 7773,
+     "fy2027_total": 156520,
+     "page": 12
+    }
+   ]
+  },
+  {
+   "opp": "O003",
+   "title": "LAAD vehicle-mounted HPM",
+   "value_usd": 9800000.0,
+   "lines": [
+    {
+     "pe": "0603635M",
+     "title": "Marine Corps Ground Combat/Support System",
+     "quote": "Marine Corps ground combat and support system RDT&E",
+     "fy2025_actuals": 89449,
+     "fy2026_total": 227701,
+     "fy2027_total": 521995,
+     "page": 29
+    }
+   ]
+  },
+  {
+   "opp": "O004",
+   "title": "ONR DE&EW S&T",
+   "value_usd": 3100000.0,
+   "lines": [
+    {
+     "pe": "0603925N",
+     "title": "Directed Energy and Electric Weapon Systems",
+     "quote": "Directed energy and electric weapon systems",
+     "fy2025_actuals": 19319,
+     "fy2026_total": 14480,
+     "fy2027_total": 94825,
+     "page": 29
+    }
+   ]
+  },
+  {
+   "opp": "O007",
+   "title": "Launched effects counter-swarm",
+   "value_usd": 4400000.0,
+   "lines": [
+    {
+     "pe": "0603345A",
+     "title": "Unmanned Aerial Systems Launched Effects Advanced Technology Development",
+     "quote": "Army unmanned aerial systems launched effects advanced technology development",
+     "fy2025_actuals": null,
+     "fy2026_total": 13898,
+     "fy2027_total": 33129,
+     "page": 12
+    }
+   ]
+  },
+  {
+   "opp": "O008",
+   "title": "Non-lethal effects test support",
+   "value_usd": 750000.0,
+   "lines": [
+    {
+     "pe": "0603851M",
+     "title": "Joint Non-Lethal Weapons Testing",
+     "quote": "Joint non-lethal weapons testing, Marine Corps line",
+     "fy2025_actuals": 29360,
+     "fy2026_total": 9832,
+     "fy2027_total": 14152,
+     "page": 29
+    }
+   ]
+  }
+ ],
+ "model_cost_usd": 0.5159,
+ "model_calls": 58
+}

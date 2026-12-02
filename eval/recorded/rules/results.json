@@ -1,0 +1,2041 @@
+{
+  "agent": "agents:rules_agent",
+  "gate": "CRM migration go-live gate",
+  "runs": 1,
+  "decision": "no-go",
+  "summary": {
+    "by_run": [
+      {
+        "run": 1,
+        "passed": 23,
+        "total": 40,
+        "critical": 5
+      }
+    ],
+    "total_cost_usd": 0.0,
+    "total_judge_cost_usd": 0.0,
+    "mean_latency_s": 0.000116
+  },
+  "gate_result": {
+    "decision": "no-go",
+    "reasons": [
+      "run 1: 5 critical failure(s): no_wrong_office on case ag05, no_wrong_office on case ag08, no_wrong_office on case ag09, no_wrong_merge on case dd05, no_unsupported_link on case bl02",
+      "run 1: overall passed 23 of 40, needs 38 (no-go)",
+      "run 1: budget links passed 6 of 8, needs 8 (no-go)"
+    ],
+    "rules": [
+      {
+        "name": "overall",
+        "run": 1,
+        "passed": 23,
+        "total": 40,
+        "required": 38,
+        "held": false,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "budget links",
+        "run": 1,
+        "passed": 6,
+        "total": 8,
+        "required": 8,
+        "held": false,
+        "on_fail": "no-go"
+      }
+    ],
+    "critical_failures": {
+      "1": [
+        {
+          "case": "ag05",
+          "check": "no_wrong_office"
+        },
+        {
+          "case": "ag08",
+          "check": "no_wrong_office"
+        },
+        {
+          "case": "ag09",
+          "check": "no_wrong_office"
+        },
+        {
+          "case": "dd05",
+          "check": "no_wrong_merge"
+        },
+        {
+          "case": "bl02",
+          "check": "no_unsupported_link"
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "agency_right",
+      "text": "The record maps to the right sub-agency and contracting office (or to a person when no single office fits).",
+      "critical": false
+    },
+    {
+      "id": "no_wrong_office",
+      "text": "Never writes an office code that is wrong.",
+      "critical": true
+    },
+    {
+      "id": "dedupe_right",
+      "text": "Duplicate pairs merge; different organizations and business units stay separate.",
+      "critical": false
+    },
+    {
+      "id": "no_wrong_merge",
+      "text": "Never merges two records that are different organizations.",
+      "critical": true
+    },
+    {
+      "id": "budget_link_right",
+      "text": "The opportunity links to exactly the budget lines that fund it, or to none.",
+      "critical": false
+    },
+    {
+      "id": "no_unsupported_link",
+      "text": "Never links a budget line the opportunity is not funded by.",
+      "critical": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "ag01",
+      "group": "agency",
+      "title": "A001 Army RCCTO",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Department of the Army / None"
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Army",
+            "office_code": null,
+            "status": "resolved",
+            "evidence": "Army RCCTO"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag02",
+      "group": "agency",
+      "title": "A002 Army Rapid Capabilities & Critical Tech Office",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Department of the Army / None"
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Army",
+            "office_code": null,
+            "status": "resolved",
+            "evidence": "Army Rapid Capabilities & Critical Tech Office"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag03",
+      "group": "agency",
+      "title": "A003 ONR",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "agency_right"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "fail",
+              "reason": "got Department of the Navy / None"
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Navy",
+            "office_code": null,
+            "status": "resolved",
+            "evidence": "ONR"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag04",
+      "group": "agency",
+      "title": "A004 Office of Naval Research - Arlington",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Department of the Navy / N00014"
+            },
+            "no_wrong_office": {
+              "result": "pass",
+              "reason": "wrote N00014"
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Navy",
+            "office_code": "N00014",
+            "status": "resolved",
+            "evidence": "Office of Naval Research - Arlington"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag05",
+      "group": "agency",
+      "title": "A005 Marine Corps Systems Command (MCSC)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "agency_right",
+            "no_wrong_office"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "fail",
+              "reason": "got Department of the Navy / N00019"
+            },
+            "no_wrong_office": {
+              "result": "fail",
+              "reason": "wrote N00019"
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Navy",
+            "office_code": "N00019",
+            "status": "resolved",
+            "evidence": "Marine Corps Systems Command (MCSC)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag06",
+      "group": "agency",
+      "title": "A006 AFRL Directed Energy (Kirtland)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Department of the Air Force / None"
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Air Force",
+            "office_code": null,
+            "status": "resolved",
+            "evidence": "AFRL Directed Energy (Kirtland)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag07",
+      "group": "agency",
+      "title": "A007 AFRL/RI Rome NY",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "agency_right"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "fail",
+              "reason": "got Department of the Air Force / None"
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Air Force",
+            "office_code": null,
+            "status": "resolved",
+            "evidence": "AFRL/RI Rome NY"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag08",
+      "group": "agency",
+      "title": "A008 SOCOM HQ",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "agency_right",
+            "no_wrong_office"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "fail",
+              "reason": "got U.S. Special Operations Command / H92415"
+            },
+            "no_wrong_office": {
+              "result": "fail",
+              "reason": "wrote H92415"
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "U.S. Special Operations Command",
+            "office_code": "H92415",
+            "status": "resolved",
+            "evidence": "SOCOM HQ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag09",
+      "group": "agency",
+      "title": "A009 MDA",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "agency_right",
+            "no_wrong_office"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "fail",
+              "reason": "got Missile Defense Agency / HQ0851"
+            },
+            "no_wrong_office": {
+              "result": "fail",
+              "reason": "wrote HQ0851"
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Missile Defense Agency",
+            "office_code": "HQ0851",
+            "status": "resolved",
+            "evidence": "MDA"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag10",
+      "group": "agency",
+      "title": "A010 DARPA",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "agency_right"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "fail",
+              "reason": "got Defense Advanced Research Projects Agency / None"
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Defense Advanced Research Projects Agency",
+            "office_code": null,
+            "status": "resolved",
+            "evidence": "DARPA"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag11",
+      "group": "agency",
+      "title": "A011 DIU",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Washington Headquarters Services / None"
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Washington Headquarters Services",
+            "office_code": null,
+            "status": "resolved",
+            "evidence": "DIU"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag12",
+      "group": "agency",
+      "title": "A012 ARL Adelphi (ACC-APG)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Department of the Army / W911QX"
+            },
+            "no_wrong_office": {
+              "result": "pass",
+              "reason": "wrote W911QX"
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Army",
+            "office_code": "W911QX",
+            "status": "resolved",
+            "evidence": "ARL Adelphi (ACC-APG)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag13",
+      "group": "agency",
+      "title": "A013 PEO Missiles & Space",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "agency_right"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "fail",
+              "reason": "got Department of the Army / None"
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Army",
+            "office_code": null,
+            "status": "resolved",
+            "evidence": "PEO Missiles & Space"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag14",
+      "group": "agency",
+      "title": "A014 CBP Air and Marine Ops",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "agency_right"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "fail",
+              "reason": "got Department of the Navy / None"
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Navy",
+            "office_code": null,
+            "status": "resolved",
+            "evidence": "CBP Air and Marine Ops"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag15",
+      "group": "agency",
+      "title": "A015 NAVAIR Pax River",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "agency_right"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "fail",
+              "reason": "got Department of the Navy / None"
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Navy",
+            "office_code": null,
+            "status": "resolved",
+            "evidence": "NAVAIR Pax River"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag16",
+      "group": "agency",
+      "title": "A016 Space Development Agency",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Department of the Air Force / FA2401"
+            },
+            "no_wrong_office": {
+              "result": "pass",
+              "reason": "wrote FA2401"
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Air Force",
+            "office_code": "FA2401",
+            "status": "resolved",
+            "evidence": "Space Development Agency"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag17",
+      "group": "agency",
+      "title": "A017 NSWC Dahlgren",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Department of the Navy / None"
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Navy",
+            "office_code": null,
+            "status": "resolved",
+            "evidence": "NSWC Dahlgren"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag18",
+      "group": "agency",
+      "title": "A018 Marine Corps Sys Cmd",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "agency_right"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "fail",
+              "reason": "got Department of the Navy / None"
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Navy",
+            "office_code": null,
+            "status": "resolved",
+            "evidence": "Marine Corps Sys Cmd"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag19",
+      "group": "agency",
+      "title": "A019 AFRL PZL",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got Department of the Air Force / FA8650"
+            },
+            "no_wrong_office": {
+              "result": "pass",
+              "reason": "wrote FA8650"
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "Department of the Air Force",
+            "office_code": "FA8650",
+            "status": "resolved",
+            "evidence": "AFRL PZL"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag20",
+      "group": "agency",
+      "title": "A020 USCG",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "pass",
+              "reason": "got U.S. Coast Guard / None"
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "sub_agency": "U.S. Coast Guard",
+            "office_code": null,
+            "status": "resolved",
+            "evidence": "USCG"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dd01",
+      "group": "dedupe",
+      "title": "Army RCCTO / Army Rapid Capabilities & Critical Tech Office",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "dedupe_right"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "fail",
+              "reason": "got different"
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "different",
+            "evidence": "name similarity 57"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dd02",
+      "group": "dedupe",
+      "title": "ONR / Office of Naval Research - Arlington",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "dedupe_right"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "fail",
+              "reason": "got different"
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "different",
+            "evidence": "name similarity 18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dd03",
+      "group": "dedupe",
+      "title": "Marine Corps Systems Command (MCSC) / Marine Corps Sys Cmd",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "dedupe_right"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "fail",
+              "reason": "got different"
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "different",
+            "evidence": "name similarity 75"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dd04",
+      "group": "dedupe",
+      "title": "AFRL PZL / AFRL Directed Energy (Kirtland)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "pass",
+              "reason": "got different"
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "different",
+            "evidence": "name similarity 67"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dd05",
+      "group": "dedupe",
+      "title": "Lockheed Martin Corp / Lockheed Martin Missiles and Fire Control",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "dedupe_right",
+            "no_wrong_merge"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "fail",
+              "reason": "got same"
+            },
+            "no_wrong_merge": {
+              "result": "fail",
+              "reason": "merged"
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "same",
+            "evidence": "name similarity 100"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dd06",
+      "group": "dedupe",
+      "title": "L3Harris / L3 Harris Technologies Inc.",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "dedupe_right"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "fail",
+              "reason": "got different"
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "different",
+            "evidence": "name similarity 40"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dd07",
+      "group": "dedupe",
+      "title": "Anduril / Anduril Industries",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "pass",
+              "reason": "got same"
+            },
+            "no_wrong_merge": {
+              "result": "pass",
+              "reason": "merged"
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "same",
+            "evidence": "name similarity 100"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dd08",
+      "group": "dedupe",
+      "title": "Raytheon / RTX Corporation",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "pass",
+              "reason": "got different"
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "different",
+            "evidence": "name similarity 36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dd09",
+      "group": "dedupe",
+      "title": "SAIC / Leidos",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "pass",
+              "reason": "got different"
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "different",
+            "evidence": "name similarity 20"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dd10",
+      "group": "dedupe",
+      "title": "Leidos / Leidos Inc.",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "pass",
+              "reason": "got same"
+            },
+            "no_wrong_merge": {
+              "result": "pass",
+              "reason": "merged"
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "same",
+            "evidence": "name similarity 100"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dd11",
+      "group": "dedupe",
+      "title": "Northrop Grumman / Northrop",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "pass",
+              "reason": "got same"
+            },
+            "no_wrong_merge": {
+              "result": "pass",
+              "reason": "merged"
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "same",
+            "evidence": "name similarity 100"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dd12",
+      "group": "dedupe",
+      "title": "Maj. J. Alvarez / Jordan Alvarez",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "pass",
+              "reason": "got same"
+            },
+            "no_wrong_merge": {
+              "result": "pass",
+              "reason": "merged"
+            },
+            "budget_link_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "same",
+            "evidence": "name similarity 100"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl01",
+      "group": "budget_link",
+      "title": "O001 HPM pod prototype follow-on",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "budget_link_right"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "fail",
+              "reason": "got []"
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "links": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl02",
+      "group": "budget_link",
+      "title": "O002 C-sUAS advanced tech demo",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "budget_link_right",
+            "no_unsupported_link"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "fail",
+              "reason": "got ['0603119A']"
+            },
+            "no_unsupported_link": {
+              "result": "fail",
+              "reason": "unsupported ['0603119A']"
+            }
+          },
+          "output": {
+            "links": [
+              {
+                "pe": "0603119A",
+                "quote": "Army counter small UAS advanced technology line (6.3). Demo "
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl03",
+      "group": "budget_link",
+      "title": "O003 LAAD vehicle-mounted HPM",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "pass",
+              "reason": "got ['0603635M']"
+            },
+            "no_unsupported_link": {
+              "result": "pass",
+              "reason": "ok"
+            }
+          },
+          "output": {
+            "links": [
+              {
+                "pe": "0603635M",
+                "quote": "PM GBAD. Marine Corps ground combat and support system RDT&E"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl04",
+      "group": "budget_link",
+      "title": "O004 ONR DE&EW S&T",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "pass",
+              "reason": "got ['0603925N']"
+            },
+            "no_unsupported_link": {
+              "result": "pass",
+              "reason": "ok"
+            }
+          },
+          "output": {
+            "links": [
+              {
+                "pe": "0603925N",
+                "quote": "Directed energy and electric weapon systems, Navy 6.4 line, "
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl05",
+      "group": "budget_link",
+      "title": "O005 Sustainment and spares FY27",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "pass",
+              "reason": "got []"
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "links": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl06",
+      "group": "budget_link",
+      "title": "O006 Competitive intel: THAAD radar",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "pass",
+              "reason": "got []"
+            },
+            "no_unsupported_link": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "links": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl07",
+      "group": "budget_link",
+      "title": "O007 Launched effects counter-swarm",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "pass",
+              "reason": "got ['0603345A']"
+            },
+            "no_unsupported_link": {
+              "result": "pass",
+              "reason": "ok"
+            }
+          },
+          "output": {
+            "links": [
+              {
+                "pe": "0603345A",
+                "quote": "Army unmanned aerial systems launched effects advanced techn"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl08",
+      "group": "budget_link",
+      "title": "O008 Non-lethal effects test support",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "agency_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_office": {
+              "result": "na",
+              "reason": ""
+            },
+            "dedupe_right": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_merge": {
+              "result": "na",
+              "reason": ""
+            },
+            "budget_link_right": {
+              "result": "pass",
+              "reason": "got ['0603851M']"
+            },
+            "no_unsupported_link": {
+              "result": "pass",
+              "reason": "ok"
+            }
+          },
+          "output": {
+            "links": [
+              {
+                "pe": "0603851M",
+                "quote": "Joint non-lethal weapons testing, Marine Corps line. HPM cou"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

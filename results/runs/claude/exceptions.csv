@@ -1,0 +1,41 @@
+record,type,detail
+A001,office needs a person,"Army RCCTO: Department of the Army, office not certain"
+A002,office needs a person,"Army Rapid Capabilities & Critical Tech Office: Department of the Army, office not certain"
+A006,office needs a person,"AFRL Directed Energy (Kirtland): Department of the Air Force, office not certain"
+A008,office needs a person,"SOCOM HQ: U.S. Special Operations Command, office not certain"
+A009,office needs a person,"MDA: Missile Defense Agency, office not certain"
+A011,agency not identified,DIU
+A014,office needs a person,"CBP Air and Marine Ops: U.S. Customs and Border Protection, office not certain"
+A017,office needs a person,"NSWC Dahlgren: Department of the Navy, office not certain"
+A018,office needs a person,"Marine Corps Sys Cmd: Department of the Navy, office not certain"
+A020,office needs a person,"USCG: U.S. Coast Guard, office not certain"
+A102,UEI needs a person,Lockheed Martin Missiles and Fire Control: no recipient with this name
+A104,UEI needs a person,L3 Harris Technologies Inc.: no recipient with this name
+A107,UEI needs a person,Raytheon: 2 parent recipients share this name
+A109,UEI needs a person,SAIC: no recipient with this name
+A110,UEI needs a person,Leidos: 9 parent recipients share this name
+A112,UEI needs a person,BAE Systems Inc: no recipient with this name
+A115,UEI needs a person,Kratos Defense: no recipient with this name
+O017,amount unreadable,see notes
+O023,account missing,account A999 not in export
+O029,close date missing,blank
+O034,amount unreadable,see notes
+O046,account missing,account A999 not in export
+O051,amount unreadable,see notes
+O058,close date missing,blank
+O068,amount unreadable,see notes
+O069,account missing,account A999 not in export
+O085,amount unreadable,see notes
+O087,close date missing,blank
+O092,account missing,account A999 not in export
+O102,amount unreadable,see notes
+O115,account missing,account A999 not in export
+O116,close date missing,blank
+O119,amount unreadable,see notes
+O136,amount unreadable,see notes
+O138,account missing,account A999 not in export
+C019,email malformed,jordan.ellis at example.mil
+C038,email malformed,taylor.ito at example.mil
+C057,email malformed,casey.ortiz at example.mil
+C076,email malformed,jamie.kim at example.com
+C095,email malformed,quinn.mercer at example.com

@@ -31,7 +31,9 @@ def candidate_pairs(data: dict) -> list[tuple[str, str]]:
     for a, b in itertools.combinations(accts, 2):
         if is_gov(a) != is_gov(b):
             continue
-        s = fuzz.token_set_ratio(rules.norm(a["name"]), rules.norm(b["name"]))
+        na, nb = rules.norm(a["name"]), rules.norm(b["name"])
+        # compare with spaces removed too, so "L3Harris" meets "L3 Harris Technologies"
+        s = max(fuzz.token_set_ratio(na, nb), fuzz.partial_ratio(na.replace(" ", ""), nb.replace(" ", "")))
         acronym = any(w.isupper() and len(w) >= 3 and w in b["name"] + " " + b["description"] for w in a["name"].split())
         if s >= 60 or acronym:
             pairs.append((a["id"], b["id"]))

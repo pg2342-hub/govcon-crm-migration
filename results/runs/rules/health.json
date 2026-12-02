@@ -1,0 +1,137 @@
+{
+ "resolver": "rules",
+ "r1": "subset",
+ "funnel": {
+  "exported": 280,
+  "after_dedupe": 259,
+  "ready": 212,
+  "review": 5,
+  "exception": 42
+ },
+ "merged": 21,
+ "parent_links": 0,
+ "exceptions_by_type": [
+  [
+   "office needs a person",
+   13
+  ],
+  [
+   "amount unreadable",
+   8
+  ],
+  [
+   "UEI needs a person",
+   6
+  ],
+  [
+   "account missing",
+   6
+  ],
+  [
+   "email malformed",
+   5
+  ],
+  [
+   "close date missing",
+   4
+  ]
+ ],
+ "decisions": {
+  "agency:rules": 20,
+  "pair:rules": 60,
+  "link:rules": 8
+ },
+ "coverage": {
+  "gov_offices_mapped": 7,
+  "gov_offices_total": 20,
+  "companies_with_uei": 8,
+  "companies_total": 14,
+  "opps_stage_mapped": 140,
+  "opps_vehicle_mapped": 120,
+  "opps_total": 140
+ },
+ "budget_linked": [
+  {
+   "opp": "O002",
+   "title": "C-sUAS advanced tech demo",
+   "value_usd": 6200000.0,
+   "lines": [
+    {
+     "pe": "0603119A",
+     "title": "Ground Advanced Technology",
+     "quote": "Army counter small UAS advanced technology line (6.3). Demo ",
+     "fy2025_actuals": 89885,
+     "fy2026_total": 188507,
+     "fy2027_total": 25043,
+     "page": 12
+    }
+   ]
+  },
+  {
+   "opp": "O003",
+   "title": "LAAD vehicle-mounted HPM",
+   "value_usd": 9800000.0,
+   "lines": [
+    {
+     "pe": "0603635M",
+     "title": "Marine Corps Ground Combat/Support System",
+     "quote": "PM GBAD. Marine Corps ground combat and support system RDT&E",
+     "fy2025_actuals": 89449,
+     "fy2026_total": 227701,
+     "fy2027_total": 521995,
+     "page": 29
+    }
+   ]
+  },
+  {
+   "opp": "O004",
+   "title": "ONR DE&EW S&T",
+   "value_usd": 3100000.0,
+   "lines": [
+    {
+     "pe": "0603925N",
+     "title": "Directed Energy and Electric Weapon Systems",
+     "quote": "Directed energy and electric weapon systems, Navy 6.4 line, ",
+     "fy2025_actuals": 19319,
+     "fy2026_total": 14480,
+     "fy2027_total": 94825,
+     "page": 29
+    }
+   ]
+  },
+  {
+   "opp": "O007",
+   "title": "Launched effects counter-swarm",
+   "value_usd": 4400000.0,
+   "lines": [
+    {
+     "pe": "0603345A",
+     "title": "Unmanned Aerial Systems Launched Effects Advanced Technology Development",
+     "quote": "Army unmanned aerial systems launched effects advanced techn",
+     "fy2025_actuals": null,
+     "fy2026_total": 13898,
+     "fy2027_total": 33129,
+     "page": 12
+    }
+   ]
+  },
+  {
+   "opp": "O008",
+   "title": "Non-lethal effects test support",
+   "value_usd": 750000.0,
+   "lines": [
+    {
+     "pe": "0603851M",
+     "title": "Joint Non-Lethal Weapons Testing",
+     "quote": "Joint non-lethal weapons testing, Marine Corps line. HPM cou",
+     "fy2025_actuals": 29360,
+     "fy2026_total": 9832,
+     "fy2027_total": 14152,
+     "page": 29
+    }
+   ]
+  }
+ ],
+ "model_cost_usd": 0.0,
+ "model_calls": 0
+}
