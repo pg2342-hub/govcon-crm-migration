@@ -1,0 +1,496 @@
+{
+ "source": "api.usaspending.gov /api/v2/recipient/ keyword search, parent records only, 2026-12-02",
+ "results": {
+  "Lockheed Martin Corp": [
+   {
+    "name": "LOCKHEED MARTIN CORP",
+    "uei": "ZFN2JJXBLZT3",
+    "recipient_level": "P",
+    "amount": 48533429805
+   },
+   {
+    "name": "LOCKHEED MARTIN CORPORATION",
+    "uei": "CWM4UN76ZQW8",
+    "recipient_level": "P",
+    "amount": 1044200046
+   },
+   {
+    "name": "LOCKHEED MARTIN CORPORATION",
+    "uei": "H11HD5VHGHN3",
+    "recipient_level": "P",
+    "amount": 287639577
+   },
+   {
+    "name": "LOCKHEED MARTIN CORPORATION",
+    "uei": "MJENSFHZJP11",
+    "recipient_level": "P",
+    "amount": 252100299
+   },
+   {
+    "name": "LOCKHEED MARTIN CORPORATION",
+    "uei": "KDT2YLB34NT6",
+    "recipient_level": "P",
+    "amount": 171478859
+   },
+   {
+    "name": "LOCKHEED MARTIN CORPORATION",
+    "uei": "JKVWEPKJRR65",
+    "recipient_level": "P",
+    "amount": 125616593
+   },
+   {
+    "name": "LOCKHEED MARTIN CORPORATION",
+    "uei": "HJP4JZG1FUL9",
+    "recipient_level": "P",
+    "amount": 122315109
+   },
+   {
+    "name": "LOCKHEED MARTIN CORPORATION",
+    "uei": "Z9B5HQ9HSTM5",
+    "recipient_level": "P",
+    "amount": 78076887
+   },
+   {
+    "name": "LOCKHEED MARTIN CORPORATION",
+    "uei": "KMEVRAKJVBD3",
+    "recipient_level": "P",
+    "amount": 66357737
+   },
+   {
+    "name": "LOCKHEED MARTIN CORPORATION",
+    "uei": "NGBVY5X32XZ5",
+    "recipient_level": "P",
+    "amount": 57091466
+   },
+   {
+    "name": "LOCKHEED MARTIN CORP",
+    "uei": "KFN4YJH98D51",
+    "recipient_level": "P",
+    "amount": 19677428
+   },
+   {
+    "name": "LOCKHEED MARTIN CORPORATION",
+    "uei": "HDHVQ4EF8A89",
+    "recipient_level": "P",
+    "amount": 16739000
+   },
+   {
+    "name": "LOCKHEED MARTIN CORPORATION",
+    "uei": "PAMVUBYPXF48",
+    "recipient_level": "P",
+    "amount": 5614137
+   },
+   {
+    "name": "LOCKHEED MARTIN CORPORATION",
+    "uei": "JHLMULLPJ2V5",
+    "recipient_level": "P",
+    "amount": 805419
+   },
+   {
+    "name": "LOCKHEED MARTIN CORP",
+    "uei": "KEDGNDMH1LN3",
+    "recipient_level": "P",
+    "amount": 660571
+   }
+  ],
+  "Lockheed Martin Missiles and Fire Control": [],
+  "L3Harris": [
+   {
+    "name": "L3HARRIS TECHNOLOGIES, INC",
+    "uei": "SJULQDJ8NZU7",
+    "recipient_level": "P",
+    "amount": 6528999882
+   },
+   {
+    "name": "L3HARRIS TECHNOLOGIES, INC.",
+    "uei": "LHJPD6T16EV9",
+    "recipient_level": "P",
+    "amount": 106740646
+   },
+   {
+    "name": "L3HARRIS TECHNOLOGIES, INC.",
+    "uei": "QWQYJDNHA561",
+    "recipient_level": "P",
+    "amount": 48693630
+   },
+   {
+    "name": "L3HARRIS TECHNOLOGIES, INC.",
+    "uei": "TZ67YHER84V7",
+    "recipient_level": "P",
+    "amount": 30755000
+   },
+   {
+    "name": "L3HARRIS LINCHPIN LABS, INC.",
+    "uei": "CC4FEH1LPW35",
+    "recipient_level": "P",
+    "amount": 11992363
+   },
+   {
+    "name": "L3HARRIS FUZING AND ORDNANCE SYSTEMS, INC.",
+    "uei": "H42MN1TYJ257",
+    "recipient_level": "P",
+    "amount": 4918629
+   },
+   {
+    "name": "L3HARRIS TECHNOLOGIES, INC.",
+    "uei": "CXPAJ131RS23",
+    "recipient_level": "P",
+    "amount": 2737222
+   },
+   {
+    "name": "L3HARRIS TECHNOLOGIES, INC",
+    "uei": "N91TELG3HNB6",
+    "recipient_level": "P",
+    "amount": 1226776
+   },
+   {
+    "name": "L3HARRIS MARITIME POWER & ENERGY SOLUTIONS, INC.",
+    "uei": "CFXRGJSB9UB6",
+    "recipient_level": "P",
+    "amount": -15880
+   }
+  ],
+  "L3 Harris Technologies Inc.": [],
+  "Anduril": [
+   {
+    "name": "ANDURIL INDUSTRIES  INC.",
+    "uei": "EPJXQLHEJ4Q7",
+    "recipient_level": "P",
+    "amount": 868276294
+   },
+   {
+    "name": "ANDURIL INDUSTRIES, INC.",
+    "uei": "JA9NV8H3L2T9",
+    "recipient_level": "P",
+    "amount": 154447762
+   },
+   {
+    "name": "ANDURIL INDUSTRIES, INC",
+    "uei": "MKV8NLBR4191",
+    "recipient_level": "P",
+    "amount": 11916142
+   },
+   {
+    "name": "ANDURIL INDUSTRIES, INC.",
+    "uei": "T7XMQQPLGTJ1",
+    "recipient_level": "P",
+    "amount": -24000
+   }
+  ],
+  "Anduril Industries": [
+   {
+    "name": "ANDURIL INDUSTRIES  INC.",
+    "uei": "EPJXQLHEJ4Q7",
+    "recipient_level": "P",
+    "amount": 868276294
+   },
+   {
+    "name": "ANDURIL INDUSTRIES, INC.",
+    "uei": "JA9NV8H3L2T9",
+    "recipient_level": "P",
+    "amount": 154447762
+   },
+   {
+    "name": "ANDURIL INDUSTRIES, INC",
+    "uei": "MKV8NLBR4191",
+    "recipient_level": "P",
+    "amount": 11916142
+   },
+   {
+    "name": "ANDURIL INDUSTRIES, INC.",
+    "uei": "T7XMQQPLGTJ1",
+    "recipient_level": "P",
+    "amount": -24000
+   }
+  ],
+  "Raytheon": [
+   {
+    "name": "RAYTHEON LOCKHEED MARTIN JAVELIN JOINT VENTURE",
+    "uei": "GT2VX4J9UTR5",
+    "recipient_level": "P",
+    "amount": 438868536
+   },
+   {
+    "name": "RAYTHEON/LOCKHEED MARTIN JAVELIN JV",
+    "uei": "WGB7GAKM7A68",
+    "recipient_level": "P",
+    "amount": 7638570
+   },
+   {
+    "name": "RAYTHEON COMPANY",
+    "uei": "C6Z6WQKFN7M6",
+    "recipient_level": "P",
+    "amount": 0
+   },
+   {
+    "name": "RAYTHEON COMPANY",
+    "uei": "FDMACTHU1BX1",
+    "recipient_level": "P",
+    "amount": 0
+   }
+  ],
+  "RTX Corporation": [
+   {
+    "name": "RTX CORPORATION",
+    "uei": "PPLZG8J3N9D4",
+    "recipient_level": "P",
+    "amount": 34514982843
+   },
+   {
+    "name": "RTX CORPORATION",
+    "uei": "KQG9ZKVSELH6",
+    "recipient_level": "P",
+    "amount": 2409911
+   },
+   {
+    "name": "RTX CORPORATION",
+    "uei": "NHXNJALUN738",
+    "recipient_level": "P",
+    "amount": 0
+   }
+  ],
+  "SAIC": [
+   {
+    "name": "APOGEE-SAIC CAPABILITIES INTEGRATOR, LLC",
+    "uei": "EMX1P81U9GG5",
+    "recipient_level": "P",
+    "amount": 6321970
+   },
+   {
+    "name": "MOSAIC ATM, INC.",
+    "uei": "KJKXBTLUAMA5",
+    "recipient_level": "P",
+    "amount": 2486546
+   },
+   {
+    "name": "MOSAIC TECHNOLOGIES GROUP LLC",
+    "uei": "K3XCTTC4VDR5",
+    "recipient_level": "P",
+    "amount": 1312090
+   },
+   {
+    "name": "MOSAIC MICROSYSTEMS LLC",
+    "uei": "JPLDLBVEEUP2",
+    "recipient_level": "P",
+    "amount": 242388
+   },
+   {
+    "name": "MOSAIC ENGINEERING AND CONSULTING, P.C",
+    "uei": "YD5PNNGZU797",
+    "recipient_level": "P",
+    "amount": 144637
+   },
+   {
+    "name": "MOSAIC INSTITUTE FOR HUMAN DEVELOPMENT LLC",
+    "uei": "J2PXKAWRMAK3",
+    "recipient_level": "P",
+    "amount": 75000
+   },
+   {
+    "name": "MOSAIC DATA SERVICES, INC",
+    "uei": "LJJMAZ4559Y3",
+    "recipient_level": "P",
+    "amount": 64032
+   },
+   {
+    "name": "SAICAM CORPORATION, INC.",
+    "uei": "NN5PC2GD9TA8",
+    "recipient_level": "P",
+    "amount": 0
+   }
+  ],
+  "Leidos": [
+   {
+    "name": "LEIDOS HOLDINGS, INC.",
+    "uei": "ZL41ERXMPAR3",
+    "recipient_level": "P",
+    "amount": 8308949233
+   },
+   {
+    "name": "LEIDOS, INC.",
+    "uei": "MDSWM6MB1BH7",
+    "recipient_level": "P",
+    "amount": 1914412000
+   },
+   {
+    "name": "LEIDOS, INC.",
+    "uei": "JSTDGZNFP4A3",
+    "recipient_level": "P",
+    "amount": 285275477
+   },
+   {
+    "name": "LEIDOS, INC.",
+    "uei": "LK5RJU5V68X6",
+    "recipient_level": "P",
+    "amount": 114024180
+   },
+   {
+    "name": "NORTH WIND-LEIDOS, JV, LLC",
+    "uei": "D6JQFSMACEJ6",
+    "recipient_level": "P",
+    "amount": 19353608
+   },
+   {
+    "name": "LEIDOS, INC.",
+    "uei": "QLNMVC12KWY3",
+    "recipient_level": "P",
+    "amount": 18090273
+   },
+   {
+    "name": "LEIDOS SECURITY DETECTION & AUTOMATION, INC.",
+    "uei": "FG7CGCHSNML9",
+    "recipient_level": "P",
+    "amount": 4156776
+   },
+   {
+    "name": "KAHU, A LEIDOS AND PUEO JV, LLC",
+    "uei": "HU64QR75J8S7",
+    "recipient_level": "P",
+    "amount": 2742729
+   },
+   {
+    "name": "LEIDOS, INC.",
+    "uei": "XGNZDXFUESH2",
+    "recipient_level": "P",
+    "amount": 2548334
+   },
+   {
+    "name": "LEIDOS, INC.",
+    "uei": "E9BSACNAJ7G1",
+    "recipient_level": "P",
+    "amount": 1722117
+   },
+   {
+    "name": "LEIDOS DIGITAL SOLUTIONS INC",
+    "uei": "R8DWHMDFAFF1",
+    "recipient_level": "P",
+    "amount": 1403471
+   },
+   {
+    "name": "LEIDOS, INC.",
+    "uei": "FCZTRN9J12U3",
+    "recipient_level": "P",
+    "amount": 140160
+   },
+   {
+    "name": "KALEIDOSCOPE AFFECT, LLC",
+    "uei": "JJPAEPF29M58",
+    "recipient_level": "P",
+    "amount": 26212
+   },
+   {
+    "name": "KLEIDOSTY PACIFIC LLC",
+    "uei": "CUK8SQN4K761",
+    "recipient_level": "P",
+    "amount": 8925
+   },
+   {
+    "name": "LEIDOS INC",
+    "uei": "PQSTC7GEV5L6",
+    "recipient_level": "P",
+    "amount": -94662
+   },
+   {
+    "name": "LEIDOS MANAGEMENT SYSTEMS DESIGNERS, INC.",
+    "uei": "X1NCU18Q19T9",
+    "recipient_level": "P",
+    "amount": -2061099
+   }
+  ],
+  "Northrop Grumman": [
+   {
+    "name": "NORTHROP GRUMMAN CORPORATION",
+    "uei": "NKVZLJL93QT6",
+    "recipient_level": "P",
+    "amount": 14083289586
+   },
+   {
+    "name": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
+    "uei": "PK8PM2GNVMP8",
+    "recipient_level": "P",
+    "amount": 327573283
+   },
+   {
+    "name": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
+    "uei": "DPL6DDL2WD47",
+    "recipient_level": "P",
+    "amount": 637514
+   }
+  ],
+  "BAE Systems Inc": [],
+  "General Dynamics Land Systems": [
+   {
+    "name": "GENERAL DYNAMICS LAND SYSTEMS INC.",
+    "uei": "HAWKSQF848W7",
+    "recipient_level": "P",
+    "amount": 1874360763
+   },
+   {
+    "name": "GENERAL DYNAMICS LAND SYSTEMS - CANADA CORPORATION",
+    "uei": "UKN6CJ49WB54",
+    "recipient_level": "P",
+    "amount": 200191
+   },
+   {
+    "name": "GENERAL DYNAMICS LAND SYSTEMS INC",
+    "uei": "UEU5R1FFPJP1",
+    "recipient_level": "P",
+    "amount": 0
+   }
+  ],
+  "Booz Allen Hamilton": [
+   {
+    "name": "BOOZ ALLEN HAMILTON HOLDING CORPORATION",
+    "uei": "MBPHTU7Y9S65",
+    "recipient_level": "P",
+    "amount": 6826765958
+   },
+   {
+    "name": "BOOZ ALLEN HAMILTON INC.",
+    "uei": "VWE7ANVJJ948",
+    "recipient_level": "P",
+    "amount": 2540479
+   }
+  ],
+  "Kratos Defense": [
+   {
+    "name": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
+    "uei": "V1Q4EJF67641",
+    "recipient_level": "P",
+    "amount": 6939474
+   },
+   {
+    "name": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
+    "uei": "H6BWMHGJ5AF5",
+    "recipient_level": "P",
+    "amount": 0
+   },
+   {
+    "name": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
+    "uei": "Q6GURCYL7V59",
+    "recipient_level": "P",
+    "amount": 0
+   },
+   {
+    "name": "KRATOS DEFENSE & ROCKET SUPPORT SERVICES, INC",
+    "uei": "CQQAZNLAJHG1",
+    "recipient_level": "P",
+    "amount": -8222
+   }
+  ],
+  "AeroVironment": [
+   {
+    "name": "AEROVIRONMENT, INC",
+    "uei": "MWKWXVSSC518",
+    "recipient_level": "P",
+    "amount": 646059390
+   },
+   {
+    "name": "AEROVIRONMENT, INC.",
+    "uei": "YJG1MDHLBC88",
+    "recipient_level": "P",
+    "amount": -4278236
+   }
+  ]
+ }
+}

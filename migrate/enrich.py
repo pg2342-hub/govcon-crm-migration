@@ -5,7 +5,6 @@ from __future__ import annotations
 import time
 
 import requests
-from rapidfuzz import fuzz
 
 from .rules import norm
 
@@ -22,35 +21,49 @@ def _post(path: str, body: dict, tries: int = 3) -> dict:
             break
         time.sleep(2 * (attempt + 1))
     raise RuntimeError(f"USAspending {path} returned {r.status_code}: {r.text[:300]}")
-    return {}
+
+
+GENERIC = {"holding", "holdings", "company", "technologies", "industries", "group", "international",
+           "incorporated", "ltd", "lp", "plc"}
+DOMINANCE = 5  # the largest same-name parent must hold 5x the contract dollars of the next one
+
+
+def _core(name: str) -> str:
+    return " ".join(w for w in norm(name).split() if w not in GENERIC)
+
+
+def pick_recipient(name: str, results: list[dict]) -> dict:
+    """Choose one parent UEI for a CRM company name, or say why a person has to.
+
+    A recipient matches only if its name equals the CRM name once legal and generic words are
+    removed (so "SAIC" never matches "APOGEE-SAIC CAPABILITIES INTEGRATOR"). Large companies have
+    several parent records under the same name; one is taken only when it clearly dominates.
+    """
+    core = _core(name)
+    same = [r for r in results if r.get("recipient_level") == "P" and r.get("uei") and _core(r.get("name", "")) == core]
+    if not same:
+        near = [r.get("name") for r in results if r.get("recipient_level") == "P"][:3]
+        return {"status": "needs_human", "reason": "no recipient with this name", "candidates": near}
+    same.sort(key=lambda r: -max(r.get("amount") or 0, 0))
+    top = same[0]
+    if len(same) > 1:
+        a, b = max(top.get("amount") or 0, 0), max(same[1].get("amount") or 0, 0)
+        if a < DOMINANCE * b or a == 0:
+            return {"status": "needs_human", "reason": f"{len(same)} parent recipients share this name",
+                    "candidates": [f"{r['name']} ({r['uei']})" for r in same[:3]]}
+    return {"status": "resolved", "uei": top["uei"], "recipient_name": top["name"], "same_name_parents": len(same)}
 
 
 def find_recipient(name: str) -> dict:
-    """Best parent-level UEI for a company name, or a reason it needs a person.
-
-    The autocomplete endpoint no longer returns UEIs, so this uses the recipient search and keeps
-    only parent records (recipient_level P); child records are individual business units.
-    """
     res = _post("/recipient/", {"keyword": name, "limit": 50, "award_type": "contracts",
                                 "sort": "amount", "order": "desc"}).get("results", [])
-    parents = [r for r in res if r.get("recipient_level") == "P" and r.get("uei")]
-    scored = sorted(((fuzz.token_set_ratio(norm(name), norm(r.get("name", ""))), r) for r in parents),
-                    key=lambda x: (-x[0], -(x[1].get("amount") or 0)))
-    if not scored or scored[0][0] < 90:
-        return {"status": "needs_human", "reason": "no close name match",
-                "candidates": [r.get("name") for _, r in scored[:3]]}
-    top_score, top = scored[0]
-    rivals = [r for s, r in scored[1:] if s == top_score and r.get("uei") != top.get("uei")]
-    if rivals:
-        return {"status": "needs_human", "reason": f"{len(rivals) + 1} parent recipients tie on name",
-                "candidates": [top.get("name")] + [r.get("name") for r in rivals[:2]]}
-    return {"status": "resolved", "uei": top["uei"], "recipient_name": top.get("name"), "match_score": top_score}
+    return pick_recipient(name, res)
 
 
-def dod_awards(recipient: str, start: str = "2023-10-01", end: str = "2026-09-30") -> dict:
+def dod_awards(uei: str, start: str = "2023-10-01", end: str = "2026-09-30") -> dict:
     body = {
         "filters": {
-            "recipient_search_text": [recipient],
+            "recipient_search_text": [uei],
             "award_type_codes": ["A", "B", "C", "D"],
             "agencies": [{"type": "awarding", "tier": "toptier", "name": "Department of Defense"}],
             "time_period": [{"start_date": start, "end_date": end}],
@@ -71,5 +84,5 @@ def dod_awards(recipient: str, start: str = "2023-10-01", end: str = "2026-09-30
 def enrich_company(name: str) -> dict:
     found = find_recipient(name)
     if found["status"] == "resolved":
-        found["dod_contracts"] = dod_awards(found["recipient_name"])
+        found["dod_contracts"] = dod_awards(found["uei"])
     return found
